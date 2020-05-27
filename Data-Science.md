@@ -9,3 +9,10 @@ This is the website for “R for Data Science”. This book will teach you how t
 1. Want to buy it?: [Amazon Link](https://www.amazon.com/R-Data-Science-Hadley-Wickham/dp/1491910399/ref=as_li_ss_tl?ie=UTF8&qid=1469550189&sr=8-1&keywords=R+for+data+science&linkCode=sl1&tag=devtools-20&linkId=6fe0069f9605cf847ed96c191f4e84dd)
 1. What to give back? you can donate here: https://www.doc.govt.nz/kakapo-donate
 
+## [Data Skill for Reproducible science](https://psyteachr.github.io/msc-data-skills/)
+
+### What is it?
+Excerpt from site: 
+This course provides an overview of skills needed for reproducible research and open science using the statistical programming language R. Students will learn about data visualisation, data tidying and wrangling, archiving, iteration and functions, probability and data simulations, general linear models, and reproducible workflows. Learning is reinforced through weekly assignments that involve working with different types of data.
+
+1. Course here: https://psyteachr.github.io/msc-data-skills/
