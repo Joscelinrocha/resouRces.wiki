@@ -4,4 +4,4 @@ Since I got introduced to R, I have been accumulating resources that could help 
 
 I used to keep track of these sources in a private Trello but honestly why should I just keep it to myself. I hope it helps y'all!
 
-![](https://media.giphy.com/media/JsgiYyXRSe1fxvEYN4/giphy.mp4)
+![](https://chooselifeatsimpsonhouse.files.wordpress.com/2017/02/fun-2.gif?w=384&h=386&zoom=2)
