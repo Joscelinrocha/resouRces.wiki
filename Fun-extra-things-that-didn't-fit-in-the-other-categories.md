@@ -1,3 +1,10 @@
+## [RMarkdown for Scientists by Nicholas Tierney](https://rmd4sci.njtierney.com/)
+**What is this?**
+I personally think Rmarkdown needs its own page but for now it will be here.    
+    
+Excerpt from site: This is a book on rmarkdown, aimed for scientists. It was initially developed as a 3 hour workshop, but is now developed into a resource that will grow and change over time as a living book.
+1. Link to web-book here: https://rmd4sci.njtierney.com/
+
 ## [Happy Git and GitHub for the useR by Jenny Bryan, the STAT 545 TAs, & Jim Hester](https://happygitwithr.com/)
 **What is this?**
 Excerpt from site: 
