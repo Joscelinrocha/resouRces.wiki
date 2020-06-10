@@ -29,3 +29,10 @@ I really enjoy putting everything I can on tables so here is my dream way to sto
 **What is this?**
 Wonderful animations of Tidy verbs. I have these animations on my phone because I use them so much!
 1. Link to the animations: https://github.com/batpigandme/tidyexplain
+
+## [https://r-pkgs.org/](Create your own R package-R Packages by Hadley Wickham  Jennifer Bryan)
+
+**What is this?**
+Excerpt from e-book: Packages are the fundamental units of reproducible R code. They include reusable R functions, the documentation that describes how to use them, and sample data. In this book you’ll learn how to turn your code into packages that others can easily download and use. Writing a package can seem overwhelming at first. So start with the basics and improve it over time. It doesn’t matter if your first version isn’t perfect as long as the next version is better.
+
+1. Link to e-book here: https://r-pkgs.org/
