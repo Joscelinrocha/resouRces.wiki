@@ -1,3 +1,7 @@
+## [STAT 545 Data wrangling, exploration, and analysis with R by Jenny Bryan](https://stat545.com/) 💯 
+**What is this?**
+Excerpt from site: This site is about everything that comes up during data analysis except for statistical modelling and inference. This might strike you as strange, given R’s statistical roots. First, let me assure you we believe that modelling and inference are important. But the world already offers a lot of great resources for doing statistics with R.
+1. Link to the site: https://stat545.com/
 
 ## [Broadening Your Statistical Horizons Generalized Linear Models and Multilevel Models Julie Legler and Paul Roback](https://bookdown.org/roback/bookdown-bysh/)
 **What is this?**
