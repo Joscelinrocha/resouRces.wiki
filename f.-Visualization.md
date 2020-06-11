@@ -1,3 +1,10 @@
+## [Plotly R Open Source Graphing Library](https://plotly.com/r/) 💯 
+**What is this?**
+Excerpt from the site: Plotly's R graphing library makes interactive, publication-quality graphs. Examples of how to make line plots, scatter plots, area charts, bar charts, error bars, box plots, histograms, heatmaps, subplots, multiple-axes, and 3D (WebGL based) charts.
+Plotly.R is free and open source and you can view the source, report issues or contribute on GitHub.
+
+1. Link to site: https://plotly.com/r/
+
 ## [R Graphics Cookbook, 2nd edition by Winston Chang](https://r-graphics.org/)
 **What is this?**
 Excerpt from ebook: a practical guide that provides more than 150 recipes to help you generate high-quality graphs quickly, without having to comb through all the details of R’s graphing systems. Each recipe tackles a specific problem with a solution you can apply to your own project, and includes a discussion of how and why the recipe works.
