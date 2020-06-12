@@ -121,6 +121,10 @@ In this tutorial, I'll walk through how to go from a database or tabular data fi
 
 1. Link to the tutorial here: https://github.com/mcfrank/tidyverse-tutorial
 
+## [Efficient R programming by Colin Gillespie Robin Lovelace](https://bookdown.org/csgillespie/efficientR/)
+**What is this?**
+Excerpt from ebook: This book is for anyone who wants to make their R code faster to type, faster to run and more scalable. These considerations generally come after learning the very basics of R for data analysis: we assume you are either accustomed to R or proficient at programming in other languages, although this book could still be of use to beginners
+1. https://bookdown.org/csgillespie/efficientR/
 
 ## [R-Ladies #LdnOnt Materials](https://drive.google.com/drive/folders/0BzCQiZLG7vQmVm9ISndsRzllbTA)
 **What is this**
