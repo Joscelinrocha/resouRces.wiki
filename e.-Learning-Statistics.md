@@ -67,16 +67,6 @@ This book contains the quantitative research methods materials for students on t
 The focus for the MSc is to provide a basic but solid competency in core data skills and statistics that can be built on in further study. Students who wish to push themselves beyond the core competencies are encouraged to consult the MSc Data Skills course where they can learn about e.g., simulation and custom functions. To support those students who may have very limited computer literacy, the beginning stages are more supported than in the undergraduate programme e.g., with an increased use of screenshots and explanations for terminology.
 1. Course is here: https://psyteachr.github.io/msc-conv-f2f/
 
-## [Workshop: A Practical Guide for Meta-Analyses in R by Constantin Yves Plessen](https://constantinyvesplessen.com/post/workshop_meta_analysis/)
-**What is this?**
-
-Excerpt from site:
-This blogpost is an adaption from my 90 minute workshop on all basic steps in conducting a meta-analysis in R.
-The audience of the original workshop were graduate psychology students at the University of Vienna with a focus on research methods. Most statistical and methodical elements were already discussed, yet the implementation in R was new to all of them. And programming in general was new to most of them. I therefore introduced R very shortly, before explaining the actual meta-analytical analyses more briefly. I added some explanations and references to make the file more self-explanatory for independent study. Therefore, this post also contains materials and references on how to install R, R Studio, and some basic concepts of programming.
-
-1. Post here: https://constantinyvesplessen.com/post/workshop_meta_analysis/
-1. Dataset and code here: https://osf.io/y9d2w/
-
 ## [PSYCH 252: Statistical Methods at Stanford University](https://psych252.github.io/)
 **What is this?**
 Excerpt from site: 
