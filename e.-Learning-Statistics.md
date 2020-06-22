@@ -73,7 +73,7 @@ Excerpt from site:
 This course offers an introduction to advanced topics in statistics with the focus of understanding data in the behavioral and social sciences. It is a practical course in which learning statistical concepts and building models in R go hand in hand. 
 1. Link to e-course here: https://psych252.github.io/
 
-## [A Practical Extension of Introductory Statistics in Psychology using R by Ekarin E. Pongpipat, Giuseppe G. Miranda, & Matthew J. Kmiecik] (https://rpsystats.com/)
+## [A Practical Extension of Introductory Statistics in Psychology using R by Ekarin E. Pongpipat, Giuseppe G. Miranda, & Matthew J. Kmiecik](https://rpsystats.com/)
 **What is this?**
 Excerpt from e-book: the book will provide some evidence along with R code for others to see how the aforementioned analyses can be analyzed within the GLM framework with identical answers.
 
