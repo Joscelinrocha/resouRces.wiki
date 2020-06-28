@@ -1,3 +1,8 @@
+## [Making Flipbooks](https://apreshill.github.io/rmd4cdc/#1)
+**What is this?**
+Intro to what Flipbooks are and how to make them in R.
+Link to website: https://evamaerey.github.io/flipbooks/about
+
 ## [Plotly R Open Source Graphing Library](https://plotly.com/r/) 💯 
 **What is this?**
 Excerpt from the site: Plotly's R graphing library makes interactive, publication-quality graphs. Examples of how to make line plots, scatter plots, area charts, bar charts, error bars, box plots, histograms, heatmaps, subplots, multiple-axes, and 3D (WebGL based) charts.
