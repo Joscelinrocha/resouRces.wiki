@@ -1,7 +1,7 @@
 ## [Making Flipbooks](https://apreshill.github.io/rmd4cdc/#1)
 **What is this?**
 Intro to what Flipbooks are and how to make them in R.
-Link to website: https://evamaerey.github.io/flipbooks/about
+1. Link to website: https://evamaerey.github.io/flipbooks/about
 
 ## [Plotly R Open Source Graphing Library](https://plotly.com/r/) 💯 
 **What is this?**
