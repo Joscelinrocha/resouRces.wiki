@@ -109,6 +109,11 @@ Excerpt: The Rmetrics timeDate and timeSeries packages are workhorses to deal wi
 chronological objects. 
 1. https://cran.r-project.org/web/packages/timeSeries/vignettes/timeSeriesPlot.pdf
 
+## [The grobblR package to make graph for PDF docs](https://github.com/calvinmfloyd/grobblR)
+**What is this?**
+Excerpt from readm.me: The grobblR package allows R users the ability to intuitively create flexible, reproducible PDF reports comprised of aesthetically pleasing tables, images, plots and/or text. This is done by implementing grobs from the grid and gridExtra packages.
+1. Link to repo: https://github.com/calvinmfloyd/grobblR
+
 ## Making map plots
 **What is this?**
 Here is a list of resources to create visualizations with maps
