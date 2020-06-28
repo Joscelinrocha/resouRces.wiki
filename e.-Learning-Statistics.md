@@ -1,3 +1,8 @@
+## [Analysis of Factorial Designs foR Psychologists](https://github.com/mattansb/Analysis-of-Factorial-Designs-foR-Psychologists)
+**What is this?**
+Excerpt from site: This Github repo contains all lesson files used in the graduate-level course: Analysis of Factorial Designs foR Psychologists - Practical Applications in R, taught at Ben-Gurion University on the Negev (spring 2019 semester). This course assumes basic competence in R (importing, regression modeling, plotting, etc.), a long the lines of the prerequisite course, Advanced Research Methods foR Psychologists, which can be found here.
+1. Lunk to repo: https://github.com/mattansb/Analysis-of-Factorial-Designs-foR-Psychologists
+
 ## [Visualizing research trends by Dan Quintana](https://twitter.com/dsquintana/status/1166083585771802626?s=20)
 **What is this?**
 Dan Quintana made a screencast of how to visualise research trends for a paper introduction or grant application using the {europepmc} 
