@@ -1,3 +1,9 @@
+## [Visualizing research trends by Dan Quintana](https://twitter.com/dsquintana/status/1166083585771802626?s=20)
+**What is this?**
+Dan Quintana made a screencast of how to visualise research trends for a paper introduction or grant application using the {europepmc} 
+1. Link to screencast: https://twitter.com/dsquintana/status/1166083585771802626?s=20
+1. Link to code: https://gist.github.com/dsquintana/b512b715786088339b61a7fb79367d5e
+
 ## [STAT 545 Data wrangling, exploration, and analysis with R by Jenny Bryan](https://stat545.com/) 💯 
 **What is this?**
 Excerpt from site: This site is about everything that comes up during data analysis except for statistical modelling and inference. This might strike you as strange, given R’s statistical roots. First, let me assure you we believe that modelling and inference are important. But the world already offers a lot of great resources for doing statistics with R.
