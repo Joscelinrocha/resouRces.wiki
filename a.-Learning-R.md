@@ -129,3 +129,13 @@ Excerpt from ebook: This book is for anyone who wants to make their R code faste
 ## [R-Ladies #LdnOnt Materials](https://drive.google.com/drive/folders/0BzCQiZLG7vQmVm9ISndsRzllbTA)
 **What is this**
 Excerpt from site: Wonderful materials to learn and teach R!!
+Link to site here: https://drive.google.com/drive/folders/0BzCQiZLG7vQmVm9ISndsRzllbTA
+
+## [Swirl](https://swirlstats.com/)
+**What is this**
+Excerpt from site: Swirl teaches you R programming and data science interactively, at your own pace, and right in the R console!
+1. Link to site here: https://swirlstats.com/
+1. Link to courses repo here: https://github.com/swirldev/swirl_courses#swirl-courses
+1. Link to the Swirl Course Network: https://swirlstats.com/students.html
+
+
