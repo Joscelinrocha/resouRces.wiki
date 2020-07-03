@@ -45,3 +45,10 @@ Excerpt from ebook: This book serves as an introduction of text mining using the
 1. Link to free ebook here: https://www.tidytextmining.com/
 1. Buy the book here: [Amazon](https://www.amazon.com/gp/product/1491981652/ref=as_li_tl?ie=UTF8&tag=juliasilge-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=1491981652&linkId=0e92d44b0aa39ab34608ffa582dbd490)
 1. Link to repo here: https://github.com/dgrtwo/tidy-text-mining
+
+[Data Science for Economists seminar taught by Grant McDermott at the University of Oregon](https://github.com/uo-ec607/lectures#data-science-for-economists)
+**What is this?**
+Excerpt from site: This is a graduate economics seminar taught by Grant McDermott at the University of Oregon.
+
+Please read the syllabus before you go through any of the lectures. This will detail software requirements and installation, and give you a better sense of the aims and scope of the course. I also have an "FAQ" section at the end that covers frequently asked questions (or, at least, potentially asked questions). Speaking of which, here follow answers to some questions that are more specifically related to this repo.
+1. Link to lectures repo: https://github.com/uo-ec607/lectures#data-science-for-economists
