@@ -38,3 +38,10 @@ Data Science course by the wonderful Danielle Navarro.
 Excerpt from site: Gain experience in data collection, wrangling, and visualization, exploratory data analysis, predictive modeling, and effective communication of results while working on problems and case studies inspired by and based on real-world questions. The course will focus on the R statistical computing language. 
 
 1. Link to e-course here: https://introds.org/
+
+## [Text Mining with R A Tidy Approach by Julia Silge and David Robinson](https://www.tidytextmining.com/)
+**What is this?**
+Excerpt from ebook: This book serves as an introduction of text mining using the tidytext package and other tidy tools in R. The functions provided by the tidytext package are relatively simple; what is important are the possible applications. Thus, this book provides compelling examples of real text mining problems.    
+1. Link to free ebook here: https://www.tidytextmining.com/
+1. Buy the book here: [Amazon](https://www.amazon.com/gp/product/1491981652/ref=as_li_tl?ie=UTF8&tag=juliasilge-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=1491981652&linkId=0e92d44b0aa39ab34608ffa582dbd490)
+1. Link to repo here: https://github.com/dgrtwo/tidy-text-mining
