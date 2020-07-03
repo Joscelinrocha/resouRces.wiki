@@ -124,7 +124,7 @@ Excerpt from readm.me: The grobblR package allows R users the ability to intuiti
 Excerpt from ebook: This book is about using the power of computers to do things with geographic data. It teaches a range of spatial skills, including: reading, writing and manipulating geographic data; making static and interactive maps; applying geocomputation to solve real-world problems; and modeling geographic phenomena.     
 I added this one here because it is a nice resource to make map but it teaches way more than that :)
 1. Link to free ebook: https://geocompr.robinlovelace.net/
-1. You can buy the book from [CRC Press](https://www.routledge.com/Geocomputation-with-R/Lovelace-Nowosad-Muenchow/p/book/9781138304512?utm_source=crcpress.com&utm_medium=referral),[Wordery](https://wordery.com/geocomputation-with-r-robin-lovelace-9781138304512), or[Amazon](https://www.amazon.com/Geocomputation-Chapman-Hall-Robin-Lovelace/dp/1138304514/#ace-2093936695).
+1. You can buy the book from [CRC Press](https://www.routledge.com/Geocomputation-with-R/Lovelace-Nowosad-Muenchow/p/book/9781138304512?utm_source=crcpress.com&utm_medium=referral),[Wordery](https://wordery.com/geocomputation-with-r-robin-lovelace-9781138304512), or [Amazon](https://www.amazon.com/Geocomputation-Chapman-Hall-Robin-Lovelace/dp/1138304514/#ace-2093936695).
 
 ## Making map plots
 **What is this?**
