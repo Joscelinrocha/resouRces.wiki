@@ -15,3 +15,11 @@ This website contains our open materials for teaching reproducible research.
 Levels of
 1. Level 1: Grassroot- https://psyteachr.github.io/ug1-practical/
 1. Level 2: Practical- https://psyteachr.github.io/ug2-practical/
+
+## [Data Science in a Box](https://datasciencebox.org/)
+**What is it?**
+
+Excerpt from website:Data Science in a Box contains the materials required to teach (or learn from) the course described above, all of which are freely-available and open-source. They include course materials such as slide decks, homework assignments, guided labs, sample exams, a final project assignment, as well as materials for instructors such as pedagogical tips, information on computing infrastructure, technology stack, and course logistics.
+
+1. Link to website here: https://datasciencebox.org/
+1. Link to repo for materials: https://github.com/rstudio-education/datascience-box
