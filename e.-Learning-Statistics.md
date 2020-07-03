@@ -95,3 +95,9 @@ Excerpt from e-book: the book will provide some evidence along with R code for o
 Excerpt from e-book: This ebook is based on the second edition of Richard McElreath’s (2020a) text, Statistical rethinking: A Bayesian course with examples in R and Stan. My contributions show how to fit the models he covered with Paul Bürkner’s brms package (Bürkner, 2017, 2018, 2020c), which makes it easy to fit Bayesian regression models in R (R Core Team, 2020) using Hamiltonian Monte Carlo. I also prefer plotting and data wrangling with the packages from the tidyverse (Wickham, 2019; Wickham et al., 2019). So we’ll be using those methods, too.
 
 1. Link to ebook: https://bookdown.org/content/4857/
+
+## [GAM in R S by Noam Ross](https://noamross.github.io/gams-in-r-course/)
+**What is this?**
+Excerpt from site: Generalized Additive Models in R. This short course will teach you how to use these flexible, powerful tools to model data and solve data science problems. GAMs offer offer a middle ground between simple linear models and complex machine-learning techniques, allowing you to model and understand complex systems.
+1. Link to the interactive course here: https://noamross.github.io/gams-in-r-course/
+
