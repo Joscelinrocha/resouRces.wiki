@@ -18,3 +18,8 @@ Excerpt from site: Help yourself to these free books, tutorials, packages, cheat
 **What is this?**
 Beautifull list of courses and workshops with available materials.
 1. Link to repo here: https://github.com/rstudio-education/rstats-ed
+
+##[A curated list of awesome R packages and tools](https://github.com/qinwf/awesome-R)
+**What is this?**
+A curated list of awesome R packages and tools. Inspired by awesome-machine-learning. 
+1. Link to repo here: https://github.com/qinwf/awesome-R
