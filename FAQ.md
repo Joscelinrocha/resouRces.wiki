@@ -11,4 +11,5 @@ I struggled a lot getting resources to learn how to code. I started with python 
 
 **What can you do to thank me?**
 This is a weird thing that someone asked me. I just would really appreciate it if you share it with your peers and especially BIPOC young people who otherwise cannot afford expensive courses to learn this skill.     
-If you would like to do something else you can       <a href="https://www.buymeacoffee.com/JoscelinRocha" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-green.png" alt="Buy Me A Coffee" style="height: 6px !important;width: 27px !important;" ></a>
+If you would like to do something else you can      
+<a href="https://www.buymeacoffee.com/JoscelinRocha" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-green.png" alt="Buy Me A Coffee" style="height: 6px !important;width: 27px !important;" ></a>
