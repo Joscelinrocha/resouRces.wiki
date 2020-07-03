@@ -21,3 +21,4 @@ Excerpt from site: This is a book on rmarkdown, aimed for scientists. It was ini
 **What is this?**
 Excerpt from ebook: This short book introduces an R package, bookdown, to change your workflow of writing books. It should be technically easy to write a book, visually pleasant to view the book, fun to interact with the book, convenient to navigate through the book, straightforward for readers to contribute or leave feedback to the book author(s), and more importantly, authors should not always be distracted by typesetting details.
 1. Link to ebook: https://bookdown.org/yihui/bookdown/
+1. Link to buy book: [CRC Press](https://www.routledge.com/bookdown-Authoring-Books-and-Technical-Documents-with-R-Markdown/Xie/p/book/9781138700109?utm_source=crcpress.com&utm_medium=referral)
