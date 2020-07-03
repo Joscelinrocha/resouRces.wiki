@@ -13,8 +13,11 @@ Table generator to add to R-Markdown
 1. Link to web-tool: https://www.tablesgenerator.com/markdown_tables
 
 ## [RMarkdown for Scientists by Nicholas Tierney](https://rmd4sci.njtierney.com/)
-**What is this?**
-I personally think Rmarkdown needs its own page but for now it will be here.    
-    
+**What is this?**   
 Excerpt from site: This is a book on rmarkdown, aimed for scientists. It was initially developed as a 3 hour workshop, but is now developed into a resource that will grow and change over time as a living book.
 1. Link to web-book here: https://rmd4sci.njtierney.com/
+
+## [bookdown: Authoring Books and Technical Documents with R Markdown by Yihui Xie](https://bookdown.org/yihui/bookdown/)
+**What is this?**
+Excerpt from ebook: This short book introduces an R package, bookdown, to change your workflow of writing books. It should be technically easy to write a book, visually pleasant to view the book, fun to interact with the book, convenient to navigate through the book, straightforward for readers to contribute or leave feedback to the book author(s), and more importantly, authors should not always be distracted by typesetting details.
+1. Link to ebook: https://bookdown.org/yihui/bookdown/
