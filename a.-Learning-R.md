@@ -138,4 +138,8 @@ Excerpt from site: Swirl teaches you R programming and data science interactivel
 1. Link to courses repo here: https://github.com/swirldev/swirl_courses#swirl-courses
 1. Link to the Swirl Course Network: https://swirlstats.com/students.html
 
+## [R Bootcamp by Ted Laderas & Jessica Minnier](https://r-bootcamp.netlify.app/)
+**What is this**
+Excerpt from the course: The R-Bootcamp is a gentle and gradual introduction to manipulating and visualizing data in R using the `tidyverse` suite of packages. It is meant for incoming OHSU Bioinformatics and Computational Biomedicine Majors but is appropriate for any beginners wanting to learn elementary data manipulation in R.
+1. Link to course: https://r-bootcamp.netlify.app/
 
