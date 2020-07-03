@@ -46,7 +46,7 @@ Excerpt from ebook: This book serves as an introduction of text mining using the
 1. Buy the book here: [Amazon](https://www.amazon.com/gp/product/1491981652/ref=as_li_tl?ie=UTF8&tag=juliasilge-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=1491981652&linkId=0e92d44b0aa39ab34608ffa582dbd490)
 1. Link to repo here: https://github.com/dgrtwo/tidy-text-mining
 
-##[Data Science for Economists seminar taught by Grant McDermott at the University of Oregon](https://github.com/uo-ec607/lectures#data-science-for-economists)
+## [Data Science for Economists seminar taught by Grant McDermott at the University of Oregon](https://github.com/uo-ec607/lectures#data-science-for-economists)
 **What is this?**
 Excerpt from site: This is a graduate economics seminar taught by Grant McDermott at the University of Oregon.
 
