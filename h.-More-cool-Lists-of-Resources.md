@@ -1,3 +1,8 @@
+## [RStudio Webinars (Github repo)](https://github.com/rstudio/webinars) 💯 
+**What is this?**
+Excerpt from repo: This repository contains materials that have been used in RStudio webinars. You can either clone this repository with git, or download the entire content as a zip file by clicking on the "Download ZIP" button on the right.
+1. Link to repo here: https://github.com/rstudio/webinars
+
 
 ## [Gilad Feldman Research WIKIGilad Feldman Research WIKI](http://wiki.mgto.org/doku.php/how_to_guides)
 **What is this?**
