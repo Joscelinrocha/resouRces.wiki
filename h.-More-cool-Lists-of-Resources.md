@@ -1,7 +1,3 @@
-## [The Ultimate Infinite Moon Reader for xaringan Slides by Yihui Xie ](https://yihui.org/en/2019/02/ultimate-inf-mr/#please-help-me-test-it)
-**What is this?**
-Excerpt from site: Instant preview without fully rebuilding HTML, and the linked navigation.
-1. Link to site here: https://yihui.org/en/2019/02/ultimate-inf-mr/#please-help-me-test-it
 
 ## [Gilad Feldman Research WIKIGilad Feldman Research WIKI](http://wiki.mgto.org/doku.php/how_to_guides)
 **What is this?**
