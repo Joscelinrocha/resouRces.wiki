@@ -46,3 +46,8 @@ Excerpt from e-book: Packages are the fundamental units of reproducible R code. 
 **What is this?**
 Excerpt from site: Align the assignment operators (either <- or =) within a highlighted area.
 1. Link to repo here: https://github.com/seasmith/AlignAssign
+
+## [forcatspart of the tidyverse](https://forcats.tidyverse.org/)
+**What is this?**
+Excerpt from site: R uses factors to handle categorical variables, variables that have a fixed and known set of possible values. Factors are also helpful for reordering character vectors to improve display. The goal of the forcats package is to provide a suite of tools that solve common problems with factors, including changing the order of levels or the values.
+1. Link to the site: https://forcats.tidyverse.org/
