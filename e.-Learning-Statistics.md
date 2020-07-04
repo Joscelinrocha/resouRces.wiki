@@ -101,3 +101,10 @@ Excerpt from e-book: This ebook is based on the second edition of Richard McElre
 Excerpt from site: Generalized Additive Models in R. This short course will teach you how to use these flexible, powerful tools to model data and solve data science problems. GAMs offer offer a middle ground between simple linear models and complex machine-learning techniques, allowing you to model and understand complex systems.
 1. Link to the interactive course here: https://noamross.github.io/gams-in-r-course/
 
+
+## [Learn Tidymodels](https://www.tidymodels.org/learn/)
+**What is this?**
+Excerpt from site: After you know what you need to get started with tidymodels, you can learn more and go further. Find articles here to help you solve specific problems using the tidymodels framework. 
+
+1. Link to site here: https://www.tidymodels.org/learn/
+
