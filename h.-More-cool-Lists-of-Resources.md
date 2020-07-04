@@ -1,3 +1,9 @@
+## [Collection of R books](https://github.com/ashten28/r_books) 💯 
+**What is this?**
+Cool list of free ebooks to learn R.
+1. Link to list here: https://github.com/ashten28/r_books
+
+
 ## [RStudio Webinars (Github repo)](https://github.com/rstudio/webinars) 💯 
 **What is this?**
 Excerpt from repo: This repository contains materials that have been used in RStudio webinars. You can either clone this repository with git, or download the entire content as a zip file by clicking on the "Download ZIP" button on the right.
