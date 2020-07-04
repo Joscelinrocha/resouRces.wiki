@@ -164,7 +164,13 @@ Once you see how fun and easy it can be, you’ll be more open to tackling the m
 
 ## [List of classes for learning R by Justin Post](https://www4.stat.ncsu.edu/~post/DataScienceR/)
 **What is this**
-Excerpt from site:Here is a list of classes by Justin Post in the Department of Statistics at North Carolina State University.
+Excerpt from site: Here is a list of classes by Justin Post in the Department of Statistics at North Carolina State University.
 1. Link for the INTRODUCTION TO R FOR DATA SCIENCE here: https://www4.stat.ncsu.edu/~post/DataScienceR/
 1. Link for the INTERMEDIATE PROGRAMMING IN R here: https://www4.stat.ncsu.edu/~post/ProgrammingR/ 
 1. Link for the ADVANCED R: AUTOMATING WORKFLOW & SHARING WORK here: https://www4.stat.ncsu.edu/~post/IntermediateR/
+
+
+## [Introduction to dplyr](https://cran.r-project.org/web/packages/dplyr/vignettes/dplyr.html)
+**What is this**
+Excerpt from site: This document introduces you to dplyr’s basic set of tools, and shows you how to apply them to data frames. dplyr also supports databases via the dbplyr package, once you’ve installed, read vignette("dbplyr") to learn more.
+1. Link to site: https://cran.r-project.org/web/packages/dplyr/vignettes/dplyr.html
