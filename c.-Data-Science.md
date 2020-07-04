@@ -1,5 +1,15 @@
 I separate this section from the statistics one because when I needed to learn how to run statistics in R, I would feel frustrated when the documents I found were not directly telling me about specific tests I need to learn about. It may not be generalizable but it makes sense to me now. Sorry!
 
+## [A ModernDive into R and the Tidyverse Chester Ismay and Albert Y. Kim. Foreword by Kelly S. McConville](https://moderndive.com/)
+**What is this?**
+Excerpt from ebook: Over the course of this book, you will develop your “data science toolbox,” equipping yourself with tools such as data visualization, data formatting, data wrangling, and data modeling using regression.     
+
+In particular, this book will lean heavily on data visualization. In today’s world, we are bombarded with graphics that attempt to convey ideas. We will explore what makes a good graphic and what the standard ways are used to convey relationships within data. In general, we’ll use visualization as a way of building almost all of the ideas in this book.
+
+1. Link for free ebook here: https://moderndive.com/
+1. Link to repo here: https://github.com/moderndive/ModernDive_book
+1. Links to buy it here: [Amazon](https://www.amazon.com/Statistical-Inference-via-Data-Science/dp/0367409828/) or [CRC Press](https://www.routledge.com/Statistical-Inference-via-Data-Science-A-ModernDive-into-R-and-the-Tidyverse/Ismay-Kim/p/book/9780367409821) using promo code ASA18 for a discounted price.
+
 ## [R for data Science by Garrett Grolemund & Hadley Wickham](https://r4ds.had.co.nz/)
 **What is this?**
 Excerpt from site:
