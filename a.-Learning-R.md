@@ -161,3 +161,10 @@ It’ll emphasize packages that will help you do data analysis and visualization
 Once you see how fun and easy it can be, you’ll be more open to tackling the more challenging task of robust statistical analysis in R, with all its quirks.
 
 1. Lunk to the course: https://learn.r-journalism.com/en/
+
+## [List of classes for learning R by Justin Post](https://www4.stat.ncsu.edu/~post/DataScienceR/)
+**What is this**
+Excerpt from site:Here is a list of classes by Justin Post in the Department of Statistics at North Carolina State University.
+1. Link for the INTRODUCTION TO R FOR DATA SCIENCE here: https://www4.stat.ncsu.edu/~post/DataScienceR/
+1. Link for the INTERMEDIATE PROGRAMMING IN R here: https://www4.stat.ncsu.edu/~post/ProgrammingR/ 
+1. Link for the ADVANCED R: AUTOMATING WORKFLOW & SHARING WORK here: https://www4.stat.ncsu.edu/~post/IntermediateR/
