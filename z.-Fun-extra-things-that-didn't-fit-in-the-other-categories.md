@@ -1,3 +1,9 @@
+## [Using Dates and Times in R by Bonnie Dixon](https://d-rug.github.io/blog/2014/using-times-and-dates-in-r-presentation-code)
+**What is this?**
+Excerpt from site:at the Davis R Users’ Group, Bonnie Dixon gave a tutorial on the various ways to handle dates and times in R. Bonnie provided this great script which walks through essential classes, functions, and packages. 
+1. Link to site: https://d-rug.github.io/blog/2014/using-times-and-dates-in-r-presentation-code
+1. Link to code: https://gist.github.com/noamross/8928124
+
 ## [The Ultimate Infinite Moon Reader for xaringan Slides by Yihui Xie ](https://yihui.org/en/2019/02/ultimate-inf-mr/#please-help-me-test-it)
 **What is this?**
 Excerpt from site: Instant preview without fully rebuilding HTML, and the linked navigation.
