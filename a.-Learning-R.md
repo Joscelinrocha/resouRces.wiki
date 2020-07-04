@@ -153,3 +153,11 @@ Excerpt from the ebook: This book collects code recipes for doing data science w
 **What is this**
 Wonderful youtube channel by David Robinson.
 1. Link to site here: https://www.youtube.com/user/safe4democracy/featured
+
+## [Using R for data journalism](http://learn.r-journalism.com/en/introduction/)
+**What is this**
+Excerpt from site: This course is designed to give you a sense of all the possibilities from programming in R.
+It’ll emphasize packages that will help you do data analysis and visualization.
+Once you see how fun and easy it can be, you’ll be more open to tackling the more challenging task of robust statistical analysis in R, with all its quirks.
+
+1. Lunk to the course: https://learn.r-journalism.com/en/
