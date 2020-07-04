@@ -149,3 +149,7 @@ Excerpt from the ebook: This book collects code recipes for doing data science w
 
 1. Link to the ebook here: https://rstudio-education.github.io/tidyverse-cookbook/
 
+## [Tidy Tuesday by David Robinson](https://www.youtube.com/channel/UCeiiqmVK07qhY-wvg3IZiZQ)
+**What is this**
+Wonderful youtube channel by David Robinson.
+1. Link to site here: https://www.youtube.com/user/safe4democracy/featured
