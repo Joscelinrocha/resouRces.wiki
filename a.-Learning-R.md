@@ -156,15 +156,15 @@ Wonderful youtube channel by David Robinson.
 
 ## [Using R for data journalism](http://learn.r-journalism.com/en/introduction/)
 **What is this**
-Excerpt from site: This course is designed to give you a sense of all the possibilities from programming in R.
+Excerpt from site here: This course is designed to give you a sense of all the possibilities from programming in R.
 It’ll emphasize packages that will help you do data analysis and visualization.
 Once you see how fun and easy it can be, you’ll be more open to tackling the more challenging task of robust statistical analysis in R, with all its quirks.
 
-1. Lunk to the course: https://learn.r-journalism.com/en/
+1. Lunk to the course here: https://learn.r-journalism.com/en/
 
 ## [List of classes for learning R by Justin Post](https://www4.stat.ncsu.edu/~post/DataScienceR/)
 **What is this**
-Excerpt from site: Here is a list of classes by Justin Post in the Department of Statistics at North Carolina State University.
+Excerpt from site here: Here is a list of classes by Justin Post in the Department of Statistics at North Carolina State University.
 1. Link for the INTRODUCTION TO R FOR DATA SCIENCE here: https://www4.stat.ncsu.edu/~post/DataScienceR/
 1. Link for the INTERMEDIATE PROGRAMMING IN R here: https://www4.stat.ncsu.edu/~post/ProgrammingR/ 
 1. Link for the ADVANCED R: AUTOMATING WORKFLOW & SHARING WORK here: https://www4.stat.ncsu.edu/~post/IntermediateR/
@@ -172,5 +172,11 @@ Excerpt from site: Here is a list of classes by Justin Post in the Department of
 
 ## [Introduction to dplyr](https://cran.r-project.org/web/packages/dplyr/vignettes/dplyr.html)
 **What is this**
-Excerpt from site: This document introduces you to dplyr’s basic set of tools, and shows you how to apply them to data frames. dplyr also supports databases via the dbplyr package, once you’ve installed, read vignette("dbplyr") to learn more.
+Excerpt from site here: This document introduces you to dplyr’s basic set of tools, and shows you how to apply them to data frames. dplyr also supports databases via the dbplyr package, once you’ve installed, read vignette("dbplyr") to learn more.
 1. Link to site: https://cran.r-project.org/web/packages/dplyr/vignettes/dplyr.html
+
+## [Introduction to data.table](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html)
+**What is this**
+Excerpt from site here: This vignette introduces the data.table syntax, its general form, how to subset rows, select and compute on columns, and perform aggregations by group. Familiarity with data.frame data structure from base R is useful, but not essential to follow this vignette.
+1. Link to site: https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html
+1. Link to reference semantics: https://cran.r-project.org/web/packages/data.table/vignettes/datatable-reference-semantics.html
