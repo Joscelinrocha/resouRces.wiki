@@ -1,3 +1,8 @@
+## [The Ultimate Infinite Moon Reader for xaringan Slides by Yihui Xie ](https://yihui.org/en/2019/02/ultimate-inf-mr/#please-help-me-test-it)
+**What is this?**
+Excerpt from site: Instant preview without fully rebuilding HTML, and the linked navigation.
+1. Link to site here: https://yihui.org/en/2019/02/ultimate-inf-mr/#please-help-me-test-it
+
 
 ## [Happy Git and GitHub for the useR by Jenny Bryan, the STAT 545 TAs, & Jim Hester](https://happygitwithr.com/)
 **What is this?**
