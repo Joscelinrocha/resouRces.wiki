@@ -143,3 +143,9 @@ Excerpt from site: Swirl teaches you R programming and data science interactivel
 Excerpt from the course: The R-Bootcamp is a gentle and gradual introduction to manipulating and visualizing data in R using the `tidyverse` suite of packages. It is meant for incoming OHSU Bioinformatics and Computational Biomedicine Majors but is appropriate for any beginners wanting to learn elementary data manipulation in R.
 1. Link to course: https://r-bootcamp.netlify.app/
 
+## [The Tidyverse Cookbook by Garrett Grolemund](https://rstudio-education.github.io/tidyverse-cookbook/)
+**What is this**
+Excerpt from the ebook: This book collects code recipes for doing data science with R’s tidyverse. Each recipe solves a single common task, with a minimum of discussion. 
+
+1. Link to the ebook here: https://rstudio-education.github.io/tidyverse-cookbook/
+
