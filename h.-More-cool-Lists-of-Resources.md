@@ -1,3 +1,10 @@
+## [Guided Data Science Resources by Chris-Engelhardt](https://github.com/Chris-Engelhardt/data_sci_guide) 💯 
+**What is this?**
+Excerpt from repo: Welcome to your community-sourced data science repo! The overarching goal here is to provide anyone interested in learning data science with a wealth of open source, industry-best learning materials and learning tracks.       
+-You can find both R & Python resources.
+
+1. Link to list here: https://github.com/Chris-Engelhardt/data_sci_guide
+
 ## [Collection of R books](https://github.com/ashten28/r_books) 💯 
 **What is this?**
 Cool list of free ebooks to learn R.
