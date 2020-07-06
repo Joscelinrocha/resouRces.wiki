@@ -101,6 +101,12 @@ Excerpt from e-book: This ebook is based on the second edition of Richard McElre
 Excerpt from site: Generalized Additive Models in R. This short course will teach you how to use these flexible, powerful tools to model data and solve data science problems. GAMs offer offer a middle ground between simple linear models and complex machine-learning techniques, allowing you to model and understand complex systems.
 1. Link to the interactive course here: https://noamross.github.io/gams-in-r-course/
 
+## [Generalized Additive Models by Michael Clark](https://m-clark.github.io/generalized-additive-models/)
+**What is this?**
+Excerpt from site: The following provides a brief introduction to generalized additive models and some thoughts on getting started within the R environment. It doesn’t assume much more than a basic exposure to regression, and maybe a general idea of R, though not necessarily any particular expertise. The presentation is of a very applied nature, and such that the topics build upon the familiar and generalize to the less so, with the hope that one can bring the concepts they are comfortable with to the new material. The audience in mind is a researcher with typical applied science training.
+
+1. Link to ebook: https://m-clark.github.io/generalized-additive-models/
+
 
 ## [Learn Tidymodels](https://www.tidymodels.org/learn/)
 **What is this?**
