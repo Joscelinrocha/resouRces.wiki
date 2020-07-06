@@ -178,5 +178,11 @@ Excerpt from site here: This document introduces you to dplyr’s basic set of t
 ## [Introduction to data.table](https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html)
 **What is this**
 Excerpt from site here: This vignette introduces the data.table syntax, its general form, how to subset rows, select and compute on columns, and perform aggregations by group. Familiarity with data.frame data structure from base R is useful, but not essential to follow this vignette.
-1. Link to site: https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html
-1. Link to reference semantics: https://cran.r-project.org/web/packages/data.table/vignettes/datatable-reference-semantics.html
+1. Link to site here: https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html
+1. Link to reference semantics here: https://cran.r-project.org/web/packages/data.table/vignettes/datatable-reference-semantics.html
+
+## [Forecasting: Principles and Practice by Rob J Hyndman & George Athanasopoulos](https://otexts.com/fpp2/)
+**What is this**
+Excerpt from e-book here: This textbook is intended to provide a comprehensive introduction to forecasting methods and to present enough information about each method for readers to be able to use them sensibly. 
+
+1. Link to ebook here: https://otexts.com/fpp2/
