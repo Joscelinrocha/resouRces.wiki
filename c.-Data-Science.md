@@ -62,3 +62,11 @@ Excerpt from site: This is a graduate economics seminar taught by Grant McDermot
 
 Please read the syllabus before you go through any of the lectures. This will detail software requirements and installation, and give you a better sense of the aims and scope of the course. I also have an "FAQ" section at the end that covers frequently asked questions (or, at least, potentially asked questions). Speaking of which, here follow answers to some questions that are more specifically related to this repo.
 1. Link to lectures repo: https://github.com/uo-ec607/lectures#data-science-for-economists
+
+## [Getting Started with naniar by Nicholas Tierney](https://cran.r-project.org/web/packages/naniar/vignettes/getting-started-w-naniar.html)
+**What is this?**
+Excerpt from site: this vignette aims to work with the following three questions, using the tools developed in naniar and another package, visdat. Namely, how do we:
+Start looking at missing data?,
+Explore missingness mechanisms?,
+Model missingness?
+1. Link to site here: https://cran.r-project.org/web/packages/naniar/vignettes/getting-started-w-naniar.html
