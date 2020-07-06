@@ -33,7 +33,12 @@ Excerpt from site: Help yourself to these free books, tutorials, packages, cheat
 Beautifull list of courses and workshops with available materials.
 1. Link to repo here: https://github.com/rstudio-education/rstats-ed
 
-##[A curated list of awesome R packages and tools](https://github.com/qinwf/awesome-R)
+## [A curated list of awesome R packages and tools](https://github.com/qinwf/awesome-R)
 **What is this?**
 A curated list of awesome R packages and tools. Inspired by awesome-machine-learning. 
 1. Link to repo here: https://github.com/qinwf/awesome-R
+
+## [Resources for Learning About and Using GAMs in R by Noam Ross](https://github.com/noamross/gam-resources)
+**What is this?**
+A list of resources that you could use in order to learn more about GAMs in R.
+1. Link to repo here: https://github.com/noamross/gam-resources
