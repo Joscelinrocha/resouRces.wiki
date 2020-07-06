@@ -64,3 +64,8 @@ Minimal tutorial about how to write your very own R package.
 **What is this?**
 Excerpt from blog: This tutorial is not about making a beautiful, perfect R package. This tutorial is about creating a bare-minimum R package so that you don’t have to keep thinking to yourself, “I really should just make an R package with these functions so I don’t have to keep copy/pasting them like a goddamn luddite.” Seriously, it doesn’t have to be about sharing your code (although that is an added benefit!). It is about saving yourself time. (n.b. this is my attitude about all reproducibility.)
 1. Link to blog: https://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/
+
+## [Supervised Machine Learning case studies in R by Julia Silge](https://supervised-ml-course.netlify.app/)
+**What is this?**
+Excerpt from course:Predictive modeling, or supervised machine learning, is a powerful tool for using data to make predictions about the world around us. Once you understand the basic ideas of supervised machine learning, the next step is to practice your skills so you know how to apply these techniques wisely and appropriately. In this course, you will work through four case studies using data from the real world; you will gain experience in exploratory data analysis, preparing data so it is ready for predictive modeling, training supervised machine learning models using tidymodels, and evaluating those models.
+1. Link to course: https://supervised-ml-course.netlify.app/
