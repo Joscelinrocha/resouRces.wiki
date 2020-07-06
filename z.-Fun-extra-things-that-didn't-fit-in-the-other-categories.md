@@ -35,13 +35,6 @@ I really enjoy putting everything I can on tables so here is my dream way to sto
 Wonderful animations of Tidy verbs. I have these animations on my phone because I use them so much!
 1. Link to the animations: https://github.com/batpigandme/tidyexplain
 
-## [Create your own R package-R Packages by Hadley Wickham  Jennifer Bryan](https://r-pkgs.org/)
-
-**What is this?**
-Excerpt from e-book: Packages are the fundamental units of reproducible R code. They include reusable R functions, the documentation that describes how to use them, and sample data. In this book you’ll learn how to turn your code into packages that others can easily download and use. Writing a package can seem overwhelming at first. So start with the basics and improve it over time. It doesn’t matter if your first version isn’t perfect as long as the next version is better.
-
-1. Link to e-book here: https://r-pkgs.org/
-
 ## [AlignAssign](https://github.com/seasmith/AlignAssign)
 **What is this?**
 Excerpt from site: Align the assignment operators (either <- or =) within a highlighted area.
@@ -51,3 +44,23 @@ Excerpt from site: Align the assignment operators (either <- or =) within a high
 **What is this?**
 Excerpt from site: R uses factors to handle categorical variables, variables that have a fixed and known set of possible values. Factors are also helpful for reordering character vectors to improve display. The goal of the forcats package is to provide a suite of tools that solve common problems with factors, including changing the order of levels or the values.
 1. Link to the site: https://forcats.tidyverse.org/
+
+# Creating Packages
+## [Create your own R package-R Packages by Hadley Wickham  Jennifer Bryan](https://r-pkgs.org/)
+
+**What is this?**
+Excerpt from e-book: Packages are the fundamental units of reproducible R code. They include reusable R functions, the documentation that describes how to use them, and sample data. In this book you’ll learn how to turn your code into packages that others can easily download and use. Writing a package can seem overwhelming at first. So start with the basics and improve it over time. It doesn’t matter if your first version isn’t perfect as long as the next version is better.
+
+1. Link to e-book here: https://r-pkgs.org/
+
+## [R package primer a minimal tutorial by Karl Broman](https://kbroman.org/pkg_primer/)
+**What is this?**
+Minimal tutorial about how to write your very own R package.
+
+1. Link to tutorial here: https://kbroman.org/pkg_primer/
+1. Lunk to repo here: https://github.com/kbroman/pkg_primer
+
+## [Writing an R package from scratch by Hilary Parker](https://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/)
+**What is this?**
+Excerpt from blog: This tutorial is not about making a beautiful, perfect R package. This tutorial is about creating a bare-minimum R package so that you don’t have to keep thinking to yourself, “I really should just make an R package with these functions so I don’t have to keep copy/pasting them like a goddamn luddite.” Seriously, it doesn’t have to be about sharing your code (although that is an added benefit!). It is about saving yourself time. (n.b. this is my attitude about all reproducibility.)
+1. Link to blog: https://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/
