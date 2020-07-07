@@ -119,12 +119,31 @@ chronological objects.
 Excerpt from readm.me: The grobblR package allows R users the ability to intuitively create flexible, reproducible PDF reports comprised of aesthetically pleasing tables, images, plots and/or text. This is done by implementing grobs from the grid and gridExtra packages.
 1. Link to repo: https://github.com/calvinmfloyd/grobblR
 
+## [Introduction to rbokeh--a vignette](https://hafen.github.io/rbokeh/articles/rbokeh.html)
+**What is this?**
+Excerpt from vignette: Bokeh is a visualization library that provides a flexible and powerful declarative framework for creating web-based plots. Bokeh renders plots using HTML canvas and provides many mechanisms for interactivity. Bokeh has interfaces in Python, Scala, Julia, and now R.
+The Bokeh library is written and maintained by the Bokeh Core Team consisting of several members of Continuum Analytics and other members of the open source community. The rbokeh package is written and maintained by Ryan Hafen (@hafenstats) with several contributions from others. 
+1. Link to vignette here: https://hafen.github.io/rbokeh/articles/rbokeh.html
+
 ## [Geocomputation with R by Robin Lovelace, Jakub Nowosad, Jannes Muenchow](https://geocompr.robinlovelace.net/)
 **What is this?**
 Excerpt from ebook: This book is about using the power of computers to do things with geographic data. It teaches a range of spatial skills, including: reading, writing and manipulating geographic data; making static and interactive maps; applying geocomputation to solve real-world problems; and modeling geographic phenomena.     
 I added this one here because it is a nice resource to make map but it teaches way more than that :)
 1. Link to free ebook: https://geocompr.robinlovelace.net/
 1. You can buy the book from [CRC Press](https://www.routledge.com/Geocomputation-with-R/Lovelace-Nowosad-Muenchow/p/book/9781138304512?utm_source=crcpress.com&utm_medium=referral),[Wordery](https://wordery.com/geocomputation-with-r-robin-lovelace-9781138304512), or [Amazon](https://www.amazon.com/Geocomputation-Chapman-Hall-Robin-Lovelace/dp/1138304514/#ace-2093936695).
+
+## [Leaflet for R--a vignette](https://rstudio.github.io/leaflet/)
+**What is this?**
+Excerpt from vignette: Leaflet is one of the most popular open-source JavaScript libraries for interactive maps. It’s used by websites ranging from The New York Times and The Washington Post to GitHub and Flickr, as well as GIS specialists like OpenStreetMap, Mapbox, and CartoDB.
+This R package makes it easy to integrate and control Leaflet maps in R.
+1. Link to vignette here: https://rstudio.github.io/leaflet/
+
+## [Basic usage of tidycensus--a vignette](https://walker-data.com/tidycensus/articles/basic-usage.html)
+**What is this?**
+Excerpt from vignette: There are two major functions implemented in tidycensus: get_decennial, which grants access to the 1990, 2000, and 2010 decennial US Census APIs, and get_acs, which grants access to the 5-year American Community Survey APIs.
+
+1. Link to vignette here: https://walker-data.com/tidycensus/articles/basic-usage.html
+
 
 ## Making map plots
 **What is this?**
