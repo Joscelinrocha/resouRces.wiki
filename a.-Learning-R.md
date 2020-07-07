@@ -9,6 +9,14 @@ In this course, you’ll learn what you need to get up and running with R, inclu
 
 1. Free course here: https://rfortherestofus.com/courses/getting-started/
 
+## [Introduction to R for Statistics and Data Science by Dr. Kelly Bodwin](https://www.adventures-in-r.com/)
+**What is this?**
+Excerpt from course: On this site, you will find materials for a full, 8-week, college-level course focused on learning to use R for Data Science and Statistical Analysis.
+
+This course was created by Dr. Kelly Bodwin. The materials shared here are free and open source, and may be shared and adapted under the Creative Commons license.
+
+1. Link to course here: https://www.adventures-in-r.com/
+
 ## [R best practices by Krista DeStasio](https://kdestasio.github.io/post/r_best_practices/)
 **What is this?**
 Excerpt from site:
