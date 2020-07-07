@@ -157,3 +157,17 @@ Here is a list of resources to create visualizations with maps
 1. https://rstudio.github.io/leaflet/projections.html
 1. https://www.r-graph-gallery.com/278-the-maps-library.html
 1. http://www.milanor.net/blog/maps-in-r-introduction-drawing-the-map-of-europe/
+1. https://www.youtube.com/watch?v=wgFVmzSbaQc&list=PL7D2RMSmRO9JOvPC1gbA8Mc3azvSfm8Vv&index=17
+
+## Videos by Sharon Machlis for data visualization:
+**What is this?**
+
+Here is a list of video tutorial by Sharon by categories:
+1. [How to style the headlines and axis text in your ggplot graphs with the ggtext package for R](https://www.infoworld.com/article/3527449/add-color-to-your-ggplot2-text-in-r.html)
+1. [Easier ggplot with the ggeasy R package](https://www.infoworld.com/article/3533453/easier-ggplot-with-the-ggeasy-r-package.html)
+1. [Add color to your ggplot2 text in R](https://www.infoworld.com/article/3527449/add-color-to-your-ggplot2-text-in-r.html)
+1. [Customizing ggplot with bbplot](https://www.youtube.com/watch?v=t7434w464SU&list=PL7D2RMSmRO9JOvPC1gbA8Mc3azvSfm8Vv&index=7)
+1. [Creating color coded calendars](https://www.infoworld.com/article/3331605/how-to-create-color-coded-calendars-in-r.html)
+1. [Adding sparklines to r tables](https://www.infoworld.com/article/3318222/how-to-add-sparklines-to-r-tables.html)
+1. [drag-and-drop ggplot Interface ](https://www.infoworld.com/article/3311518/do-more-with-r-drag-and-drop-ggplot.html) 💯 
+1. [Animations in R ](https://www.youtube.com/watch?v=HUgaP8iHfvw&list=PL7D2RMSmRO9JOvPC1gbA8Mc3azvSfm8Vv&index=20) 💯 
