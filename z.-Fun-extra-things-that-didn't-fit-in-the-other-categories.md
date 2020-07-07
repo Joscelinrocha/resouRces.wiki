@@ -60,6 +60,19 @@ Minimal tutorial about how to write your very own R package.
 1. Link to tutorial here: https://kbroman.org/pkg_primer/
 1. Lunk to repo here: https://github.com/kbroman/pkg_primer
 
+## Videos by Sharon Machlis for fund things:
+**What is this?**
+
+Here is a list of video tutorials by Sharon for fund things to do with R that didn't fit in the other categories:
+1. [How to send Text Messages?](https://www.infoworld.com/article/3513359/how-to-send-text-messages-from-r.html)
+1. [How to Slack from R?](https://www.infoworld.com/article/3402657/how-to-slack-from-r.html)
+1. [How to send email from r and gmail?](https://www.infoworld.com/article/3398701/how-to-send-email-from-r-and-gmail.html)
+1. [Keep passwords and tokens secure with the keyring package](https://www.youtube.com/watch?v=Q8Cilx-MOsU&list=PL7D2RMSmRO9JOvPC1gbA8Mc3azvSfm8Vv&index=44)
+1. [Schedule R scripts on a Mac](https://www.youtube.com/watch?v=w2Ka5u5jlJU&list=PL7D2RMSmRO9JOvPC1gbA8Mc3azvSfm8Vv&index=25)
+1. Creatin Studio addins or plugins: [Option 1](https://www.youtube.com/watch?v=zAtf9NkSOUg&list=PL7D2RMSmRO9JOvPC1gbA8Mc3azvSfm8Vv&index=35) or [Option 2](https://www.youtube.com/watch?v=539uKwD6NKE&list=PL7D2RMSmRO9JOvPC1gbA8Mc3azvSfm8Vv&index=33)
+1. [Run Python in R](https://www.youtube.com/watch?v=m_MAYRDIuN4&list=PL7D2RMSmRO9JOvPC1gbA8Mc3azvSfm8Vv&index=32)
+
+
 ## [Writing an R package from scratch by Hilary Parker](https://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/)
 **What is this?**
 Excerpt from blog: This tutorial is not about making a beautiful, perfect R package. This tutorial is about creating a bare-minimum R package so that you don’t have to keep thinking to yourself, “I really should just make an R package with these functions so I don’t have to keep copy/pasting them like a goddamn luddite.” Seriously, it doesn’t have to be about sharing your code (although that is an added benefit!). It is about saving yourself time. (n.b. this is my attitude about all reproducibility.)
