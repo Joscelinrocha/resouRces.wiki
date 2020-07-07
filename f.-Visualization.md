@@ -3,6 +3,11 @@
 Intro to what Flipbooks are and how to make them in R.
 1. Link to website: https://evamaerey.github.io/flipbooks/about
 
+## [The Evolution of a ggplot (Ep. 1) by Cédric](https://cedricscherer.netlify.app/2019/05/17/the-evolution-of-a-ggplot-ep.-1/)
+**What is this?**
+Excerpt from the blog: In this series of blog posts, I aim to show you how to turn a default ggplot into a plot that visualizes information in an appealing and easily understandable way. The goal of each blog post is to provide a step-by-step tutorial explaining how my visualization have evolved from a typical basic ggplot. All plots are going to be created with 100% {ggplot2} and 0% Inkscape.
+1. Lunk to blog: https://cedricscherer.netlify.app/2019/05/17/the-evolution-of-a-ggplot-ep.-1/
+
 ## [Plotly R Open Source Graphing Library](https://plotly.com/r/) 💯 
 **What is this?**
 Excerpt from the site: Plotly's R graphing library makes interactive, publication-quality graphs. Examples of how to make line plots, scatter plots, area charts, bar charts, error bars, box plots, histograms, heatmaps, subplots, multiple-axes, and 3D (WebGL based) charts.
