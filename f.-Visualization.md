@@ -144,6 +144,11 @@ Excerpt from vignette: There are two major functions implemented in tidycensus: 
 
 1. Link to vignette here: https://walker-data.com/tidycensus/articles/basic-usage.html
 
+## [Penn MUSA Masterclass: 3D Mapping and Visualization with R by Rayshader & Tyler Morgan-Wall](https://github.com/tylermorganwall/MusaMasterclass)
+**What is this?**
+Tutorial to create 3d maps using R.
+
+1. Link to repo here: https://github.com/tylermorganwall/MusaMasterclass
 
 ## Making map plots
 **What is this?**
