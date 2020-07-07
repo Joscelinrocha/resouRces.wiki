@@ -171,3 +171,5 @@ Here is a list of video tutorial by Sharon by categories:
 1. [Adding sparklines to r tables](https://www.infoworld.com/article/3318222/how-to-add-sparklines-to-r-tables.html)
 1. [drag-and-drop ggplot Interface ](https://www.infoworld.com/article/3311518/do-more-with-r-drag-and-drop-ggplot.html) 💯 
 1. [Animations in R ](https://www.youtube.com/watch?v=HUgaP8iHfvw&list=PL7D2RMSmRO9JOvPC1gbA8Mc3azvSfm8Vv&index=20) 💯 
+1. [Easy dashboards with flexdashboard](https://www.youtube.com/watch?v=gFOjFRcouVU&list=PL7D2RMSmRO9JOvPC1gbA8Mc3azvSfm8Vv&index=31&t=0s) 💯 
+1. [How to create easy interactive scatter plots with taucharts](https://www.youtube.com/watch?v=XkKHN44_JNo&list=PL7D2RMSmRO9JOvPC1gbA8Mc3azvSfm8Vv&index=33&t=0s)
