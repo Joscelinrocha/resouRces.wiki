@@ -63,6 +63,12 @@ Excerpt from site: This is a graduate economics seminar taught by Grant McDermot
 Please read the syllabus before you go through any of the lectures. This will detail software requirements and installation, and give you a better sense of the aims and scope of the course. I also have an "FAQ" section at the end that covers frequently asked questions (or, at least, potentially asked questions). Speaking of which, here follow answers to some questions that are more specifically related to this repo.
 1. Link to lectures repo: https://github.com/uo-ec607/lectures#data-science-for-economists
 
+## [Mastering Spark with R by Javier Luraschi, Kevin Kuo, & Edgar Ruiz](https://therinspark.com/)
+**What is this?**
+Excerpt from ebook: This chapter presented Spark as a modern and powerful computing platform, R as an easy-to-use computing language with solid foundations in statistical methods, and sparklyr as a project bridging both technologies and communities. In a world in which the total amount of information is growing exponentially, learning how to analyze data at scale will help you to tackle the problems and opportunities humanity is facing today. However, before we start analyzing data, Chapter 2 will equip you with the tools you will need throughout the rest of this book. Be sure to follow each step carefully and take the time to install the recommended tools, which we hope will become familiar resources that you use and love.
+1. Link to free ebook: https://therinspark.com/
+
+
 ## [Getting Started with naniar by Nicholas Tierney](https://cran.r-project.org/web/packages/naniar/vignettes/getting-started-w-naniar.html)
 **What is this?**
 Excerpt from site: this vignette aims to work with the following three questions, using the tools developed in naniar and another package, visdat. Namely, how do we:
