@@ -1,6 +1,6 @@
 Here are my favorite sites to learn R that usually include Data Science, Intro to r, and Stats but don't go too deep in either category.
       
-## [Getting Started with R by David Keyes](https://rfortherestofus.com/courses/getting-started/)
+## [Getting Started with R by David Keyes](https://rfortherestofus.com/courses/getting-started/) 💯 
 **What is this?**
 Excerpt from site:
 This free Getting Started with R course is designed to get new users, no matter what’s holding you back, up and running quickly. It takes you step-by-step, helping you download exactly what you need to get started.
@@ -8,6 +8,11 @@ This free Getting Started with R course is designed to get new users, no matter 
 In this course, you’ll learn what you need to get up and running with R, including getting R and RStudio set up, working with projects, installing and loading packages, importing and examining data, and more.
 
 1. Free course here: https://rfortherestofus.com/courses/getting-started/
+
+## [Teacup Giraffes_Before the Adventure Begins: INTRO TO R by Hasse Walum & Desirée De Leon](https://tinystats.github.io/teacups-giraffes-and-statistics/01_introToR.html#common_functions)
+**What is this?**
+The site's purpose is to introduce you to statistics with R but the first module gives you a really concise introduction of R. 
+1. Link to module: https://tinystats.github.io/teacups-giraffes-and-statistics/01_introToR.html
 
 ## [Introduction to R for Statistics and Data Science by Dr. Kelly Bodwin](https://www.adventures-in-r.com/)
 **What is this?**
