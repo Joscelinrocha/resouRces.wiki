@@ -3,6 +3,15 @@
 Excerpt from site: This Github repo contains all lesson files used in the graduate-level course: Analysis of Factorial Designs foR Psychologists - Practical Applications in R, taught at Ben-Gurion University on the Negev (spring 2019 semester). This course assumes basic competence in R (importing, regression modeling, plotting, etc.), a long the lines of the prerequisite course, Advanced Research Methods foR Psychologists, which can be found here.
 1. Lunk to repo: https://github.com/mattansb/Analysis-of-Factorial-Designs-foR-Psychologists
 
+## [Teacup Giraffes_Intro to Statistics by Hasse Walum & Desirée De Leon](https://tinystats.github.io/teacups-giraffes-and-statistics/02_bellCurve.html) 🦒
+**What is this?**
+The site's purpose is to introduce you to statistics with R. Very concise and clear 😄 !  
+1. Link to the "Introduction to the Normal Distribution" module here: https://tinystats.github.io/teacups-giraffes-and-statistics/02_bellCurve.html
+1. Link to the "Measures of centrality: Mean, Median, & Mode" module here: https://tinystats.github.io/teacups-giraffes-and-statistics/03_mean.html
+1. Link to the "The Spread of the Data: Variance * Standard Deviation" module here: https://tinystats.github.io/teacups-giraffes-and-statistics/04_variance.html
+1. Link to the "A tale of two variables: Covariance & Correlation" module here: https://tinystats.github.io/teacups-giraffes-and-statistics/05_correlation.html
+1. Link to the "Introduction to Inference: Standard Error" module here: https://tinystats.github.io/teacups-giraffes-and-statistics/06_standardError.html
+
 ## [Visualizing research trends by Dan Quintana](https://twitter.com/dsquintana/status/1166083585771802626?s=20)
 **What is this?**
 Dan Quintana made a screencast of how to visualise research trends for a paper introduction or grant application using the {europepmc} 
