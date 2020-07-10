@@ -25,11 +25,6 @@ Happy Git provides opinionated instructions on how to:
 This is function plays a rap adlib when it is called. It is useful if you have a script that takes a while to run, and want to be notified when it is finished. The package currently includes 52 different sounds from 34 artists, the majority of which are pulled from The Rap Board by LP Riel. I use it when I have long scripts to run and I want to feel amused when they are ready hahha
 1. Github is here: https://github.com/brooke-watson/BRRR/blob/master/README.md
 
-## [Building a data-driven CV with R by Nick Strayer](https://livefreeordichotomize.com/2019/09/04/building_a_data_driven_cv_with_r/)
-**What is this?**
-I really enjoy putting everything I can on tables so here is my dream way to store my CV information on a table that would automatically be converted into a CV or Resume using R. Check it out!
-1. Post link here: https://livefreeordichotomize.com/2019/09/04/building_a_data_driven_cv_with_r/
-
 ## [Tidy animated verbs by Garrick Aden‑Buie](https://github.com/batpigandme/tidyexplain)
 **What is this?**
 Wonderful animations of Tidy verbs. I have these animations on my phone because I use them so much!
@@ -60,7 +55,7 @@ Minimal tutorial about how to write your very own R package.
 1. Link to tutorial here: https://kbroman.org/pkg_primer/
 1. Lunk to repo here: https://github.com/kbroman/pkg_primer
 
-## Videos by Sharon Machlis for fund things:
+## Videos by Sharon Machlis for fun things:
 **What is this?**
 
 Here is a list of video tutorials by Sharon for fun things to do with R that didn't fit in the other categories:
