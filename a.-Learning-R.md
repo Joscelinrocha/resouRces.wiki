@@ -9,6 +9,13 @@ In this course, you’ll learn what you need to get up and running with R, inclu
 
 1. Free course here: https://rfortherestofus.com/courses/getting-started/
 
+
+## [Beginner's Guide to R by Esther Schott](https://osf.io/2bfjy/)
+**What is this?**
+A beginner's guide to R from Basic R, the world of Tidiverse, to even plotting. 
+
+1. Link to OSF files here: https://osf.io/2bfjy/
+
 ## [Teacup Giraffes_Before the Adventure Begins: INTRO TO R by Hasse Walum & Desirée De Leon](https://tinystats.github.io/teacups-giraffes-and-statistics/01_introToR.html#common_functions)
 **What is this?**
 The site's purpose is to introduce you to statistics with R but the first module gives you a really concise introduction of R. 
