@@ -1,3 +1,9 @@
+## [Principles & Practice of Data Visualization by Alison Hill](https://apreshill.github.io/data-vis-labs-2018/index.html)
+**What is this?**
+Excerpt from site: This is the site for sharing our Data Visualization Labs for CS631 at Oregon Health & Science University.
+It has exercises and solutions! 💯 
+1. Link to the workshop here: https://apreshill.github.io/data-vis-labs-2018/index.html
+
 ## [Making Flipbooks](https://apreshill.github.io/rmd4cdc/#1)
 **What is this?**
 Intro to what Flipbooks are and how to make them in R.
