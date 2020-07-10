@@ -19,7 +19,14 @@ Levels of
 ## [Data Science in a Box](https://datasciencebox.org/)
 **What is it?**
 
-Excerpt from website:Data Science in a Box contains the materials required to teach (or learn from) the course described above, all of which are freely-available and open-source. They include course materials such as slide decks, homework assignments, guided labs, sample exams, a final project assignment, as well as materials for instructors such as pedagogical tips, information on computing infrastructure, technology stack, and course logistics.
+Excerpt from website: Data Science in a Box contains the materials required to teach (or learn from) the course described above, all of which are freely-available and open-source. They include course materials such as slide decks, homework assignments, guided labs, sample exams, a final project assignment, as well as materials for instructors such as pedagogical tips, information on computing infrastructure, technology stack, and course logistics.
 
 1. Link to website here: https://datasciencebox.org/
 1. Link to repo for materials: https://github.com/rstudio-education/datascience-box
+
+## [Sharing on Short Notice_How to get your teaching materials online with R Markdown Alison Hill · Desirée De Leon](https://rstudio-education.github.io/sharing-short-notice/#1)
+**What is it?**
+Now that many of us have to move to online platforms, this is a wonderful resource that walks you through on how you can use rMarkdown to upload your class materials.
+
+1. Link to site here: https://rstudio-education.github.io/sharing-short-notice/#1
+
