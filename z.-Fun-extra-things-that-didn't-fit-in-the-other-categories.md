@@ -1,3 +1,8 @@
+## [A Jupyter + R ( + mybinder.org) tutorial for social scientists by The Infant Lab](https://github.com/InfantLab/NotebookDemos)
+**What is this?**
+Excerpt from repo: This repository contains a Jupyter notebook file which walks you through the basics of using notebooks and RStats for reproducible data analysis. It starts with a general guide to the notebook format and how to install the necessary software. Then it goes through an example using R to load data, filter missing values, create graphs and run statistical tests.
+1. Link to repo here: https://github.com/InfantLab/NotebookDemos
+
 ## [Using Dates and Times in R by Bonnie Dixon](https://d-rug.github.io/blog/2014/using-times-and-dates-in-r-presentation-code)
 **What is this?**
 Excerpt from site:at the Davis R Users’ Group, Bonnie Dixon gave a tutorial on the various ways to handle dates and times in R. Bonnie provided this great script which walks through essential classes, functions, and packages. 
