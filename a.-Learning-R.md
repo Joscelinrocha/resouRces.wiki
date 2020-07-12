@@ -1,7 +1,7 @@
 Here are my favorite sites to learn R that usually include Data Science, Intro to r, and Stats but don't go too deep in either category.     
 Beginners 🌱  Intermediate 🌳    Advanced 🌳 🌳 
       
-## [Getting Started with R by David Keyes](https://rfortherestofus.com/courses/getting-started/) 💯 
+## [Getting Started with R by David Keyes](https://rfortherestofus.com/courses/getting-started/) 💯 🌱
 **What is this?**
 Excerpt from site:
 This free Getting Started with R course is designed to get new users, no matter what’s holding you back, up and running quickly. It takes you step-by-step, helping you download exactly what you need to get started.
