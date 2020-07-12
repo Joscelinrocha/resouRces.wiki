@@ -149,3 +149,16 @@ Excerpt from site: After you know what you need to get started with tidymodels, 
 1. [More on Bayes Factors by Andy Wills & Chris Berry](https://ajwills72.github.io/rminr/more-on-bf.html)
 1. [Inter-rater reliability by Michaela Gummerum & Andy Wills](https://ajwills72.github.io/rminr/irr.html) 💯 
 1. [More on Cohen’s Kappa](https://ajwills72.github.io/rminr/more-on-kappa.html) 💯 
+1. [Within-subject differences by Andy Wills and Clare Walsh](https://ajwills72.github.io/rminr/anova1.html)
+1. [Factorial differences by Andy Wills and Clare Walsh](https://ajwills72.github.io/rminr/anova3.html)
+1. [Factorial differences, part 2 by Andy Wills and Clare Walsh](https://ajwills72.github.io/rminr/anova4.html)
+1. [Traditional ANOVA by Andy Wills ](https://ajwills72.github.io/rminr/more-on-anova.html)
+1. [Better tables by Paul Sharpe, Andy Wills](https://ajwills72.github.io/rminr/better-tables.html)
+1. [Analysing scales by Paul Sharpe, Andy Wills, Sophie Homer](https://ajwills72.github.io/rminr/analyse-scales.html)
+1. [Traditional non-parametric tests by Paul Sharpe](https://ajwills72.github.io/rminr/non-parametric.html)
+
+
+## [Research Methods in Practice 1 by Ben Whalley, Ellie Lloyd, Maggie Brennan, and Andy Wills.](https://benwhalley.github.io/rmip/)
+**What is this?**
+Excerpt from ebook: We cover qualitative approaches, where you search for common themes within spoken or written material, and quantitative approaches where you use one or more measures to predict an outcome. Each week you will work in groups to solve problems and work towards a practical presentation of your work at the end of the semester (worth 20% of the mark), with two pieces of written coursework during the module (80% of the mark).
+1. Link to ebook here: https://benwhalley.github.io/rmip/
