@@ -1,5 +1,5 @@
 Here are my favorite sites to learn R that usually include Data Science, Intro to r, and Stats but don't go too deep in either category.     
-Beginners 🌱  Intermediate 🌳    Advanced 🌳 🌳 
+Beginners 🌱  Intermediate 🌳    Advanced 🌳🌳 
       
 ## [Getting Started with R by David Keyes](https://rfortherestofus.com/courses/getting-started/) 💯 🌱
 **What is this?**
@@ -66,7 +66,7 @@ This is the website for “Hands-On Programming with R”. This book will teach 
 1. Free web-book here: https://rstudio-education.github.io/hopr/
 1. You can buy book here: [Link to Amazon](https://www.amazon.com/Hands-Programming-Write-Functions-Simulations/dp/1449359019)
 
-## [What They Forgot to Teach You About R by Jennifer Bryan & Jim Hester](https://rstats.wtf/index.html)
+## [What They Forgot to Teach You About R by Jennifer Bryan & Jim Hester](https://rstats.wtf/index.html)  🌳 
 **What is this?**
 Excerpt from site:
 The initial impetus for creating these materials is a two-day hands-on workshop. 
@@ -80,7 +80,7 @@ This is a basic overview of using R for data analysis, and of linear statistical
 1. Link to pdf for intro: https://www.danielnettle.org.uk/wp-content/uploads/2019/07/funwithR3.0.pdf
 1. Data files used for this intro: https://www.dropbox.com/sh/7s14m6ceph3laja/AAAIGT7jBZ3n6aIBR8-IT8R4a?dl=0
 
-## [Advanced R Hadley Wickham](https://adv-r.hadley.nz/)
+## [Advanced R Hadley Wickham](https://adv-r.hadley.nz/) 🌳🌳 
 **What is this?**
 
 Excerpt from site:
@@ -109,14 +109,14 @@ This book is about the fundamentals of R programming. You will get started with 
 
 1. Web-book here: https://bookdown.org/rdpeng/rprogdatascience/
 
-## [Fundamentals of R Workshop Materials_Contributors: Elizabeth Page-Gould & Alexander Danvers](https://osf.io/a2x7j/)
+## [Fundamentals of R Workshop Materials_Contributors: Elizabeth Page-Gould & Alexander Danvers](https://osf.io/a2x7j/) 🌱 
 **What is this?**
 Excerpt from site: Have you been meaning to start using R for analysis? Have you been wondering how R can make your analysis easier and your research reproducible? We present a practical introduction to R, demonstrating core analyses in psychology research (e.g., ANOVA, regression). We also explain how to manipulate and clean data in R to maintain a precise record of how the data went from raw to analysis-ready. The ideal audience for this workshop is a researcher who has not used R before, has used it briefly and then gone back to SPSS for the final analyses, or who has used R a few times but wants a better grounding in the basics. 
 
 1. Workshop materials here: https://osf.io/a2x7j/
 1. Workshop requested examples here: https://osf.io/a2x7j/wiki/Requested%20Examples/
 
-## [A gentle crash course in R using tidyverse _Contributors: Nicholas M. Michalak &  Loek Brinkman](https://osf.io/69gub/)
+## [A gentle crash course in R using tidyverse _Contributors: Nicholas M. Michalak &  Loek Brinkman](https://osf.io/69gub/) 🌱 
 **What is this?**
 Description from site: In this three-hour workshop, we introduce you to data science in the R programming language. In particular, we'll show you how to use the "tidyverse" package to transform, visualize and model data. The workshop consists of short introductory presentations followed by elaborate hands-on sessions. At the end of each section, we'll showcase more complex features and functionality. The workshop is designed as an introduction to R. Zero programming experience is required. By the end of the workshop, you'll have a "feel" for what R is and what it can do for you, and we'll provide resources for follow-up self-study.
 1. Course materials here: https://osf.io/69gub/
@@ -189,7 +189,7 @@ Once you see how fun and easy it can be, you’ll be more open to tackling the m
 Excerpt from site here: Here is a list of classes by Justin Post in the Department of Statistics at North Carolina State University.
 1. Link for the INTRODUCTION TO R FOR DATA SCIENCE here: https://www4.stat.ncsu.edu/~post/DataScienceR/
 1. Link for the INTERMEDIATE PROGRAMMING IN R here: https://www4.stat.ncsu.edu/~post/ProgrammingR/ 
-1. Link for the ADVANCED R: AUTOMATING WORKFLOW & SHARING WORK here: https://www4.stat.ncsu.edu/~post/IntermediateR/
+1. Link for the ADVANCED R: AUTOMATING WORKFLOW & SHARING WORK here: https://www4.stat.ncsu.edu/~post/IntermediateR/  🌳🌳 
 
 
 ## [Introduction to dplyr](https://cran.r-project.org/web/packages/dplyr/vignettes/dplyr.html)
