@@ -34,3 +34,8 @@ Now that many of us have to move to online platforms, this is a wonderful resour
 **What is it?**
 Excerpt from site: This is a crowd-sourced list of uses of R to teach research methods in Psychology, and a link to Creative Commons teaching materials, where these are available. The year teaching in R was adopted at undergraduate and postgraduate level is also recorded, where known. Where there are no materials, but the organization’s name has a link, this is a link to evidence that R is used.
 1. Link to list here: https://ajwills72.github.io/rminr/rminrinpsy.html
+
+## [How I Teach R Markdown by Alison Hill](https://alison.rbind.io/post/2020-05-28-how-i-teach-r-markdown/)
+**What is it?**
+Excerpt from blog: So without further ado, here are some of my guiding principles when introducing R Markdown to beginners, for those who are ready to go beyond casual knitter:
+1. Link to blog: https://alison.rbind.io/post/2020-05-28-how-i-teach-r-markdown/
