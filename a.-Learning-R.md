@@ -1,4 +1,7 @@
-Here are my favorite sites to learn R that usually include Data Science, Intro to r, and Stats but don't go too deep in either category.
+Here are my favorite sites to learn R that usually include Data Science, Intro to r, and Stats but don't go too deep in either category.     
+Beginners 🌱 
+Intermediate 🌳          
+Advanced 🌳 🌳 
       
 ## [Getting Started with R by David Keyes](https://rfortherestofus.com/courses/getting-started/) 💯 
 **What is this?**
@@ -10,18 +13,19 @@ In this course, you’ll learn what you need to get up and running with R, inclu
 1. Free course here: https://rfortherestofus.com/courses/getting-started/
 
 
-## [Beginner's Guide to R by Esther Schott](https://osf.io/2bfjy/)
+## [Beginner's Guide to R by Esther Schott](https://osf.io/2bfjy/) 🌱
+
 **What is this?**
 A beginner's guide to R from Basic R, the world of Tidiverse, to even plotting. 
 
 1. Link to OSF files here: https://osf.io/2bfjy/
 
-## [Teacup Giraffes_Before the Adventure Begins: INTRO TO R by Hasse Walum & Desirée De Leon](https://tinystats.github.io/teacups-giraffes-and-statistics/01_introToR.html#common_functions)
+## [Teacup Giraffes_Before the Adventure Begins: INTRO TO R by Hasse Walum & Desirée De Leon](https://tinystats.github.io/teacups-giraffes-and-statistics/01_introToR.html#common_functions) 🌱
 **What is this?**
 The site's purpose is to introduce you to statistics with R but the first module gives you a really concise introduction of R. 
 1. Link to module: https://tinystats.github.io/teacups-giraffes-and-statistics/01_introToR.html
 
-## [Introduction to R for Statistics and Data Science by Dr. Kelly Bodwin](https://www.adventures-in-r.com/)
+## [Introduction to R for Statistics and Data Science by Dr. Kelly Bodwin](https://www.adventures-in-r.com/) 🌱
 **What is this?**
 Excerpt from course: On this site, you will find materials for a full, 8-week, college-level course focused on learning to use R for Data Science and Statistical Analysis.
 
@@ -141,7 +145,7 @@ In this tutorial, I'll walk through how to go from a database or tabular data fi
 
 1. Link to the tutorial here: https://github.com/mcfrank/tidyverse-tutorial
 
-## [Efficient R programming by Colin Gillespie Robin Lovelace](https://bookdown.org/csgillespie/efficientR/)
+## [Efficient R programming by Colin Gillespie Robin Lovelace](https://bookdown.org/csgillespie/efficientR/) 🌱 & 🌳 
 **What is this?**
 Excerpt from ebook: This book is for anyone who wants to make their R code faster to type, faster to run and more scalable. These considerations generally come after learning the very basics of R for data analysis: we assume you are either accustomed to R or proficient at programming in other languages, although this book could still be of use to beginners
 1. https://bookdown.org/csgillespie/efficientR/
@@ -158,7 +162,7 @@ Excerpt from site: Swirl teaches you R programming and data science interactivel
 1. Link to courses repo here: https://github.com/swirldev/swirl_courses#swirl-courses
 1. Link to the Swirl Course Network: https://swirlstats.com/students.html
 
-## [R Bootcamp by Ted Laderas & Jessica Minnier](https://r-bootcamp.netlify.app/)
+## [R Bootcamp by Ted Laderas & Jessica Minnier](https://r-bootcamp.netlify.app/) 🌱
 **What is this**
 Excerpt from the course: The R-Bootcamp is a gentle and gradual introduction to manipulating and visualizing data in R using the `tidyverse` suite of packages. It is meant for incoming OHSU Bioinformatics and Computational Biomedicine Majors but is appropriate for any beginners wanting to learn elementary data manipulation in R.
 1. Link to course: https://r-bootcamp.netlify.app/
@@ -180,7 +184,7 @@ Excerpt from site here: This course is designed to give you a sense of all the p
 It’ll emphasize packages that will help you do data analysis and visualization.
 Once you see how fun and easy it can be, you’ll be more open to tackling the more challenging task of robust statistical analysis in R, with all its quirks.
 
-1. Lunk to the course here: https://learn.r-journalism.com/en/
+1. Link to the course here: https://learn.r-journalism.com/en/
 
 ## [List of classes for learning R by Justin Post](https://www4.stat.ncsu.edu/~post/DataScienceR/)
 **What is this**
@@ -207,7 +211,7 @@ Excerpt from e-book here: This textbook is intended to provide a comprehensive i
 
 1. Link to ebook here: https://otexts.com/fpp2/
 
-## [Just Enough R](https://benwhalley.github.io/just-enough-r/)
+## [Just Enough R](https://benwhalley.github.io/just-enough-r/) 🌱
 **What is this**
 Excerpt from e-book here:R makes it easy to work with and learn from data.
 
