@@ -142,3 +142,10 @@ Excerpt from site: After you know what you need to get started with tidymodels, 
 
 1. Link to site here: https://www.tidymodels.org/learn/
 
+## Learning Stats with Andy Wills and others:
+1. [Group differences](https://ajwills72.github.io/rminr/group-differences.html)
+1. [Evidence: What's a P value?, t-tests by Andy Wills & Chris Berry](https://ajwills72.github.io/rminr/evidence.html)
+1. [More on T-tests](https://ajwills72.github.io/rminr/more-on-t.html)
+1. [More on Bayes Factors by Andy Wills & Chris Berry](https://ajwills72.github.io/rminr/more-on-bf.html)
+1. [Inter-rater reliability by Michaela Gummerum & Andy Wills](https://ajwills72.github.io/rminr/irr.html) 💯 
+1. [More on Cohen’s Kappa](https://ajwills72.github.io/rminr/more-on-kappa.html) 💯 
