@@ -206,3 +206,12 @@ Excerpt from site here: This vignette introduces the data.table syntax, its gene
 Excerpt from e-book here: This textbook is intended to provide a comprehensive introduction to forecasting methods and to present enough information about each method for readers to be able to use them sensibly. 
 
 1. Link to ebook here: https://otexts.com/fpp2/
+
+## [Just Enough R](https://benwhalley.github.io/just-enough-r/)
+**What is this**
+Excerpt from e-book here:R makes it easy to work with and learn from data.
+
+It also happens to be a programmming language, but if you’re reading this, that might not be of interest. That’s OK — the goal here is not to teach programming1. The goal is to teach you just enough R to be confident to explore your data.
+
+This book uses R like any other statistics software: To work-with and visualise data, run statistical analyses, and share our results with others. To do that you don’t need more than the absolute basics of the R language itself.
+1. Link to ebook here: https://benwhalley.github.io/just-enough-r/
