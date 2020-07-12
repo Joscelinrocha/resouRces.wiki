@@ -1,3 +1,6 @@
+## [Statistical Thinking for the 21st Century by Russell Poldrack](https://statsthinking21.org/) 💯 
+
+1. Link to site here: https://statsthinking21.org/
 ## [Teaching Methods with R](https://ajwills72.github.io/rminr/)
 **What is this?**
 Excerpt from site: Research Methods in R is a set of guides on how to use R as your central research methods tool. The target audience is psychology undergraduate students. Research Methods in R is Creative Commons, so you are free to reuse these materials and adapt them as you wish, as long as you attribute them to their authors, and as long as your modifications have a Creative Commons licence. They come with absolutely no warranty of any kind.
