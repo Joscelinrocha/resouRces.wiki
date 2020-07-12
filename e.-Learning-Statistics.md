@@ -1,3 +1,8 @@
+## [Teaching Methods with R](https://ajwills72.github.io/rminr/)
+**What is this?**
+Excerpt from site: Research Methods in R is a set of guides on how to use R as your central research methods tool. The target audience is psychology undergraduate students. Research Methods in R is Creative Commons, so you are free to reuse these materials and adapt them as you wish, as long as you attribute them to their authors, and as long as your modifications have a Creative Commons licence. They come with absolutely no warranty of any kind.
+1. Link to site here: https://ajwills72.github.io/rminr/
+
 ## [R course by Page Piccinini](https://pagepiccinini.com/r-course/)
 **What is this?**
 Excerpt from course: The goal of this course is to give you the skills to do the statistics that are in current published papers, and make pretty figures to show off your results. While we will go over the mathematical concepts behind the statistics, this is NOT meant to be a classical statistics class. We will focus more on making the connection between the mathematical equation and the R code, and what types of variables fit into each slot of the equation.
