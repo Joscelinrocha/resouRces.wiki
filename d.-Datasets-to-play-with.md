@@ -23,3 +23,8 @@ Excerpt from site: Open Data is an opportunity to engage New Yorkers in the info
 **What is this?**
 Excerpt from site: The Child and Family Data Archive (C&F Data Archive) is the place to discover, access, and analyze data on young children, their families and communities, and the programs that serve them. 
 1. link to website: https://www.childandfamilydataarchive.org/cfda/pages/cfda/index.html
+
+## [Data files for “Putting R to Work” by Andy Wills](https://ajwills72.github.io/rminr/rtoworkdata.html)
+**WHat is this?**
+Excerpt from site: These files are in alphabetical order, by filename.
+1. Link to list of datasets here: https://ajwills72.github.io/rminr/rtoworkdata.html
