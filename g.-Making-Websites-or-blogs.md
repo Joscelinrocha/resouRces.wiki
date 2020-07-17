@@ -1,4 +1,15 @@
 
+## [How to make your own website for free in an under an hour by Quintana ](https://www.dsquintana.blog/free-website-in-r-easy/) 💯 
+**What is this?**
+Excerpt from blog: This tutorial will walk you through how to make your own website for free using the blogdown package in RStudio.       
+-Very easy to follow! Just made my own using this! [www.joscelinrocha.com](www.joscelinrocha.com)
+
+1. Link to blog here: https://www.dsquintana.blog/free-website-in-r-easy/
+1. Link to video here: https://www.youtube.com/watch?v=ox_Ue9yzf-0
+
+
+
+
 ## [Mastering Shiny by Hadley Wickham](https://mastering-shiny.org/)
 **What is this?**
 Excerpt from ebook:
