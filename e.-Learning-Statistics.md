@@ -2,8 +2,8 @@
 **What is this?**
 Excerpt from site: Correlations tests are arguably one of the most commonly used statistical procedures, and are used as a basis in many applications such as exploratory data analysis, structural modeling, data engineering etc. In this context, we present correlation, a toolbox for the R language(R Core Team, 2019) and part of the easy stats collection, focused on correlation analysis. 
 
-- Link to paper here: https://www.researchgate.net/publication/342978399_Methods_and_Algorithms_for_Correlation_Analysis_in_R
-- link to repo here: https://github.com/easystats/correlation
+1. Link to paper here: https://www.researchgate.net/publication/342978399_Methods_and_Algorithms_for_Correlation_Analysis_in_R
+1. link to repo here: https://github.com/easystats/correlation
 
 
 ## [PsyTeachR University of Glasgow](https://psyteachr.github.io/)
@@ -14,12 +14,12 @@ Excerpt from site: The psyTeachR team at the University of Glasgow School of Psy
 This website contains our open materials for teaching reproducible research. 
 
 Courses books:
-- Link to site here: https://psyteachr.github.io/
-- Link to Level 1 Data Skills here: https://psyteachr.github.io/ug1-practical/
-- Link to Level 2 Research Methods and Statistics Practical Skills here: https://psyteachr.github.io/ug2-practical/
-- Link to Level 3 Learning Statistical Models Through Simulation in R here:  https://psyteachr.github.io/ug3-stats/
-- Link to MSc Conversion in Psychological Studies/Science here: https://psyteachr.github.io/msc-conv-f2f/
-- Link to Data Skills for Reproducible Science here: https://psyteachr.github.io/msc-data-skills/
+1. Link to site here: https://psyteachr.github.io/
+1. Link to Level 1 Data Skills here: https://psyteachr.github.io/ug1-practical/
+1. Link to Level 2 Research Methods and Statistics Practical Skills here: https://psyteachr.github.io/ug2-practical/
+1. Link to Level 3 Learning Statistical Models Through Simulation in R here:  https://psyteachr.github.io/ug3-stats/
+1. Link to MSc Conversion in Psychological Studies/Science here: https://psyteachr.github.io/msc-conv-f2f/
+1. Link to Data Skills for Reproducible Science here: https://psyteachr.github.io/msc-data-skills/
 
 
 ## [Statistical Thinking for the 21st Century by Russell Poldrack](https://statsthinking21.org/) 💯 
