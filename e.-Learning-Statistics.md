@@ -1,3 +1,19 @@
+## [PsyTeachR University of Glasgow](https://psyteachr.github.io/)
+
+**What is this?**
+Excerpt from site:The psyTeachR team at the University of Glasgow School of Psychology and Institute of Neuroscience and Psychology has successfully made the transition to teaching reproducible research using R across all undergraduate and postgraduate levels. Our curriculum now emphasizes essential ‘data science’ graduate skills that have been overlooked in traditional approaches to teaching, including programming skills, data visualisation, data wrangling and reproducible reports. Students learn about probability and inference through data simulation as well as by working with real datasets.
+
+This website contains our open materials for teaching reproducible research. 
+
+Courses books:
+- Link to site here: https://psyteachr.github.io/
+- Link to Level 1 Data Skills here: https://psyteachr.github.io/ug1-practical/
+- Link to Level 2 Research Methods and Statistics Practical Skills here: https://psyteachr.github.io/ug2-practical/
+- Link to Level 3 Learning Statistical Models Through Simulation in R here:  https://psyteachr.github.io/ug3-stats/
+- Link to MSc Conversion in Psychological Studies/Science here: https://psyteachr.github.io/msc-conv-f2f/
+- Link to Data Skills for Reproducible Science here: https://psyteachr.github.io/msc-data-skills/
+
+
 ## [Statistical Thinking for the 21st Century by Russell Poldrack](https://statsthinking21.org/) 💯 
 **What is this?**
 Excerpt from site: The goal of this book is to the tell the story of statistics as it is used today by researchers around the world. It’s a different story than the one told in most introductory statistics books, which focus on teaching how to use a set of tools to acheive very specific goals. This book focuses on understanding the basic ideas of statistical thinking — a systematic way of thinking about how we describe the world and make decisions and predictions, all in the context of the inherent uncertainty that exists in the real world. It also brings to bear current methods that have only become feasible in light of the amazing increases in computational power that have happened in the last few decades. Analyses that would have taken years in the 1950’s can now be completed in a few seconds on a standard laptop computer, and this power unleashes the ability to use computer simulation to ask questions in new and powerful ways.
