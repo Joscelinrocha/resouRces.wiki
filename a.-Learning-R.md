@@ -214,9 +214,18 @@ Excerpt from e-book here: This textbook is intended to provide a comprehensive i
 
 ## [Just Enough R](https://benwhalley.github.io/just-enough-r/) 🌱
 **What is this?**
-Excerpt from e-book here:R makes it easy to work with and learn from data.
+Excerpt from e-book here: R makes it easy to work with and learn from data.
 
 It also happens to be a programmming language, but if you’re reading this, that might not be of interest. That’s OK — the goal here is not to teach programming1. The goal is to teach you just enough R to be confident to explore your data.
 
 This book uses R like any other statistics software: To work-with and visualise data, run statistical analyses, and share our results with others. To do that you don’t need more than the absolute basics of the R language itself.
 1. Link to ebook here: https://benwhalley.github.io/just-enough-r/
+
+
+## [Workshop on data analysis using R by the American Statistical Association, University of South Florida Chapter](https://r2018workshop.wixsite.com/r2018) 🌱 🌳 
+**What is this?**
+Excerpt from flyer here: The objective of this workshop was to introduce undergraduate and graduate-level students to R and How to use R and various popular packages to perform important data visualizations and analysis. November 5th - 9th,  2018 - Tampa FL.
+1. Day one recorded workshop: https://www.youtube.com/watch?v=bgG-CLTTX-o
+1. Day two recorded workshop: https://www.youtube.com/watch?v=0fOlzWlC_LM
+1. Day three recorded workshop: https://www.youtube.com/watch?v=YDCMaiLykSo
+1. Day four recorded workshop: https://www.youtube.com/watch?v=1_xbU6HmrbM
