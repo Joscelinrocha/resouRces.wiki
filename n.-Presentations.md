@@ -5,4 +5,8 @@ Excerpt from blog: Here’s a quick tip to help solve a common xaringan problem:
 1. Link to blog here: https://www.garrickadenbuie.com/blog/xaringan-tip-logo-all-slides/
 1. Template repo here: https://github.com/gadenbuie/xaringan-logo
 
-## [by Garrick Aden‑Buie](https://slides.garrickadenbuie.com/extra-special-xaringan/#1)
+## [Make your slides extra special by Garrick Aden‑Buie](https://slides.garrickadenbuie.com/extra-special-xaringan/#1) 💯 
+**What is this?**
+Fun slides walking you through how to can make your slides made though xaringan a little more fun!
+
+1. Slides link here: https://slides.garrickadenbuie.com/extra-special-xaringan/#1
