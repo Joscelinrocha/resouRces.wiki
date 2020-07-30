@@ -1,3 +1,9 @@
+## [A Gentle Guide to the Grammar of Graphics with ggplot2 by Garrick Aden-Buie](https://www.garrickadenbuie.com/talk/gentle-ggplot2-usf-asu/)
+**What is this?**
+Slides and code from workshop by Garrick. This presentation was part of a 5 day  Workshop on data analysis using R by the American Statistical Association, University of South Florida Chapter (for this workshop links visit the [learning R page](https://github.com/Joscelinrocha/Learning-R-Resources/wiki/a.-Learning-R).
+1. Link to slides here: https://pkg.garrickadenbuie.com/gentle-ggplot2/#1
+1. Link to code here: https://github.com/gadenbuie/gentle-ggplot2/
+
 ## [Modify components of a theme](https://ggplot2.tidyverse.org/reference/theme.html)
 **What is this?**
 Excerpt from site: Themes are a powerful way to customize the non-data components of your plots: i.e. titles, labels, fonts, background, gridlines, and legends. Themes can be used to give plots a consistent customized look. Modify a single plot's theme using theme(); see theme_update() if you want modify the active theme, to affect all subsequent plots. Use the themes available in complete themes if you would like to use a complete theme such as theme_bw(), theme_minimal(), and more.
