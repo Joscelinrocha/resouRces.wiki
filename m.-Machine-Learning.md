@@ -8,5 +8,11 @@ Excerpt from site: This is the website for a two-day workshop offered January 27
 
 ## [Supervised Machine Learning case studies in R by Julia Silge](https://supervised-ml-course.netlify.app/)
 **What is this?**
-Excerpt from course:Predictive modeling, or supervised machine learning, is a powerful tool for using data to make predictions about the world around us. Once you understand the basic ideas of supervised machine learning, the next step is to practice your skills so you know how to apply these techniques wisely and appropriately. In this course, you will work through four case studies using data from the real world; you will gain experience in exploratory data analysis, preparing data so it is ready for predictive modeling, training supervised machine learning models using tidymodels, and evaluating those models.
+Excerpt from course: Predictive modeling, or supervised machine learning, is a powerful tool for using data to make predictions about the world around us. Once you understand the basic ideas of supervised machine learning, the next step is to practice your skills so you know how to apply these techniques wisely and appropriately. In this course, you will work through four case studies using data from the real world; you will gain experience in exploratory data analysis, preparing data so it is ready for predictive modeling, training supervised machine learning models using tidymodels, and evaluating those models.
 1. Link to course: https://supervised-ml-course.netlify.app/
+
+## [Supervised Machine Learning for Text Analysis in R Emil Hvitfeldt & Julia Silge](https://smltar.com/)
+**What is this?**
+Excerpt from e-book: This book serves as a thorough introduction to prediction and modeling with text, along with detailed practical examples.
+1. Link to e-book: https://smltar.com/
+1. Link to repo: https://github.com/EmilHvitfeldt/smltar
