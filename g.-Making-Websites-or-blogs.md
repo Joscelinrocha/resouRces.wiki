@@ -7,7 +7,11 @@ Excerpt from blog: This tutorial will walk you through how to make your own webs
 1. Link to blog here: https://www.dsquintana.blog/free-website-in-r-easy/
 1. Link to video here: https://www.youtube.com/watch?v=ox_Ue9yzf-0
 
+## [How to build your personal academic website using opensource software by Lena V. Kremin](https://osf.io/jdv4n/)
+**What is this?**
+Excerpt from site: By following this workshop, you will go through the first steps of setting up your own academic website. Your finished website will contain your biography, photo, CV, contact information, and recent publications.
 
+1. Link to materials here: https://osf.io/jdv4n/
 
 
 ## [Mastering Shiny by Hadley Wickham](https://mastering-shiny.org/)
