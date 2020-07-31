@@ -160,6 +160,12 @@ Excerpt from e-book: This ebook is based on the second edition of Richard McElre
 
 1. Link to ebook: https://bookdown.org/content/4857/
 
+## [Statistical Rethinking 2 with Stan and R by Vincent Arel-Bundock](https://vincentarelbundock.github.io/rethinking2/)
+**What is this?**
+Excerpt from e-book: Vincent is trying to replicate (nearly) all the models in Richard McElreath’s Statistical Rethinking (2nd ed.) book using Stan, R, rstan, tidybayes, and ggplot2. This is work in progress.
+1. Link to ebook here: https://vincentarelbundock.github.io/rethinking2/
+1. Link to repo here: https://github.com/vincentarelbundock/rethinking2
+
 ## [GAM in R S by Noam Ross](https://noamross.github.io/gams-in-r-course/)
 **What is this?**
 Excerpt from site: Generalized Additive Models in R. This short course will teach you how to use these flexible, powerful tools to model data and solve data science problems. GAMs offer offer a middle ground between simple linear models and complex machine-learning techniques, allowing you to model and understand complex systems.
