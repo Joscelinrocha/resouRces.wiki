@@ -198,3 +198,16 @@ Excerpt from site: After you know what you need to get started with tidymodels, 
 **What is this?**
 Excerpt from ebook: We cover qualitative approaches, where you search for common themes within spoken or written material, and quantitative approaches where you use one or more measures to predict an outcome. Each week you will work in groups to solve problems and work towards a practical presentation of your work at the end of the semester (worth 20% of the mark), with two pieces of written coursework during the module (80% of the mark).
 1. Link to ebook here: https://benwhalley.github.io/rmip/
+
+## [Computational Toolkit for Educational Scientists by Andrew Zieffler](https://zief0002.github.io/toolkit/statistical-computation.html#statistical-computation)
+**What is this?**
+Excerpt from ebook: The first set of tools we will discuss will be related to statistical computation. Although there are many computational tools for statistical analysis, the first tools we will add to your computational toolkit is R. R is a free software environment for statistical computing and graphics. It can be installed on a variety of operating systems, including the MacOS, Windows, and UNIX platforms. To really make use of the computational power of R, we are also going to introduce you to RStudio, an open-source front-end1 to R.
+
+The initial chapters of this document will address:
+
+Installing R and RStudio;
+Getting started with R’s computational syntax;
+Wrangling data using functions from the dplyr package; and
+Visualizing data using functions from the ggplot2 package.
+
+1. Link to ebook here: https://zief0002.github.io/toolkit/statistical-computation.html#statistical-computation
