@@ -1,3 +1,9 @@
+## [An introduction to statistics in R by Mark Peterson](http://petersonbiology.com/math230Notes/dataInR.html)
+**What is this?**
+Excerpt from site: A series of tutorials by Mark Peterson for working in R
+
+1. Link to site here: http://petersonbiology.com/math230Notes/dataInR.html
+
 ## [Methods and Algorithms for Correlation Analysis in R by Dominique Makowski, Mattan S. Ben-Shachar, Indrajeet Patil, & Daniel Lüdecke](https://www.researchgate.net/publication/342978399_Methods_and_Algorithms_for_Correlation_Analysis_in_R)
 **What is this?**
 Excerpt from site: Correlations tests are arguably one of the most commonly used statistical procedures, and are used as a basis in many applications such as exploratory data analysis, structural modeling, data engineering etc. In this context, we present correlation, a toolbox for the R language(R Core Team, 2019) and part of the easy stats collection, focused on correlation analysis. 
