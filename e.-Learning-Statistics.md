@@ -1,3 +1,9 @@
+## [Statistical Modeling and Computation for Educational Scientists by Andrew Zieffler](https://zief0002.github.io/modeling/)
+**What is this?**
+Excerpt from book: The content in this “book”, as the title suggests, is related to statistical modeling and computation. More specifically, the content focuses on using the General Linear Model (GLM) to provide statistical evidence that can help answer substantive questions in the educational and social sciences. It is a book intended for applied practitioners in the educational or social sciences. The statistical content is hopefully presented in a manner that these domian scientists will find useful, including practical suggestions for analysis and the presentation of results intended to help researchers clearly communicate the results of a data analysis.
+
+1. Link to book here: https://zief0002.github.io/modeling/
+
 ## [An introduction to statistics in R by Mark Peterson](http://petersonbiology.com/math230Notes/dataInR.html)
 **What is this?**
 Excerpt from site: A series of tutorials by Mark Peterson for working in R
