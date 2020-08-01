@@ -1,3 +1,10 @@
+## [Introduction to Dataviz in R UKCLC Pre-Conference Workshop by Dr. Lauren Ackerman](https://verbingnouns.github.io/notebooks/UKCLC2020.nb.html#)
+**What is this**
+During the UKCLC 2020 Dr. Lauren Ackerman gave a preconference workshop on data visualization using R.
+
+1. Link to rmd material: https://verbingnouns.github.io/notebooks/UKCLC2020.nb.html#1_Welcome_to_Dataviz
+
+
 ## [A Gentle Guide to the Grammar of Graphics with ggplot2 by Garrick Aden-Buie](https://www.garrickadenbuie.com/talk/gentle-ggplot2-usf-asu/)
 **What is this?**
 Slides and code from workshop by Garrick. This presentation was part of a 5 day  Workshop on data analysis using R by the American Statistical Association, University of South Florida Chapter (for this workshop links visit the [learning R page](https://github.com/Joscelinrocha/Learning-R-Resources/wiki/a.-Learning-R).
