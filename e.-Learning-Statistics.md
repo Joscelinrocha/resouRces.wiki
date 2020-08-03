@@ -217,3 +217,14 @@ Wrangling data using functions from the dplyr package; and
 Visualizing data using functions from the ggplot2 package.
 
 1. Link to ebook here: https://zief0002.github.io/toolkit/statistical-computation.html#statistical-computation
+
+# Power Analysis
+This section has all resources I encounter to run power analysis regardless of them using R or not.
+
+1. **[powerLATE](https://github.com/kbansak/powerLATE)**:     
+Excerpt from site: powerLATE implements the generalized power analysis for the local average treatment effect (LATE), proposed by Bansak (2020).
+
+Power analysis is in the context of estimating the LATE (also known as the complier average causal effect, or CACE), with calculations based on a test of the null hypothesis that the LATE equals 0 with a two-sided alternative. The method uses standardized effect sizes to place a conservative bound on the power under minimal assumptions. powerLATE allows users to recover power, sample size requirements, or minimum detectable effect sizes. It also allows users to work with absolute effects rather than effect sizes, to specify an additional assumption to narrow the bounds, and to incorporate covariate adjustment.
+
+1.  **[Simulation for Power Analysis by Nick Huntington-Klein](https://nickch-k.github.io/EconometricsSlides/Week_08/Power_Simulations.html)**:       
+Excerpt from site: In this document we’ll talk about power analysis in general and how it’s done, and then we’ll go into how to perform a power analysis using simulation in R, making use of tools from the tidyverse.
