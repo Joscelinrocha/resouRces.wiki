@@ -1,5 +1,5 @@
 ## [Systematic Literature Review with quantitative analysis of scientific production: Scientometrics using R Randy Quindai](http://rstudio-pubs-static.s3.amazonaws.com/410444_09a66192d93a467cb8e67c427b8b5277.html)
-**What is this?**
+**What is this?**      
 Excerpt from ebook:
 
 1. Link to Project associated to this ebook: https://github.com/SensorNet-UFAL/slrqqanalysis
@@ -24,6 +24,7 @@ The audience of the original workshop were graduate psychology students at the U
 
 ## [R Code for Meta-Analysis Books by Wolfgang Viechtbauer](https://github.com/wviechtb/meta_analysis_books)
 Excerpt from repo: This repo contains R code to reproduce the examples and illustrations from various books on meta-analysis.
+**What is this?**        
 
 The code is provided as R Markdown documents, which are rendered to HTML files. You can download the repo and open up the HTML files with your browser. Or you can look at the files online here:
 1. Link to repo: https://github.com/wviechtb/meta_analysis_books
