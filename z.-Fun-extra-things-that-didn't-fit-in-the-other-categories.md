@@ -1,3 +1,9 @@
+## [An Introduction to Docker for R Users by Colin Fay](https://colinfay.me/docker-r-reproducibility/)
+**What is this?**
+Excerpt from blog: A quick introduction on using Docker for reproducibility in R. Disclaimer: This blog post is an introduction to Docker for beginners, and will take some shortcuts ;)
+1. Link to blog: https://colinfay.me/docker-r-reproducibility/
+
+
 ## [A Jupyter + R ( + mybinder.org) tutorial for social scientists by The Infant Lab](https://github.com/InfantLab/NotebookDemos)
 **What is this?**
 Excerpt from repo: This repository contains a Jupyter notebook file which walks you through the basics of using notebooks and RStats for reproducible data analysis. It starts with a general guide to the notebook format and how to install the necessary software. Then it goes through an example using R to load data, filter missing values, create graphs and run statistical tests.
