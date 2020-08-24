@@ -137,10 +137,17 @@ Wonderful slides  to make your figures and visualization  much clear and communi
 
 1. Slides here: https://designing-ggplots.netlify.app/#125
 
+## [colorblindr by Claire D. McWhite & Claus O. Wilke](https://github.com/clauswilke/colorblindr)
+**What is this?**
+Simulate colorblindness in production-ready R figures. 💯 
+1. Link to repo here: https://github.com/clauswilke/colorblindr
+1. Link to the simulator: http://hclwizard.org/cvdemulator/
+
 ## [Create stylish tables in R using formattable by Laura Ellis](https://www.littlemissdata.com/blog/prettytables)
 **What is this?** Blog that uses _formattable_ to crate pretty tables.
 1. Link to blog here: ttps://www.littlemissdata.com/blog/prettytables
 1. Link to repo here: https://github.com/lgellis/MiscTutorial/tree/master/Austin
+
 
 ## [Crime Mapping in R Juanjo Medina & Reka Solymosi](https://maczokni.github.io/crimemapping_textbook_bookdown/)
 **What is this?**
