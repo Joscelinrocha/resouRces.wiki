@@ -17,6 +17,10 @@ Excerpt from site: Themes are a powerful way to customize the non-data component
 
 1. Link to site here: https://ggplot2.tidyverse.org/reference/theme.html
 
+## [ggeasy](https://github.com/jonocarroll/ggeasy) 💯 
+This package makes using ggplot2 way much easier. Check it out.
+1. Link to package's site here: https://jonocarroll.github.io/ggeasy/
+
 ## [Principles & Practice of Data Visualization by Alison Hill](https://apreshill.github.io/data-vis-labs-2018/index.html)
 **What is this?**
 Excerpt from site: This is the site for sharing our Data Visualization Labs for CS631 at Oregon Health & Science University.
