@@ -1,3 +1,5 @@
+- [The magick package: Advanced Image-Processing in R](https://cran.r-project.org/web/packages/magick/vignettes/intro.html#Installing_magick): The new magick package is an ambitious effort to modernize and simplify high-quality image processing in R. It wraps the ImageMagick STL which is perhaps the most comprehensive open-source image processing library available today.
+
 - **See slides as tiles!:** if you use xaringan: install {xaringanExtra} and add this chunk to the beginning of your slides to get this nifty tile overview! (press "o" to see it:
 xaringanExtra::use)_xaringan_extra(c("title_view")  
 - [traceback](https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/traceback): By default traceback() prints the call stack of the last uncaught error, i.e., the sequence of calls that lead to the error. This is useful when an error occurs with an unidentifiable error message. It can also be used to print the current stack or arbitrary lists of deparsed calls.
