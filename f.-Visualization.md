@@ -23,6 +23,11 @@ Excerpt from site: This is the site for sharing our Data Visualization Labs for 
 It has exercises and solutions! 💯 
 1. Link to the workshop here: https://apreshill.github.io/data-vis-labs-2018/index.html
 
+## [The magick package: Advanced Image-Processing in R](https://cran.r-project.org/web/packages/magick/vignettes/intro.html#Installing_magick)
+**What is this?**
+Excerpt from Vignete:  The new magick package is an ambitious effort to modernize and simplify high-quality image processing in R. It wraps the ImageMagick STL which is perhaps the most comprehensive open-source image processing library available today.
+1. Link to vignette here: https://cran.r-project.org/web/packages/magick/vignettes/intro.html#Installing_magick
+
 ## [Making Flipbooks](https://apreshill.github.io/rmd4cdc/#1)
 **What is this?**
 Intro to what Flipbooks are and how to make them in R.
