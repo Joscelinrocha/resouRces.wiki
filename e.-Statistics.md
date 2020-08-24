@@ -205,6 +205,11 @@ Excerpt from site: After you know what you need to get started with tidymodels, 
 Excerpt from ebook: We cover qualitative approaches, where you search for common themes within spoken or written material, and quantitative approaches where you use one or more measures to predict an outcome. Each week you will work in groups to solve problems and work towards a practical presentation of your work at the end of the semester (worth 20% of the mark), with two pieces of written coursework during the module (80% of the mark).
 1. Link to ebook here: https://benwhalley.github.io/rmip/
 
+## [(What to do) When Predictors Co-Vary by Mattan S. Ben-Shachar](https://shouldbewriting.netlify.app/posts/2020-08-11-when-predictors-covary/)
+**What is this?**
+Excerpt from blog: Co-varying predictors can be a messy business. They make estimates unstable, reducing our statistical power and making interpretation more difficult. In this post I will demonstrate how ignoring the presence of co-variation between predictors when exploring our models can lead to odd results and how we might deal with this issue.
+1. Link to blog here: https://shouldbewriting.netlify.app/posts/2020-08-11-when-predictors-covary/
+
 ## [Computational Toolkit for Educational Scientists by Andrew Zieffler](https://zief0002.github.io/toolkit/statistical-computation.html#statistical-computation)
 **What is this?**
 Excerpt from ebook: The first set of tools we will discuss will be related to statistical computation. Although there are many computational tools for statistical analysis, the first tools we will add to your computational toolkit is R. R is a free software environment for statistical computing and graphics. It can be installed on a variety of operating systems, including the MacOS, Windows, and UNIX platforms. To really make use of the computational power of R, we are also going to introduce you to RStudio, an open-source front-end1 to R.
@@ -228,3 +233,5 @@ Power analysis is in the context of estimating the LATE (also known as the compl
 
 1.  **[Simulation for Power Analysis by Nick Huntington-Klein](https://nickch-k.github.io/EconometricsSlides/Week_08/Power_Simulations.html)**:       
 Excerpt from site: In this document we’ll talk about power analysis in general and how it’s done, and then we’ll go into how to perform a power analysis using simulation in R, making use of tools from the tidyverse.
+
+
