@@ -1,3 +1,8 @@
+- [colorblindr by Claire D. McWhite & Claus O. Wilke](https://github.com/clauswilke/colorblindr)
+**What is this?**
+Simulate colorblindness in production-ready R figures. 💯 
+1. Link to repo here: https://github.com/clauswilke/colorblindr
+1. Link to the simulator: http://hclwizard.org/cvdemulator/
 - [ggeasy](https://github.com/jonocarroll/ggeasy) 💯 
 This package makes using ggplot2 way much easier. Check it out.
 1. Link to package's site here: https://jonocarroll.github.io/ggeasy/
