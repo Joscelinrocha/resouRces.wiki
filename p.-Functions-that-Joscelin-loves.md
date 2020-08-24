@@ -1,3 +1,5 @@
+- See slides as tiles!:if you use xaringan: install {xaringanExtra} and add this chunk to the beginning of your slides to get this nifty tile overview! (press "o" to see it:
+xaringanExtra::use)_xaringan_extra(c("title_view")  
 - [traceback](https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/traceback): By default traceback() prints the call stack of the last uncaught error, i.e., the sequence of calls that lead to the error. This is useful when an error occurs with an unidentifiable error message. It can also be used to print the current stack or arbitrary lists of deparsed calls.
 
 - [debug](https://stat.ethz.ch/R-manual/R-devel/library/base/html/debug.html): Set, unset or query the debugging flag on a function. The text and condition arguments are the same as those that can be supplied via a call to browser. They can be retrieved by the user once the browser has been entered, and provide a mechanism to allow users to identify which breakpoint has been activated.
