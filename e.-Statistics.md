@@ -126,7 +126,31 @@ Excerpt from site: Correlations tests are arguably one of the most commonly used
 modelsummary creates beautiful and customizable tables to summarize statistical models in R.
 Results from several models are presented side-by-side. Tables can be echoed to the R console or viewed in the RStudio Viewer. They can be saved to HTML, PDF, Text/Markdown, LaTeX, MS Word, RTF, JPG, and PNG formats. Tables can easily be embedded in dynamic document pipelines like Rmarkdown, knitr, or Sweave.
 
-1. Link to site: https://vincentarelbundock.github.io/modelsummary/
+1. Link to site: https://vincentarelbundock.github.io/modelsummary/ 
+
+## [Pckages for Exploratory Data Analysis](https://journal.r-project.org/archive/2019/RJ-2019-033/RJ-2019-033.pdf)💯 
+**What is this?**
+This is a list of all the packages mentioned in the "The Landscape of R Packages for Automated Exploratory Data Analysis" article by Mateusz Staniak & Przemysław Biecek. Check the paper out! 
+1. The arsenal package (Heinzen et al., 2019): https://cran.r-project.org/web/packages/arsenal/arsenal.pdf
+1. The autoEDA package (Horn, 2018a): https://github.com/XanderHorn/autoEDA
+1. The DataExplorer (Cui, 2019): https://cran.r-project.org/package=DataExplorer
+1. The dataMaid (Petersen and Ekstrom, 2018): https://cran.r-project.org/package=dataMaid
+1. The dlookr (Ryu, 2019) package: https://cran.r-project.org/package=dlookr
+1. The ExPanDaR package (Gassen, 2018): https://github.com/joachim-gassen/ExPanDaR
+1. The explore package (Krasser, 2019): https://cran.r-project.org/package=explore
+1. The exploreR package (Coates, 2016): https://cran.r-project.org/package=exploreR
+1. The package funModeling (Casas, 2019): https://cran.r-project.org/package=funModeling
+1. The inspectdf package (Rushworth, 2019): https://cran.r-project.org/package=inspectdf
+1. The RtutoR package (Nair, 2018a): https://cran.r-project.org/package=RtutoR
+1. The SmartEDA package (Ubrangala et al., 2018): https://cran.r-project.org/package=SmartEDA
+1. The summarytools package (Comtois, 2019): https://cran.r-project.org/package=summarytools
+1. The package visdat (Tierney, 2017): https://cran.r-project.org/web/packages/visdat/index.html
+1. The xray (Seibelt, 2017) package: https://cran.r-project.org/package=xray
+1. The package tableone (Yoshida and Bohn., 2018): https://cran.r-project.org/package=tableone
+1. The describe function from describer package (Hendricks, 2015): https://cran.r-project.org/package=describer
+1. The skimr (Quinn et al., 2019) package: https://cran.r-project.org/package=skimr
+1. The prettyR (Lemon and Grosjean, 2018) package: https://cran.r-project.org/package=prettyR
+1. The package Hmisc (Harrell Jr et al., 2019) Describe function: https://cran.r-project.org/package=Hmisc
 
 ## [PSYCH 252: Statistical Methods at Stanford University](https://psych252.github.io/)
 **What is this?**
