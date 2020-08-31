@@ -76,3 +76,10 @@ Start looking at missing data?,
 Explore missingness mechanisms?,
 Model missingness?
 1. Link to site here: https://cran.r-project.org/web/packages/naniar/vignettes/getting-started-w-naniar.html
+
+## [Data Science in a Box by Mine Çetinkaya-Rundel](https://datasciencebox.org/)
+**What is it?**
+Excerpt from site: The core content of the course focuses on data acquisition and wrangling, exploratory data analysis, data visualization, inference, modelling, and effective communication of results. Time permitting, the course also introduces additional concepts and tools like interactive visualization and reporting, text analysis, and Bayesian inference. 
+
+1. Link to site: https://datasciencebox.org/
+1. Link to repo: https://github.com/rstudio-education/datascience-box
