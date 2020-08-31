@@ -219,3 +219,7 @@ Here is a list of video tutorial by Sharon by categories:
 1. [Animations in R ](https://www.youtube.com/watch?v=HUgaP8iHfvw&list=PL7D2RMSmRO9JOvPC1gbA8Mc3azvSfm8Vv&index=20) 💯 
 1. [Easy dashboards with flexdashboard](https://www.youtube.com/watch?v=gFOjFRcouVU&list=PL7D2RMSmRO9JOvPC1gbA8Mc3azvSfm8Vv&index=31&t=0s) 💯 
 1. [How to create easy interactive scatter plots with taucharts](https://www.youtube.com/watch?v=XkKHN44_JNo&list=PL7D2RMSmRO9JOvPC1gbA8Mc3azvSfm8Vv&index=33&t=0s)
+
+# Palettes
+##[PNWColors](https://github.com/jakelawlor/PNWColors): A Pacific Northwest inspired R color palette package 💯 
+
