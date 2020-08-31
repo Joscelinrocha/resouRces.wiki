@@ -180,6 +180,15 @@ Excerpt from course: The goal of this course is to give you the skills to do the
 
 1. Link to course here: https://pagepiccinini.com/r-course/
 
+## [R For SNA by Eric Brewe](https://ericbrewe.com/courses/rforsna/)
+**What is this?**
+Excerpt from site: This workshop was designed to help get you started on using R to analyze social network data.
+
+1. Link to three workshops: https://ericbrewe.com/courses/rforsna/
+1. Link to Workshop 1: https://ericbrewe.com/courses/rforsna/ws1/
+1. Link to Workshop 2: https://ericbrewe.com/courses/rforsna/ws2/
+1. Link to Workshop 3: https://ericbrewe.com/courses/rforsna/ws3/
+
 ## [r-statistics.co by Selva Prabhakaran](https://r-statistics.co/)
 **What is this?**
 Excerpt from site: An educational resource for those seeking knowledge related to machine learning and statistical computing in R. Here, you will find quality articles, with working R code and examples, where, the goal is to make the #rstats concepts clear and as simple as possible.
