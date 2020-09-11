@@ -89,6 +89,16 @@ Excerpt from site:
 This is the online version of work-in-progress 3rd edition of “ggplot2: elegant graphics for data analysis”
 1. Web-book link here: https://ggplot2-book.org/
 
+## [How to pick more beautiful colors for your data visualizations by Lisa Charlotte Rost](https://blog.datawrapper.de/beautifulcolors/) 💯 💯 
+**What is this?**
+Excerpt from blog: Choosing good colors for your charts is hard. This article tries to make it easier.
+
+I want you to feel more confident in your color choices. And if you have no sense for colors at all, here’s my attempt to help you find good ones anyway. We’ll talk about common color mistakes I see out there in the wild, and how to avoid them.
+
+This is not the right article for you if you’re trying to find good gradients or shades. But if you need to find beautiful, distinctive colors for different categories (e.g. continents, industries, bird species) for your line charts, pie charts, stacked bar charts, etc., read on.
+
+1. Link to blog here: https://blog.datawrapper.de/beautifulcolors/
+
 ## [Introduction to Dataviz in R UKCLC Pre-Conference Workshop by Dr. Lauren Ackerman](https://verbingnouns.github.io/notebooks/UKCLC2020.nb.html#)
 **What is this**
 During the UKCLC 2020 Dr. Lauren Ackerman gave a preconference workshop on data visualization using R.
