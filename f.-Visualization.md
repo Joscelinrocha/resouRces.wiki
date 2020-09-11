@@ -1,15 +1,116 @@
+## [A Gentle Guide to the Grammar of Graphics with ggplot2 by Garrick Aden-Buie](https://www.garrickadenbuie.com/talk/gentle-ggplot2-usf-asu/)
+**What is this?**
+Slides and code from workshop by Garrick. This presentation was part of a 5 day  Workshop on data analysis using R by the American Statistical Association, University of South Florida Chapter (for this workshop links visit the [learning R page](https://github.com/Joscelinrocha/Learning-R-Resources/wiki/a.-Learning-R).
+1. Link to slides here: https://pkg.garrickadenbuie.com/gentle-ggplot2/#1
+1. Link to code here: https://github.com/gadenbuie/gentle-ggplot2/
+
+
+## [Align the assignment operators within a highlighted area](https://github.com/seasmith/AlignAssign)
+**What is this?**
+Technically not a visualization resource but once you use it on your script, it is so pleasant to look at (at least for me).
+1. Link to animations here: https://github.com/seasmith/AlignAssign
+
+## [An Introduction to Hierarchical Modeling](http://mfviz.com/hierarchical-models/)
+**What is this?**
+This project was built by Michael Freeman, a faculty member at the University of Washington Information School.
+1. All code for this project is on GitHub here: https://github.com/mkfreeman/hierarchical-models/
+
+## [Advanced data visualization with R and ggplot2 a practical by Yan Holtz ](https://www.yan-holtz.com/PDF/Ggplot2_advancedTP_correction.html)
+**What is this?**
+Excerpt from site: It allows to go further with ggplot2: annotation, theme customization, color palette, output formats, scales, and more.
+1. Post here: https://www.yan-holtz.com/PDF/Ggplot2_advancedTP_correction.html
+
+
+## [Basic usage of tidycensus--a vignette](https://walker-data.com/tidycensus/articles/basic-usage.html)
+**What is this?**
+Excerpt from vignette: There are two major functions implemented in tidycensus: get_decennial, which grants access to the 1990, 2000, and 2010 decennial US Census APIs, and get_acs, which grants access to the 5-year American Community Survey APIs.
+
+1. Link to vignette here: https://walker-data.com/tidycensus/articles/basic-usage.html
+
+## [colorblindr by Claire D. McWhite & Claus O. Wilke](https://github.com/clauswilke/colorblindr)
+**What is this?**
+Simulate colorblindness in production-ready R figures. 💯 
+1. Link to repo here: https://github.com/clauswilke/colorblindr
+1. Link to the simulator: http://hclwizard.org/cvdemulator/
+
+## [Crazy graphs](https://paulvanderlaken.com/2018/08/27/xenographics-unusual-charts-and-maps/)
+**What is this?**
+Awesome crazy graph!!
+1. Link to site here: https://paulvanderlaken.com/2018/08/27/xenographics-unusual-charts-and-maps/ 
+
+## [Create stylish tables in R using formattable by Laura Ellis](https://www.littlemissdata.com/blog/prettytables)
+**What is this?** Blog that uses _formattable_ to crate pretty tables.
+1. Link to blog here: ttps://www.littlemissdata.com/blog/prettytables
+1. Link to repo here: https://github.com/lgellis/MiscTutorial/tree/master/Austin
+
+
+## [Crime Mapping in R Juanjo Medina & Reka Solymosi](https://maczokni.github.io/crimemapping_textbook_bookdown/)
+**What is this?**
+Excerpt from site: This workbook contains the lab materials and homework assignments for an introduction to crime mapping course designed for LAWS31152 and 60142 Crime Mapping, an optional module open to 3rd year undergraduates on the BA Criminology programme as well as postgraduates on the MA and MRes Criminology programmes at the University of Manchester.
+1.Link to web-book here: https://maczokni.github.io/crimemapping_textbook_bookdown/
+
+## [Data Visualization: A practical introduction by Kieran Healy](https://www.data-to-viz.com/)
+**What is this?**
+Excerpt from site: 
+This book is a hands-on introduction to the principles and practice of looking at and presenting data using R and ggplot. R is a powerful, widely used, and freely available programming language for data analysis. You may be interested in exploring ggplot after having used R before, or be entirely new to both R and ggplot and just want to graph your data. I do not assume you have any prior knowledge of R.
+
+1. Free web-book here: https://socviz.co/index.html#preface
+1. Buy book here: [Link to Amazon](https://www.amazon.com/gp/product/0691181624/ref=as_li_tl?ie=UTF8&tag=kieranhealysw-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0691181624&linkId=16d53b3cc1ec3bc3aac60b27c29b92e8)
+
+## [Data Visualization course by Andrew Heiss](https://datavizm20.classes.andrewheiss.com/syllabus/)
+**What is this?**
+Excerpt from site:
+In this class, you’ll learn how to use industry-standard graphic and data design techniques to create beautiful, understandable visualizations and uncover truth in data.
+
+By the end of this course, you will become (1) literate in data and graphic design principles, and (2) an ethical data communicator, by producing beautiful, powerful, and clear visualizations of your own data.
+1. E-course here:  https://datavizm20.classes.andrewheiss.com/syllabus/
+
+## [Designing ggplots making clear figures that communicate by Malcolm Barrett](https://designing-ggplots.netlify.app/#1)
+**What is this?**
+Wonderful slides  to make your figures and visualization  much clear and communicative. I visit it quite often.
+
+1. Slides here: https://designing-ggplots.netlify.app/#1
+
+
+## [Geocomputation with R by Robin Lovelace, Jakub Nowosad, Jannes Muenchow](https://geocompr.robinlovelace.net/)
+**What is this?**
+Excerpt from ebook: This book is about using the power of computers to do things with geographic data. It teaches a range of spatial skills, including: reading, writing and manipulating geographic data; making static and interactive maps; applying geocomputation to solve real-world problems; and modeling geographic phenomena.     
+I added this one here because it is a nice resource to make map but it teaches way more than that :)
+1. Link to free ebook: https://geocompr.robinlovelace.net/
+1. You can buy the book from [CRC Press](https://www.routledge.com/Geocomputation-with-R/Lovelace-Nowosad-Muenchow/p/book/9781138304512?utm_source=crcpress.com&utm_medium=referral),[Wordery](https://wordery.com/geocomputation-with-r-robin-lovelace-9781138304512), or [Amazon](https://www.amazon.com/Geocomputation-Chapman-Hall-Robin-Lovelace/dp/1138304514/#ace-2093936695).
+
+## [ggeasy](https://github.com/jonocarroll/ggeasy) 💯 
+This package makes using ggplot2 way much easier. Check it out.
+1. Link to package's site here: https://jonocarroll.github.io/ggeasy/
+
+## [ggplot2: Elegant Graphics for Data Analysis by Hadley Wickham](https://ggplot2-book.org/)
+**What is this?**
+Excerpt from site: 
+This is the online version of work-in-progress 3rd edition of “ggplot2: elegant graphics for data analysis”
+1. Web-book link here: https://ggplot2-book.org/
+
 ## [Introduction to Dataviz in R UKCLC Pre-Conference Workshop by Dr. Lauren Ackerman](https://verbingnouns.github.io/notebooks/UKCLC2020.nb.html#)
 **What is this**
 During the UKCLC 2020 Dr. Lauren Ackerman gave a preconference workshop on data visualization using R.
 
 1. Link to rmd material: https://verbingnouns.github.io/notebooks/UKCLC2020.nb.html#1_Welcome_to_Dataviz
 
-
-## [A Gentle Guide to the Grammar of Graphics with ggplot2 by Garrick Aden-Buie](https://www.garrickadenbuie.com/talk/gentle-ggplot2-usf-asu/)
+## [Introduction to rbokeh--a vignette](https://hafen.github.io/rbokeh/articles/rbokeh.html)
 **What is this?**
-Slides and code from workshop by Garrick. This presentation was part of a 5 day  Workshop on data analysis using R by the American Statistical Association, University of South Florida Chapter (for this workshop links visit the [learning R page](https://github.com/Joscelinrocha/Learning-R-Resources/wiki/a.-Learning-R).
-1. Link to slides here: https://pkg.garrickadenbuie.com/gentle-ggplot2/#1
-1. Link to code here: https://github.com/gadenbuie/gentle-ggplot2/
+Excerpt from vignette: Bokeh is a visualization library that provides a flexible and powerful declarative framework for creating web-based plots. Bokeh renders plots using HTML canvas and provides many mechanisms for interactivity. Bokeh has interfaces in Python, Scala, Julia, and now R.
+The Bokeh library is written and maintained by the Bokeh Core Team consisting of several members of Continuum Analytics and other members of the open source community. The rbokeh package is written and maintained by Ryan Hafen (@hafenstats) with several contributions from others. 
+1. Link to vignette here: https://hafen.github.io/rbokeh/articles/rbokeh.html
+
+## [Leaflet for R--a vignette](https://rstudio.github.io/leaflet/)
+**What is this?**
+Excerpt from vignette: Leaflet is one of the most popular open-source JavaScript libraries for interactive maps. It’s used by websites ranging from The New York Times and The Washington Post to GitHub and Flickr, as well as GIS specialists like OpenStreetMap, Mapbox, and CartoDB.
+This R package makes it easy to integrate and control Leaflet maps in R.
+1. Link to vignette here: https://rstudio.github.io/leaflet/
+
+## [Making Flipbooks](https://apreshill.github.io/rmd4cdc/#1)
+**What is this?**
+Intro to what Flipbooks are and how to make them in R.
+1. Link to website: https://evamaerey.github.io/flipbooks/about
 
 ## [Modify components of a theme](https://ggplot2.tidyverse.org/reference/theme.html)
 **What is this?**
@@ -17,30 +118,11 @@ Excerpt from site: Themes are a powerful way to customize the non-data component
 
 1. Link to site here: https://ggplot2.tidyverse.org/reference/theme.html
 
-## [ggeasy](https://github.com/jonocarroll/ggeasy) 💯 
-This package makes using ggplot2 way much easier. Check it out.
-1. Link to package's site here: https://jonocarroll.github.io/ggeasy/
-
-## [Principles & Practice of Data Visualization by Alison Hill](https://apreshill.github.io/data-vis-labs-2018/index.html)
+## [Penn MUSA Masterclass: 3D Mapping and Visualization with R by Rayshader & Tyler Morgan-Wall](https://github.com/tylermorganwall/MusaMasterclass)
 **What is this?**
-Excerpt from site: This is the site for sharing our Data Visualization Labs for CS631 at Oregon Health & Science University.
-It has exercises and solutions! 💯 
-1. Link to the workshop here: https://apreshill.github.io/data-vis-labs-2018/index.html
+Tutorial to create 3d maps using R.
 
-## [The magick package: Advanced Image-Processing in R](https://cran.r-project.org/web/packages/magick/vignettes/intro.html#Installing_magick)
-**What is this?**
-Excerpt from Vignete:  The new magick package is an ambitious effort to modernize and simplify high-quality image processing in R. It wraps the ImageMagick STL which is perhaps the most comprehensive open-source image processing library available today.
-1. Link to vignette here: https://cran.r-project.org/web/packages/magick/vignettes/intro.html#Installing_magick
-
-## [Making Flipbooks](https://apreshill.github.io/rmd4cdc/#1)
-**What is this?**
-Intro to what Flipbooks are and how to make them in R.
-1. Link to website: https://evamaerey.github.io/flipbooks/about
-
-## [The Evolution of a ggplot (Ep. 1) by Cédric](https://cedricscherer.netlify.app/2019/05/17/the-evolution-of-a-ggplot-ep.-1/)
-**What is this?**
-Excerpt from the blog: In this series of blog posts, I aim to show you how to turn a default ggplot into a plot that visualizes information in an appealing and easily understandable way. The goal of each blog post is to provide a step-by-step tutorial explaining how my visualization have evolved from a typical basic ggplot. All plots are going to be created with 100% {ggplot2} and 0% Inkscape.
-1. Lunk to blog: https://cedricscherer.netlify.app/2019/05/17/the-evolution-of-a-ggplot-ep.-1/
+1. Link to repo here: https://github.com/tylermorganwall/MusaMasterclass
 
 ## [Plotly R Open Source Graphing Library](https://plotly.com/r/) 💯 
 **What is this?**
@@ -48,6 +130,18 @@ Excerpt from the site: Plotly's R graphing library makes interactive, publicatio
 Plotly.R is free and open source and you can view the source, report issues or contribute on GitHub.
 
 1. Link to site: https://plotly.com/r/
+
+## [Plotting ’timeSeries’ Objects by Diethelm Wurtz and Tobias Setz](https://cran.r-project.org/web/packages/timeSeries/vignettes/timeSeriesPlot.pdf)
+**What it is this**
+Excerpt: The Rmetrics timeDate and timeSeries packages are workhorses to deal with
+chronological objects. 
+1. https://cran.r-project.org/web/packages/timeSeries/vignettes/timeSeriesPlot.pdf
+
+## [Principles & Practice of Data Visualization by Alison Hill](https://apreshill.github.io/data-vis-labs-2018/index.html)
+**What is this?**
+Excerpt from site: This is the site for sharing our Data Visualization Labs for CS631 at Oregon Health & Science University.
+It has exercises and solutions! 💯 
+1. Link to the workshop here: https://apreshill.github.io/data-vis-labs-2018/index.html
 
 ## [R Graphics Cookbook, 2nd edition by Winston Chang](https://r-graphics.org/)
 **What is this?**
@@ -61,140 +155,32 @@ How to resize plots in R markdown
 
 1. Link to blog: https://alyssasfu.wordpress.com/2015/04/03/resizing-plots-in-r-markdown/
 
-## [Designing ggplots making clear figures that communicate](https://designing-ggplots.netlify.app/#1)
+
+## [The Evolution of a ggplot (Ep. 1) by Cédric](https://cedricscherer.netlify.app/2019/05/17/the-evolution-of-a-ggplot-ep.-1/)
 **What is this?**
-Wonderful slides to design ggplots?
-1. https://designing-ggplots.netlify.app/#1
-
-## [Crazy graphs](https://paulvanderlaken.com/2018/08/27/xenographics-unusual-charts-and-maps/)
-**What is this?**
-Awesome crazy graph!!
-1. Link to site here: https://paulvanderlaken.com/2018/08/27/xenographics-unusual-charts-and-maps/ 
-
-## [Align the assignment operators within a highlighted area](https://github.com/seasmith/AlignAssign)
-**What is this?**
-Technically not a visualization resource but once you use it on your script, it is so pleasant to look at (at least for me).
-1. Link to animations here: https://github.com/seasmith/AlignAssign
-
-## [ggplot2: Elegant Graphics for Data Analysis by Hadley Wickham](https://ggplot2-book.org/)
-**What is this?**
-Excerpt from site: 
-This is the online version of work-in-progress 3rd edition of “ggplot2: elegant graphics for data analysis”
-1. Web-book link here: https://ggplot2-book.org/
-
-## [Data Visualization course by Andrew Heiss](https://datavizm20.classes.andrewheiss.com/syllabus/)
-**What is this?**
-Excerpt from site:
-In this class, you’ll learn how to use industry-standard graphic and data design techniques to create beautiful, understandable visualizations and uncover truth in data.
-
-By the end of this course, you will become (1) literate in data and graphic design principles, and (2) an ethical data communicator, by producing beautiful, powerful, and clear visualizations of your own data.
-1. E-course here:  https://datavizm20.classes.andrewheiss.com/syllabus/
-
-## [Visualization innovations: Waffleplots and Swarmplots](https://paulvanderlaken.com/2019/01/25/visualization-innovation-waffleplots-and-swarmplots-aka-beeplots/)
-**What is this?**
-Fun blog about how to make Waffleplots and swarmplots
-1. Link to blog here: https://paulvanderlaken.com/2019/01/25/visualization-innovation-waffleplots-and-swarmplots-aka-beeplots/
-
-## [Teaching material:  Data analytics and visualization by Yan Holtz](https://www.yan-holtz.com/teaching)
-**What is this?**
-Wonderful site to give you and intro to ggplot and even github! Check it out!!!
-1. Website here: https://www.yan-holtz.com/teaching
-
-## [From Data to Viz](https://www.data-to-viz.com/)
-**What is this?**
-Excerpt from site: 
-From Data to Viz leads you to the most appropriate graph for your data. It links to the code to build it and lists common caveats you should avoid.
-1. Website here: https://www.data-to-viz.com/
-
-## [Data Visualization: A practical introduction by Kieran Healy](https://www.data-to-viz.com/)
-**What is this?**
-Excerpt from site: 
-This book is a hands-on introduction to the principles and practice of looking at and presenting data using R and ggplot. R is a powerful, widely used, and freely available programming language for data analysis. You may be interested in exploring ggplot after having used R before, or be entirely new to both R and ggplot and just want to graph your data. I do not assume you have any prior knowledge of R.
-
-1. Free web-book here: https://socviz.co/index.html#preface
-1. Buy book here: [Link to Amazon](https://www.amazon.com/gp/product/0691181624/ref=as_li_tl?ie=UTF8&tag=kieranhealysw-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=0691181624&linkId=16d53b3cc1ec3bc3aac60b27c29b92e8)
-
-## [Fundamentals of Data Visualization by Claus O. Wilke](https://serialmentor.com/dataviz/)
-**What is this?**
-Excerpt from site: The book is meant as a guide to making visualizations that accurately reflect the data, tell a story, and look professional. It has grown out of my experience of working with students and postdocs in my laboratory on thousands of data visualizations. Over the years, I have noticed that the same issues arise over and over. I have attempted to collect my accumulated knowledge from these interactions in the form of this book.
-
-1. Free web-book here: https://serialmentor.com/dataviz/
-1. Buy book here: [Link to Amazon](https://www.amazon.com/gp/product/1492031089)
-
-## [An Introduction to Hierarchical Modeling](http://mfviz.com/hierarchical-models/)
-**What is this?**
-This project was built by Michael Freeman, a faculty member at the University of Washington Information School.
-1. All code for this project is on GitHub here: https://github.com/mkfreeman/hierarchical-models/
-
-## [Advanced data visualization with R and ggplot2 a practical by Yan Holtz ](https://www.yan-holtz.com/PDF/Ggplot2_advancedTP_correction.html)
-**What is this?**
-Excerpt from site: It allows to go further with ggplot2: annotation, theme customization, color palette, output formats, scales, and more.
-1. Post here: https://www.yan-holtz.com/PDF/Ggplot2_advancedTP_correction.html
-
-## [Designing ggplots making clear figures that communicate by Malcolm Barrett](https://designing-ggplots.netlify.app/#125)
-**What is this?**
-Wonderful slides  to make your figures and visualization  much clear and communicative. I visit it quite often.
-
-1. Slides here: https://designing-ggplots.netlify.app/#125
-
-## [colorblindr by Claire D. McWhite & Claus O. Wilke](https://github.com/clauswilke/colorblindr)
-**What is this?**
-Simulate colorblindness in production-ready R figures. 💯 
-1. Link to repo here: https://github.com/clauswilke/colorblindr
-1. Link to the simulator: http://hclwizard.org/cvdemulator/
-
-## [Create stylish tables in R using formattable by Laura Ellis](https://www.littlemissdata.com/blog/prettytables)
-**What is this?** Blog that uses _formattable_ to crate pretty tables.
-1. Link to blog here: ttps://www.littlemissdata.com/blog/prettytables
-1. Link to repo here: https://github.com/lgellis/MiscTutorial/tree/master/Austin
-
-
-## [Crime Mapping in R Juanjo Medina & Reka Solymosi](https://maczokni.github.io/crimemapping_textbook_bookdown/)
-**What is this?**
-Excerpt from site: This workbook contains the lab materials and homework assignments for an introduction to crime mapping course designed for LAWS31152 and 60142 Crime Mapping, an optional module open to 3rd year undergraduates on the BA Criminology programme as well as postgraduates on the MA and MRes Criminology programmes at the University of Manchester.
-1.Link to web-book here: https://maczokni.github.io/crimemapping_textbook_bookdown/
-
-## [Plotting ’timeSeries’ Objects by Diethelm Wurtz and Tobias Setz](https://cran.r-project.org/web/packages/timeSeries/vignettes/timeSeriesPlot.pdf)
-**What it is this**
-Excerpt: The Rmetrics timeDate and timeSeries packages are workhorses to deal with
-chronological objects. 
-1. https://cran.r-project.org/web/packages/timeSeries/vignettes/timeSeriesPlot.pdf
+Excerpt from the blog: In this series of blog posts, I aim to show you how to turn a default ggplot into a plot that visualizes information in an appealing and easily understandable way. The goal of each blog post is to provide a step-by-step tutorial explaining how my visualization have evolved from a typical basic ggplot. All plots are going to be created with 100% {ggplot2} and 0% Inkscape.
+1. Lunk to blog: https://cedricscherer.netlify.app/2019/05/17/the-evolution-of-a-ggplot-ep.-1/
 
 ## [The grobblR package to make graph for PDF docs](https://github.com/calvinmfloyd/grobblR)
 **What is this?**
 Excerpt from readm.me: The grobblR package allows R users the ability to intuitively create flexible, reproducible PDF reports comprised of aesthetically pleasing tables, images, plots and/or text. This is done by implementing grobs from the grid and gridExtra packages.
 1. Link to repo: https://github.com/calvinmfloyd/grobblR
 
-## [Introduction to rbokeh--a vignette](https://hafen.github.io/rbokeh/articles/rbokeh.html)
+## [The magick package: Advanced Image-Processing in R](https://cran.r-project.org/web/packages/magick/vignettes/intro.html#Installing_magick)
 **What is this?**
-Excerpt from vignette: Bokeh is a visualization library that provides a flexible and powerful declarative framework for creating web-based plots. Bokeh renders plots using HTML canvas and provides many mechanisms for interactivity. Bokeh has interfaces in Python, Scala, Julia, and now R.
-The Bokeh library is written and maintained by the Bokeh Core Team consisting of several members of Continuum Analytics and other members of the open source community. The rbokeh package is written and maintained by Ryan Hafen (@hafenstats) with several contributions from others. 
-1. Link to vignette here: https://hafen.github.io/rbokeh/articles/rbokeh.html
+Excerpt from Vignete:  The new magick package is an ambitious effort to modernize and simplify high-quality image processing in R. It wraps the ImageMagick STL which is perhaps the most comprehensive open-source image processing library available today.
+1. Link to vignette here: https://cran.r-project.org/web/packages/magick/vignettes/intro.html#Installing_magick
 
-## [Geocomputation with R by Robin Lovelace, Jakub Nowosad, Jannes Muenchow](https://geocompr.robinlovelace.net/)
+## [Teaching material:  Data analytics and visualization by Yan Holtz](https://www.yan-holtz.com/teaching)
 **What is this?**
-Excerpt from ebook: This book is about using the power of computers to do things with geographic data. It teaches a range of spatial skills, including: reading, writing and manipulating geographic data; making static and interactive maps; applying geocomputation to solve real-world problems; and modeling geographic phenomena.     
-I added this one here because it is a nice resource to make map but it teaches way more than that :)
-1. Link to free ebook: https://geocompr.robinlovelace.net/
-1. You can buy the book from [CRC Press](https://www.routledge.com/Geocomputation-with-R/Lovelace-Nowosad-Muenchow/p/book/9781138304512?utm_source=crcpress.com&utm_medium=referral),[Wordery](https://wordery.com/geocomputation-with-r-robin-lovelace-9781138304512), or [Amazon](https://www.amazon.com/Geocomputation-Chapman-Hall-Robin-Lovelace/dp/1138304514/#ace-2093936695).
+Wonderful site to give you and intro to ggplot and even github! Check it out!!!
+1. Website here: https://www.yan-holtz.com/teaching
 
-## [Leaflet for R--a vignette](https://rstudio.github.io/leaflet/)
+## [Visualization innovations: Waffleplots and Swarmplots](https://paulvanderlaken.com/2019/01/25/visualization-innovation-waffleplots-and-swarmplots-aka-beeplots/)
 **What is this?**
-Excerpt from vignette: Leaflet is one of the most popular open-source JavaScript libraries for interactive maps. It’s used by websites ranging from The New York Times and The Washington Post to GitHub and Flickr, as well as GIS specialists like OpenStreetMap, Mapbox, and CartoDB.
-This R package makes it easy to integrate and control Leaflet maps in R.
-1. Link to vignette here: https://rstudio.github.io/leaflet/
+Fun blog about how to make Waffleplots and swarmplots
+1. Link to blog here: https://paulvanderlaken.com/2019/01/25/visualization-innovation-waffleplots-and-swarmplots-aka-beeplots/
 
-## [Basic usage of tidycensus--a vignette](https://walker-data.com/tidycensus/articles/basic-usage.html)
-**What is this?**
-Excerpt from vignette: There are two major functions implemented in tidycensus: get_decennial, which grants access to the 1990, 2000, and 2010 decennial US Census APIs, and get_acs, which grants access to the 5-year American Community Survey APIs.
-
-1. Link to vignette here: https://walker-data.com/tidycensus/articles/basic-usage.html
-
-## [Penn MUSA Masterclass: 3D Mapping and Visualization with R by Rayshader & Tyler Morgan-Wall](https://github.com/tylermorganwall/MusaMasterclass)
-**What is this?**
-Tutorial to create 3d maps using R.
-
-1. Link to repo here: https://github.com/tylermorganwall/MusaMasterclass
 
 ## Making map plots
 **What is this?**
