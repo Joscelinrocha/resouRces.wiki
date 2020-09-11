@@ -23,6 +23,11 @@ Excerpt from e-book: the book will provide some evidence along with R code for o
 
 1. Link to ebook: https://rpsystats.com/
 
+## [Bayesian Data Analysis course by Aki Vehtari](https://avehtari.github.io/BDA_course_Aalto/)
+**What is this?**
+Excerpt from course site: This is the web page for the Bayesian Data Analysis course at Aalto (CS-E5710) by Aki Vehtari.
+1. Link to course: https://avehtari.github.io/BDA_course_Aalto/
+1. Electronic book for course here: https://users.aalto.fi/~ave/BDA3.pdf
 
 ## [Broadening Your Statistical Horizons Generalized Linear Models and Multilevel Models Julie Legler and Paul Roback](https://bookdown.org/roback/bookdown-bysh/)
 **What is this?**
