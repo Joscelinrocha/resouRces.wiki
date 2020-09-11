@@ -16,3 +16,8 @@ Excerpt from course: Predictive modeling, or supervised machine learning, is a p
 Excerpt from e-book: This book serves as a thorough introduction to prediction and modeling with text, along with detailed practical examples.
 1. Link to e-book: https://smltar.com/
 1. Link to repo: https://github.com/EmilHvitfeldt/smltar
+
+## [Tidymodels, Virtually: An Introduction to Machine Learning with Tidymodels by Dr. Alison Hill](https://tmv.netlify.app/site/)
+**What is this?**
+Excerpt from site: This four-hour pre-conference short course will provide a gentle introduction to machine learning with R using the modern suite of predictive modeling packages called tidymodels. We will build, evaluate, compare, and tune predictive models. Along the way, we’ll learn about key concepts in machine learning including overfitting, the holdout method, the bias-variance trade-off, ensembling, cross-validation, and feature engineering. Learners will gain knowledge about good predictive modeling practices, as well as hands-on experience using tidymodels packages like parsnip, rsample, recipes, yardstick, tune, and workflows. 
+1. Link to materials and course: https://tmv.netlify.app/site/
