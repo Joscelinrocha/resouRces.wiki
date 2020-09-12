@@ -190,6 +190,12 @@ Excerpt from Vignete:  The new magick package is an ambitious effort to moderniz
 Wonderful site to give you and intro to ggplot and even github! Check it out!!!
 1. Website here: https://www.yan-holtz.com/teaching
 
+## [TidyX YouTube channel hosted by Ellis Hughes & Patrick Ward](https://www.youtube.com/channel/UCP8l94xtoemCH_GxByvTuFQ/featured)
+**What is this?**       
+Excerpt from channel: TidyX is a screen cast where we select a person’s code from the TidyTuesday project and go through their code line-by-line, explaining what they did and how the functions they used work. We also break down the visualizations they create and talk about how to apply similar approaches to other data sets. The objective is to help more people learn R and get involved in the TidyTuesday community.
+
+1. Link to YouTube channel here: https://www.youtube.com/channel/UCP8l94xtoemCH_GxByvTuFQ/featured
+
 ## [Visualization innovations: Waffleplots and Swarmplots](https://paulvanderlaken.com/2019/01/25/visualization-innovation-waffleplots-and-swarmplots-aka-beeplots/)
 **What is this?**
 Fun blog about how to make Waffleplots and swarmplots
