@@ -13,6 +13,12 @@ Data Science in a Box contains the materials required to teach (or learn from) t
 Excerpt from blog: So without further ado, here are some of my guiding principles when introducing R Markdown to beginners, for those who are ready to go beyond casual knitter:
 1. Link to blog: https://alison.rbind.io/post/2020-05-28-how-i-teach-r-markdown/
 
+## [How to prepare and teach an R lesson by Monica Thieu](https://www.monicathieu.com/posts/2020-08-15-prepare-teach-r-lesson/)
+**What is it?**
+Excerpt from blog: This blog post contains a written version of my speaker notes for my 20-minute 2020 NYC R conference talk. Since the talk time is on the shorter side, I trimmed a few things out of the talk that I would have liked to include with more time. The speaker notes for the unabridged version are included here for your reference.
+1. Link to blog: https://www.monicathieu.com/posts/2020-08-15-prepare-teach-r-lesson/
+
+
 ## [PsyTeachR](https://psyteachr.github.io/)
 **What is it?**
 
