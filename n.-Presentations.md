@@ -5,6 +5,11 @@ Fun slides walking you through how to can make your slides made through xaringan
 
 1. Slides link here: https://slides.garrickadenbuie.com/extra-special-xaringan/#1
 
+## [PowerPoint presentations generation Vignettes](https://davidgohel.github.io/officer/articles/offcran/powerpoint.html)
+**What is this?**       
+Excerpt from vignette: Use the function read_pptx() to create an R object representing a PowerPoint document. The initial PowerPoint file can be specified with the path argument. If none is provided, this file will be an empty document located in the package directory. Formats and available slide layouts will be those available in the template file. The content of original document is also preserved (but can be manipulated, i.e. delete a slide).
+ 1. Link to vignette here: https://davidgohel.github.io/officer/articles/offcran/powerpoint.html
+
 ## [Sharing Your xaringan Slides by Garrick Aden-Buie](https://www.garrickadenbuie.com/blog/sharing-xaringan-slides/)
 **What is this?**        
 Excerpt from blog: Showcase your presentations in style with great-looking social media cards and responsive, seamlessly embedded slides in web pages.
