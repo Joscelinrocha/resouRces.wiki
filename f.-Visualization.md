@@ -67,10 +67,14 @@ By the end of this course, you will become (1) literate in data and graphic desi
 
 ## [Designing ggplots making clear figures that communicate by Malcolm Barrett](https://designing-ggplots.netlify.app/#1)
 **What is this?**
-Wonderful slides  to make your figures and visualization  much clear and communicative. I visit it quite often.
-
+Wonderful slides to make your figures and visualization much clear and communicative. I visit it quite often.
 1. Slides here: https://designing-ggplots.netlify.app/#1
 
+## [First steps in spatial handling and visualization by Sébastien Rochette, Dorris Scott, & Jakub Nowosad](https://github.com/statnmap/user2020_rspatial_tutorial) 
+**What is this?**
+Excerpt from tutorial: The tutorial is designed for R users from a variety of fields who are interested in working with spatial data and creating maps with R. No knowledge of cartography is required. Prior knowledge of (non-spatial) graphic making and data handling with the {tidyverse} in R is recommended.
+1. Link to tutorial video here: https://youtu.be/1Hp8MO82t4g
+1. Link to github repo here:  https://github.com/statnmap/user2020_rspatial_tutorial
 
 ## [Geocomputation with R by Robin Lovelace, Jakub Nowosad, Jannes Muenchow](https://geocompr.robinlovelace.net/)
 **What is this?**
