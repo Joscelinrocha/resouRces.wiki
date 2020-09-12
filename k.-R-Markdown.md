@@ -9,6 +9,11 @@ Excerpt from ebook: This short book introduces an R package, bookdown, to change
 1. Link to ebook here: https://bookdown.org/yihui/bookdown/
 1. Link to buy book here: [CRC Press](https://www.routledge.com/bookdown-Authoring-Books-and-Technical-Documents-with-R-Markdown/Xie/p/book/9781138700109?utm_source=crcpress.com&utm_medium=referral)
 
+## [How I Teach R Markdown by Alison Hill](https://alison.rbind.io/post/2020-05-28-how-i-teach-r-markdown/) 💯 
+**What is it?**
+Excerpt from blog: So without further ado, here are some of my guiding principles when introducing R Markdown to beginners, for those who are ready to go beyond casual knitter:
+1. Link to blog: https://alison.rbind.io/post/2020-05-28-how-i-teach-r-markdown/
+
 ## [Meta RMarkdown - Taxonomy and Use cases by Thomas Mock](https://themockup.blog/posts/2020-07-25-meta-rmarkdown/)
 **What is this?**
 Excerpt from blog: A meta collection of all things R Markdown. This post will focus on 4 core strategies of why R Markdown is SO useful and absolutely worth learning with links to external tactics/guides/write-ups of how to accomplish the various tasks.
