@@ -1,9 +1,10 @@
 - [widyr: Widen, process, and re-tidy a dataset](https://github.com/dgrtwo/widyr) 💯 
       
 This a package developed by David Robinson, Julia Siege and Kanishka Misra that un-tidys the dataset into a wide matrix, performs some processing, then re-tidys the dataset. This package wraps the pattern of un-tidying data into a wide matrix, performing some processing, then turning it back into a tidy form. This is useful for several mathematical operations such as co-occurrence counts, correlations, or clustering that are best done on a wide matrix.
-1. Link to repo: https://github.com/dgrtwo/widyr
-
 1. Link to repo here: https://github.com/dgrtwo/widyr
+
+- [Reproducibility with {gtsummary} by Daniel D. Sjoberg and Karissa Whiting](http://www.danieldsjoberg.com/rmedicine-gtsummary/#1) 💯 
+1. Link to slides here: http://www.danieldsjoberg.com/rmedicine-gtsummary/#1
 
 - [colorblindr by Claire D. McWhite & Claus O. Wilke](https://github.com/clauswilke/colorblindr)
 **What is this?**
