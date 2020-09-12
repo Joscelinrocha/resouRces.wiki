@@ -14,20 +14,21 @@ xaringanExtra::use)_xaringan_extra(c("title_view")
 
 - [debug](https://stat.ethz.ch/R-manual/R-devel/library/base/html/debug.html): Set, unset or query the debugging flag on a function. The text and condition arguments are the same as those that can be supplied via a call to browser. They can be retrieved by the user once the browser has been entered, and provide a mechanism to allow users to identify which breakpoint has been activated.
 
-- tmap: visualizing spatiotemporal data. This package allows you to create thematic maps. 
+- *tmap*: visualizing spatiotemporal data. This package allows you to create thematic maps. 
 1. Link to repo: https://github.com/mtennekes/tmap
 1. Link to repo: https://cran.r-project.org/web/packages/tmap/vignettes/tmap-getstarted.html
 
-- Widyr: is a package developed by David Robinson, Julia Siege and Kanishka Misra that un-tidys the dataset into a wide matrix, performs some processing, then re-tidys the dataset. 
+- *Widyr*: is a package developed by David Robinson, Julia Siege and Kanishka Misra that un-tidys the dataset into a wide matrix, performs some processing, then re-tidys the dataset. 
 1. Link to repo: https://github.com/dgrtwo/widyr
 
-- Arrow: The arrow package, created by Ursa Labs allows for the fast loading and processing of large data.
+- *Arrow*: The arrow package, created by Ursa Labs allows for the fast loading and processing of large data.
 1. Link to repo: https://arrow.apache.org/docs/r/
 
-- funneljoin: allows you to do time-based joins to analyze a sequence of events. With this package you can analyze behavior funnels.
-1. Link to blog: https://hookedondata.org/introducing-the-funneljoin-package/
+- *funneljoin*: allows you to do time-based joins to analyze a sequence of events. With this package you can analyze behavior funnels.
+1. Link to blog here: https://hookedondata.org/introducing-the-funneljoin-package/
+1. Link to repo here: https://github.com/robinsones/funneljoin
 
-- fable: Fable provides a collection of time series forecasting models. According to the fables READ.me on Github, these models work within the fable framework, which provides the tools to evaluate, visualize, and combine models in a workflow consistent with the tidyverse.
+- *fable*: Fable provides a collection of time series forecasting models. According to the fables READ.me on Github, these models work within the fable framework, which provides the tools to evaluate, visualize, and combine models in a workflow consistent with the tidyverse.
 1. Link to repo: https://github.com/tidyverts/fable
 
 
