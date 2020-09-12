@@ -10,7 +10,8 @@ In particular, this book will lean heavily on data visualization. In today’s w
 1. Link to repo here: https://github.com/moderndive/ModernDive_book
 1. Links to buy it here: [Amazon](https://www.amazon.com/Statistical-Inference-via-Data-Science/dp/0367409828/) or [CRC Press](https://www.routledge.com/Statistical-Inference-via-Data-Science-A-ModernDive-into-R-and-the-Tidyverse/Ismay-Kim/p/book/9780367409821) using promo code ASA18 for a discounted price.
 
-## [Advanced Data Science 2020 by Jeff Leek and Roger D. Peng](http://jtleek.com/ads2020/) *Added Sep 12th, 2020*
+## [Advanced Data Science 2020 by Jeff Leek and Roger D. Peng](http://jtleek.com/ads2020/)        
+*Added Sep 12th, 2020*
 **What is this?**     
 This course is designed for PhD students at Johns Hopkins Bloomberg School of Public Health. We are usually pretty flexible about permitting outside students but we want everyone to be aware of the goals and assumptions so no one feels like they are surprised by how the class works.
 
