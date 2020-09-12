@@ -10,7 +10,12 @@ Fun slides walking you through how to can make your slides made through xaringan
 Excerpt from vignette: Use the function read_pptx() to create an R object representing a PowerPoint document. The initial PowerPoint file can be specified with the path argument. If none is provided, this file will be an empty document located in the package directory. Formats and available slide layouts will be those available in the template file. The content of original document is also preserved (but can be manipulated, i.e. delete a slide).
  1. Link to vignette here: https://davidgohel.github.io/officer/articles/offcran/powerpoint.html
 
-## [See slides as tiles](https://github.com/gadenbuie/xaringanExtra#-tile-view) 
+## [Sharing Your xaringan Slides by Garrick Aden-Buie](https://www.garrickadenbuie.com/blog/sharing-xaringan-slides/)
+**What is this?**        
+Excerpt from blog: Showcase your presentations in style with great-looking social media cards and responsive, seamlessly embedded slides in web pages.
+1. Link to blog here: https://www.garrickadenbuie.com/blog/sharing-xaringan-slides/
+
+## [XaringanExtra: See slides as tiles and more](https://github.com/gadenbuie/xaringanExtra#-tile-view) 
 **What is this?** if you use xaringan: install {xaringanExtra} and add this chunk to the beginning of your slides to get this nifty tile overview! (press "o" to see it:
 xaringanExtra::use)_xaringan_extra(c("title_view") 
 1. Link to package repo here: https://github.com/gadenbuie/xaringanExtra
@@ -18,11 +23,6 @@ xaringanExtra::use)_xaringan_extra(c("title_view")
 1. Link to make slides editable here: https://github.com/gadenbuie/xaringanExtra#-editable-demo
 1. Link to add a share bar to slides here: https://github.com/gadenbuie/xaringanExtra#-share-again-1
 1. Link to add sound when changing slides (requested by blind R user): https://github.com/gadenbuie/xaringanExtra#-slide-tone-demo 
-
-## [Sharing Your xaringan Slides by Garrick Aden-Buie](https://www.garrickadenbuie.com/blog/sharing-xaringan-slides/)
-**What is this?**        
-Excerpt from blog: Showcase your presentations in style with great-looking social media cards and responsive, seamlessly embedded slides in web pages.
-1. Link to blog here: https://www.garrickadenbuie.com/blog/sharing-xaringan-slides/
 
 ## [xaringan Tip: Add A Logo to All of Your Slides by Garrick Aden‑Buie](https://www.garrickadenbuie.com/blog/xaringan-tip-logo-all-slides/)
 **What is this?**    
