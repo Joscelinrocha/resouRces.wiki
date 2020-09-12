@@ -1,3 +1,7 @@
+- [widyr: Widen, process, and re-tidy a dataset](https://github.com/dgrtwo/widyr) 💯 
+This package wraps the pattern of un-tidying data into a wide matrix, performing some processing, then turning it back into a tidy form. This is useful for several mathematical operations such as co-occurrence counts, correlations, or clustering that are best done on a wide matrix.
+
+1. Link to repo here: https://github.com/dgrtwo/widyr
 - [colorblindr by Claire D. McWhite & Claus O. Wilke](https://github.com/clauswilke/colorblindr)
 **What is this?**
 Simulate colorblindness in production-ready R figures. 💯 
