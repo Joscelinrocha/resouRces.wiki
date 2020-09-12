@@ -27,6 +27,12 @@ Excerpt from vignette: There are two major functions implemented in tidycensus: 
 
 1. Link to vignette here: https://walker-data.com/tidycensus/articles/basic-usage.html
 
+## [Calendar plot in R using ggplot2](https://r-coder.com/calendar-plot-r/)
+**What is this?**
+Excerpt from site: The calendR package allows creating fully customizable ggplot2 calendar plots with a single function. In addition, the package provides arguments to create heatmap calendars. In this tutorial you will learn how to create ready to print yearly and monthly calendar plots in R.
+1. Link to blog here: https://r-coder.com/calendar-plot-r/
+1. Link to package here: https://cran.r-project.org/web/packages/calendR/
+
 ## [colorblindr by Claire D. McWhite & Claus O. Wilke](https://github.com/clauswilke/colorblindr)
 **What is this?**
 Simulate colorblindness in production-ready R figures. 💯 
