@@ -33,6 +33,11 @@ Simulate colorblindness in production-ready R figures. 💯
 1. Link to repo here: https://github.com/clauswilke/colorblindr
 1. Link to the simulator: http://hclwizard.org/cvdemulator/
 
+## [colorblindcheck by Jakub Nowosad](https://github.com/Nowosad/colorblindcheck)
+**What is this?**        
+Deciding if a color palette is a colorblind-friendly is a hard task. This cannot be done in an entirely automatic fashion, as the decision needs to be confirmed by visual judgments. The goal of colorblindcheck is to provide tools to decide if the selected color palette is colorblind-friendly.
+1. Link to repo: https://github.com/Nowosad/colorblindcheck
+
 ## [Crazy graphs](https://paulvanderlaken.com/2018/08/27/xenographics-unusual-charts-and-maps/)
 **What is this?**
 Awesome crazy graph!!
