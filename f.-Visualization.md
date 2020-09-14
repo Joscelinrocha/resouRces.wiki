@@ -1,9 +1,14 @@
-## [A Gentle Guide to the Grammar of Graphics with ggplot2 by Garrick Aden-Buie](https://www.garrickadenbuie.com/talk/gentle-ggplot2-usf-asu/)
+## [A Gentle Guide to the Grammar of Graphics with ggplot2 by Garrick Aden-Buie](https://www.garrickadenbuie.com/talk/gentle-ggplot2-usf-asu/) 💯 
 **What is this?**
 Slides and code from workshop by Garrick. This presentation was part of a 5 day  Workshop on data analysis using R by the American Statistical Association, University of South Florida Chapter (for this workshop links visit the [learning R page](https://github.com/Joscelinrocha/Learning-R-Resources/wiki/a.-Learning-R).
 1. Link to slides here: https://pkg.garrickadenbuie.com/gentle-ggplot2/#1
 1. Link to code here: https://github.com/gadenbuie/gentle-ggplot2/
 
+## [A ggplot2 Tutorial for Beautiful Plotting in R by Cédric ](https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/#titles) 💯        
+*Added Mon Sep 14th, 2020*.     
+**What is this?** 
+Wonderful introductory tutorial to ggplot2 and the wonderful things you could do with it.
+1. Link to blog here: https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/#titles
 
 ## [Align the assignment operators within a highlighted area](https://github.com/seasmith/AlignAssign)
 **What is this?**
@@ -173,6 +178,13 @@ It has exercises and solutions! 💯
 Excerpt from ebook: a practical guide that provides more than 150 recipes to help you generate high-quality graphs quickly, without having to comb through all the details of R’s graphing systems. Each recipe tackles a specific problem with a solution you can apply to your own project, and includes a discussion of how and why the recipe works.
 1. Link to free ebook here: https://r-graphics.org/
 1. Link to buy it: [Amazon link](https://www.amazon.com/dp/1491978600)
+
+## [R graphics with ggplot2 workshop notes](http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html#geometric_objects_and_aesthetics)      
+*Added Mon Sep 14th, 2020*        
+**What is this?**        
+Workshop listed in Harvard's resources. Materials can be downloaded.
+1. Link to workshop notes: http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html#geometric_objects_and_aesthetics
+1. Link to download materials here: http://tutorials.iq.harvard.edu/R/Rgraphics.zip
 
 ## [Resizing plots](https://alyssasfu.wordpress.com/2015/04/03/resizing-plots-in-r-markdown/)
 **What is this?**
