@@ -21,6 +21,12 @@ Excerpt from repo: Welcome to your community-sourced data science repo! The over
 
 1. Link to list here: https://github.com/Chris-Engelhardt/data_sci_guide
 
+## [Gilad Feldman Research WIKI: How to guides](http://wiki.mgto.org/doku.php/how_to_guides)        
+*Added Sep 14th, 2020*.        
+**What is this?**        
+List of "How to guides" by Gilad Feldman.
+1. Link to wiki: http://wiki.mgto.org/doku.php/how_to_guides
+
 ## [Quantitative Developmental Systems Methodology Core: Tutorials](https://quantdev.ssri.psu.edu/tutorials)       
 *Added Sep 14th, 2020*.        
 **What is this?**
