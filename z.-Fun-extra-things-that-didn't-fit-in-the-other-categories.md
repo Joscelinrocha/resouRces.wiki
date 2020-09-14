@@ -20,6 +20,12 @@ Excerpt from repo: This repository contains a Jupyter notebook file which walks 
 Excerpt from site: Align the assignment operators (either <- or =) within a highlighted area.
 1. Link to repo here: https://github.com/seasmith/AlignAssign
 
+## [Creating dynamic dashboards with the shinydashboard R package by Lucy D'Agostino McGowan](https://leanpub.com/c/shinydashboard) 💯        
+*Added Mon Sep 14th, 2020*     
+**What is this?**    
+This course teaches how to use the shinydashboard R package. To get the most out of this course, open an R Session and follow the lessons. In each lesson you will see the shell of some code to copy into your R Session and edit to complete the tasks. At the end of each chapter is an application with the full solutions. By the end you should be able to build a simple dynamic dashboard!
+1. Link to course here: https://leanpub.com/c/shinydashboard
+
 ## [forcatspart of the tidyverse](https://forcats.tidyverse.org/)
 **What is this?**
 Excerpt from site: R uses factors to handle categorical variables, variables that have a fixed and known set of possible values. Factors are also helpful for reordering character vectors to improve display. The goal of the forcats package is to provide a suite of tools that solve common problems with factors, including changing the order of levels or the values.
