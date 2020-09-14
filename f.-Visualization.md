@@ -4,6 +4,12 @@ Slides and code from workshop by Garrick. This presentation was part of a 5 day 
 1. Link to slides here: https://pkg.garrickadenbuie.com/gentle-ggplot2/#1
 1. Link to code here: https://github.com/gadenbuie/gentle-ggplot2/
 
+## [](https://evamaerey.github.io/ggplot2_grammar_guide/about)💯        
+*Added Mon Sep 14th, 2020*.     
+**What is this?**       
+This guide isn’t comprehensive, and it will likely continue to evolve. But it’s at a place that it might be useful to orient you, a colleague, or a student to ggplot2 and extensions.
+1. Link to site here: https://evamaerey.github.io/ggplot2_grammar_guide/about
+
 ## [A ggplot2 Tutorial for Beautiful Plotting in R by Cédric ](https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/#titles) 💯        
 *Added Mon Sep 14th, 2020*.     
 **What is this?** 
