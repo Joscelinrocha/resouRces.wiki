@@ -34,6 +34,13 @@ Excerpt from course site: This is the web page for the Bayesian Data Analysis co
 Awesome books for stats!! Fav book
 1. https://bookdown.org/roback/bookdown-bysh/
 
+## [Comparing Multiple Means in R: Repeated Measures ANOVA in R](https://www.datanovia.com/en/lessons/repeated-measures-anova-in-r/)
+Added Sun Sep 13th, 2020
+**What is this?**     
+Excerpt from site: This chapter describes the different types of repeated measures ANOVA, including:
+One-way repeated-measures ANOVA, two-way repeated-measures ANOVA, three-way repeated-measures ANOVA.
+1. Link to site here: https://www.datanovia.com/en/lessons/repeated-measures-anova-in-r/
+
 ## [Conversion in Psychology-MsC course](https://psyteachr.github.io/msc-conv-f2f/)
 **What is this?**
 Excerpt from site: 
@@ -239,6 +246,12 @@ Excerpt from e-book: Vincent is trying to replicate (nearly) all the models in R
 **What is this?**
 Excerpt from site: This site is about everything that comes up during data analysis except for statistical modelling and inference. This might strike you as strange, given R’s statistical roots. First, let me assure you we believe that modelling and inference are important. But the world already offers a lot of great resources for doing statistics with R.
 1. Link to the site: https://stat545.com/
+
+## [Summary and Analysis of Extension Program Evaluation in R by Salvatore S. Mangiafico](https://rcompanion.org/handbook/index.html)
+Added Sun Sep 13th, 2020
+**What is this?**     
+Excerpt from book: This book is written for students at the undergraduate level with no prior knowledge of the analysis of experiments, and with no prior knowledge of computer programming.  This being said, students with no background in these areas will need to apply care and dedication in order to understand the material and the computer code used in examples.  These students may also need to explore the optional readings to obtain a better foundation in statistical thinking and theory.
+1. Link to book here: https://rcompanion.org/handbook/index.html
 
 ## [Teaching Methods with R](https://ajwills72.github.io/rminr/)
 **What is this?**
