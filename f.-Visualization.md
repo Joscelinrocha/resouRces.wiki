@@ -131,6 +131,12 @@ This is not the right article for you if you’re trying to find good gradients 
 
 1. Link to blog here: https://blog.datawrapper.de/beautifulcolors/
 
+## [Interactive web-based data visualization with R, plotly, and shiny by Carson Sievert](https://plotly-r.com/)       
+*Added Mon Sep 14th, 2020*      
+**What is this?**     
+This is the website for “Interactive web-based data visualization with R, plotly, and shiny”. In this book, you’ll gain insight and practical skills for creating interactive and dynamic web graphics for data analysis from R. It makes heavy use of plotly for rendering graphics, but you’ll also learn about other R packages that augment a data science workflow, such as the tidyverse and shiny. 
+1. Link to ebook here: https://plotly-r.com/
+
 ## [Introduction to Dataviz in R UKCLC Pre-Conference Workshop by Dr. Lauren Ackerman](https://verbingnouns.github.io/notebooks/UKCLC2020.nb.html#)
 **What is this**
 During the UKCLC 2020 Dr. Lauren Ackerman gave a preconference workshop on data visualization using R.
