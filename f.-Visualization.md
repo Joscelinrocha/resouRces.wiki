@@ -98,7 +98,7 @@ I added this one here because it is a nice resource to make map but it teaches w
 This package makes using ggplot2 way much easier. Check it out.
 1. Link to package's site here: https://jonocarroll.github.io/ggeasy/
 
-## [ggplot2: Elegant Graphics for Data Analysis by Hadley Wickham](https://ggplot2-book.org/)
+## [ggplot2: Elegant Graphics for Data Analysis by Hadley Wickham](https://ggplot2-book.org/) 💯  💯 
 **What is this?**
 Excerpt from site: 
 This is the online version of work-in-progress 3rd edition of “ggplot2: elegant graphics for data analysis”
@@ -200,6 +200,15 @@ Excerpt from Vignete:  The new magick package is an ambitious effort to moderniz
 **What is this?**
 Wonderful site to give you and intro to ggplot and even github! Check it out!!!
 1. Website here: https://www.yan-holtz.com/teaching
+
+## [The R Graph Gallery](https://www.r-graph-gallery.com/)      
+*Added Sep 14th, 2020*       
+**What is this?**      
+R graph gallery, a collection of charts made with the R programming language. Hundreds of charts are displayed in several sections, always with their reproducible code available. The gallery makes a focus on the tidyverse and ggplot2. Feel free to suggest a chart or report a bug; any feedback is highly welcome. 
+1. Link to gallery here: https://www.r-graph-gallery.com/
+1. Link to twitter here: https://twitter.com/R_Graph_Gallery
+1. Link to repo here: https://github.com/holtzy/R-graph-gallery
+
 
 ## [TidyX YouTube channel hosted by Ellis Hughes & Patrick Ward](https://www.youtube.com/channel/UCP8l94xtoemCH_GxByvTuFQ/featured)
 **What is this?**       
