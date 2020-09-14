@@ -15,6 +15,11 @@ Excerpt from vignette: Use the function read_pptx() to create an R object repres
 Excerpt from blog: Showcase your presentations in style with great-looking social media cards and responsive, seamlessly embedded slides in web pages.
 1. Link to blog here: https://www.garrickadenbuie.com/blog/sharing-xaringan-slides/
 
+## [The Ultimate Infinite Moon Reader for xaringan Slides by Yihui Xie ](https://yihui.org/en/2019/02/ultimate-inf-mr/#please-help-me-test-it)
+**What is this?**
+Excerpt from site: Instant preview without fully rebuilding HTML, and the linked navigation.
+1. Link to site here: https://yihui.org/en/2019/02/ultimate-inf-mr/#please-help-me-test-it
+
 ## [XaringanExtra: See slides as tiles and more](https://github.com/gadenbuie/xaringanExtra#-tile-view) 
 **What is this?** if you use xaringan: install {xaringanExtra} and add this chunk to the beginning of your slides to get this nifty tile overview! (press "o" to see it:
 xaringanExtra::use)_xaringan_extra(c("title_view") 
