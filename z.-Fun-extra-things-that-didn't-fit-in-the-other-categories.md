@@ -35,6 +35,15 @@ Happy Git provides opinionated instructions on how to:
 
 1. Web-book here: https://happygitwithr.com/
 
+## [Text Mining with R: A Tidy Approach by Julia Silge & David Robinson](https://www.tidytextmining.com/)       
+*Added Mon Sep 14th, 2020*     
+**What is this?**      
+This book serves as an introduction of text mining using the tidytext package and other tidy tools in R. The functions provided by the tidytext package are relatively simple; what is important are the possible applications. Thus, this book provides compelling examples of real text mining problems.
+
+1. Link to ebook site here: https://www.tidytextmining.com/
+1. Link to repo here: https://github.com/dgrtwo/tidy-text-mining
+1. Buy the book here: [O’Reilly](http://www.jdoqocy.com/click-4428796-11290546?url=http%3A%2F%2Fshop.oreilly.com%2Fproduct%2F0636920067153.do%3Fcmp%3Daf-strata-books-video-product_cj_0636920067153_%25zp&cjsku=0636920067153) or [Amazon](http://amzn.to/2tZkmxG)
+
 ## [Tidy animated verbs by Garrick Aden‑Buie](https://github.com/batpigandme/tidyexplain)
 **What is this?**
 Wonderful animations of Tidy verbs. I have these animations on my phone because I use them so much!
