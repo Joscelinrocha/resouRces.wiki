@@ -1,5 +1,3 @@
-Here are my favorite sites to learn R that usually include Data Science, Intro to r, and Stats but don't go too deep in either category.     
-
 Beginners 🌱       
 Intermediate 🌳          
 Advanced 🌳🌳 
