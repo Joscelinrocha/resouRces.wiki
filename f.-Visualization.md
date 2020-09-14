@@ -4,7 +4,7 @@ Slides and code from workshop by Garrick. This presentation was part of a 5 day 
 1. Link to slides here: https://pkg.garrickadenbuie.com/gentle-ggplot2/#1
 1. Link to code here: https://github.com/gadenbuie/gentle-ggplot2/
 
-## [](https://evamaerey.github.io/ggplot2_grammar_guide/about)💯        
+## [A ggplot2 grammar guide by Gina Reynolds](https://evamaerey.github.io/ggplot2_grammar_guide/about)💯        
 *Added Mon Sep 14th, 2020*.     
 **What is this?**       
 This guide isn’t comprehensive, and it will likely continue to evolve. But it’s at a place that it might be useful to orient you, a colleague, or a student to ggplot2 and extensions.
@@ -115,6 +115,12 @@ Excerpt from site:
 This is the online version of work-in-progress 3rd edition of “ggplot2: elegant graphics for data analysis”
 1. Web-book link here: https://ggplot2-book.org/
 
+## [Ggplot2tor](https://ggplot2tutor.com)        
+*Added Mon Sept 14th, 2020*       
+**What is this?**
+Excerpt from site: This webpage provides you with a step by step guide on how to make them. Each plot is explained in detail and allows you to create the data visualizations that you would like to design.
+1. Link to site here: https://ggplot2tutor.com
+
 ## [How to pick more beautiful colors for your data visualizations by Lisa Charlotte Rost](https://blog.datawrapper.de/beautifulcolors/) 💯 💯 
 **What is this?**
 Excerpt from blog: Choosing good colors for your charts is hard. This article tries to make it easier.
@@ -191,6 +197,12 @@ Excerpt from ebook: a practical guide that provides more than 150 recipes to hel
 Workshop listed in Harvard's resources. Materials can be downloaded.
 1. Link to workshop notes: http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html#geometric_objects_and_aesthetics
 1. Link to download materials here: http://tutorials.iq.harvard.edu/R/Rgraphics.zip
+
+## [R you ready to make charts? by Will Chase](https://www.williamrchase.com/slides/ggplot_intro.html#1)        
+*Added Mon Sep 14th, 2020*         
+**What is this?**
+Slides from Talk given by Will Chase at a Philly dataviz meetup on May 29th, 2019.
+1. Link to slides: https://www.williamrchase.com/slides/ggplot_intro.html#1
 
 ## [Resizing plots](https://alyssasfu.wordpress.com/2015/04/03/resizing-plots-in-r-markdown/)
 **What is this?**
