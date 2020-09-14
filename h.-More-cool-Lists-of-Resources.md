@@ -8,7 +8,7 @@ A curated list of awesome R packages and tools. Inspired by awesome-machine-lear
 Cool list of free ebooks to learn R.
 1. Link to list here: https://github.com/ashten28/r_books
 
-## [Gilad Feldman Research WIKIGilad Feldman Research WIKI](http://wiki.mgto.org/doku.php/how_to_guides)
+## [Gilad Feldman Research WIKI: How to guides](http://wiki.mgto.org/doku.php/how_to_guides)
 **What is this?**
 Wonderful site with way more resources to learn R and do research :) Definitely recommend checking it out!
 1. Link to website here: 
@@ -21,11 +21,6 @@ Excerpt from repo: Welcome to your community-sourced data science repo! The over
 
 1. Link to list here: https://github.com/Chris-Engelhardt/data_sci_guide
 
-## [Gilad Feldman Research WIKI: How to guides](http://wiki.mgto.org/doku.php/how_to_guides)        
-*Added Sep 14th, 2020*.        
-**What is this?**        
-List of "How to guides" by Gilad Feldman.
-1. Link to wiki: http://wiki.mgto.org/doku.php/how_to_guides
 
 ## [Quantitative Developmental Systems Methodology Core: Tutorials](https://quantdev.ssri.psu.edu/tutorials)       
 *Added Sep 14th, 2020*.        
