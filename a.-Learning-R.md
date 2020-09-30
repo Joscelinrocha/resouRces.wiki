@@ -180,8 +180,14 @@ Excerpt from the ebook: This book collects code recipes for doing data science w
 ## [The tidyverse style guide by Hadley Wickham](https://style.tidyverse.org/)
 **What is this?**
 Excerpt from site:
-Good coding style is like correct punctuation: you can manage without it, butitsuremakesthingseasiertoread. This site describes the style used throughout the tidyverse.
+Good coding style is like correct punctuation: you can manage without it, but it sure makes things easier to read. This site describes the style used throughout the tidyverse.
 1. Guide here: https://style.tidyverse.org/
+
+## [Tidy Modeling with R by Max Kuhn & Julia Silge](https://www.tmwr.org/)
+**What is this?**
+Excerpt from site: this book provides an introduction to how to use our software to create models. We focus on a dialect of R called the tidyverse that is designed to be a better interface for common tasks using R. 
+
+1. Link to ebook here: https://www.tmwr.org/
 
 ## [Tidy Tuesday by David Robinson](https://www.youtube.com/channel/UCeiiqmVK07qhY-wvg3IZiZQ)
 **What is this?**
