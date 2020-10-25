@@ -20,6 +20,12 @@ The primary goal of the course is to teach you how to deconstruct, perform, and 
 The goal is to help you to organize your thinking around how to combine the things you have learned about statistics, data manipulation, and visualization into complete data analyses that answer important questions about the world around you.   
 1. Link to ebook here: http://jtleek.com/ads2020/
 
+## [Data Analysis for the Life Sciences with R by Rafael A. Irizarry and Michael I Love](https://leanpub.com/dataanalysisforthelifesciences)
+**What is this?**
+Excerpt from ebook: This book will cover several of the statistical concepts and data analytic skills needed to succeed in data-driven life science research. We go from relatively basic concepts related to computing p-values to advanced topics related to analyzing high-throughput data. While statistics textbooks focus on mathematics, this book focuses on using a computer to perform data analysis. Instead of explaining the mathematics and theory, and then showing examples, we start by stating a practical data-related challenge. This book also includes the computer code that provides a solution to the problem and helps illustrate the concepts behind the solution. 
+
+1. Link to ebook: https://leanpub.com/dataanalysisforthelifesciences
+
 ## [Data Science for Economists seminar taught by Grant McDermott at the University of Oregon](https://github.com/uo-ec607/lectures#data-science-for-economists)
 **What is this?**
 Excerpt from site: This is a graduate economics seminar taught by Grant McDermott at the University of Oregon.
