@@ -55,6 +55,11 @@ Excerpt from ebook: This book serves as an introduction of text mining using the
 1. Link to repo here: https://github.com/dgrtwo/tidy-text-mining
 1. Buy the book here: [O’Reilly](http://www.jdoqocy.com/click-4428796-11290546?url=http%3A%2F%2Fshop.oreilly.com%2Fproduct%2F0636920067153.do%3Fcmp%3Daf-strata-books-video-product_cj_0636920067153_%25zp&cjsku=0636920067153) or [Amazon](http://amzn.to/2tZkmxG)
 
+## [RStudio Crash Course for beginners 2020 | How To Use The IDE by Bryan Jenks](https://www.youtube.com/watch?v=PXiY8muVUec&feature=youtu.be)
+*Added Sun Oct 25th, 2020*     
+**What is this?**      
+Excerpt from announcement: Bryan Jenks made this video as a crash course to RStudio so you can get started on R development :) 
+1. Link to video: https://www.youtube.com/watch?v=PXiY8muVUec&feature=youtu.be
 ## [Tidy animated verbs by Garrick Aden‑Buie](https://github.com/batpigandme/tidyexplain)
 **What is this?**
 Wonderful animations of Tidy verbs. I have these animations on my phone because I use them so much!
@@ -63,7 +68,7 @@ Wonderful animations of Tidy verbs. I have these animations on my phone because 
 
 ## [Using Dates and Times in R by Bonnie Dixon](https://d-rug.github.io/blog/2014/using-times-and-dates-in-r-presentation-code)
 **What is this?**
-Excerpt from site:at the Davis R Users’ Group, Bonnie Dixon gave a tutorial on the various ways to handle dates and times in R. Bonnie provided this great script which walks through essential classes, functions, and packages. 
+Excerpt from site: at the Davis R Users’ Group, Bonnie Dixon gave a tutorial on the various ways to handle dates and times in R. Bonnie provided this great script which walks through essential classes, functions, and packages. 
 1. Link to site: https://d-rug.github.io/blog/2014/using-times-and-dates-in-r-presentation-code
 1. Link to code: https://gist.github.com/noamross/8928124
 
