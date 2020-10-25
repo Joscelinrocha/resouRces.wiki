@@ -71,6 +71,12 @@ Excerpt from e-book: Packages are the fundamental units of reproducible R code. 
 
 1. Link to e-book here: https://r-pkgs.org/
 
+## [R Packages by Hadley Wickham](https://r-pkgs.org/)
+**What is this?**.     
+Excerpt from e-book: 
+1. Link to ebook here: https://r-pkgs.org/
+1. Purchase book [HERE](https://smile.amazon.com/gp/product/1491910593/ref=smi_www_rco2_go_smi_4368549507?_encoding=UTF8&camp=1789&creative=9325&creativeASIN=1491910593&ie=UTF8&linkCode=as2&linkId=789507cd7205267ec4557c2c2e7f8e25&tag=cmdlinetips-20) 
+
 ## [R package primer a minimal tutorial by Karl Broman](https://kbroman.org/pkg_primer/)
 **What is this?**
 Minimal tutorial about how to write your very own R package.
