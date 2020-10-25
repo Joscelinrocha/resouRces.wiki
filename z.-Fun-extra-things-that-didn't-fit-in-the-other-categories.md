@@ -41,10 +41,15 @@ Happy Git provides opinionated instructions on how to:
 
 1. Web-book here: https://happygitwithr.com/
 
+## [Mastering Software Development in R by Roger D. Peng, Sean Kross, & Brooke Anderson](https://leanpub.com/msdr)
+*Added Sun Oct 25th, 2020*     
+**What is this?**      
+Excerpt from ebook: This book covers R software development for building data science tools. This book provides rigorous training in the R language and covers modern software development practices for building tools that are highly reusable, modular, and suitable for use in a team-based environment or a community of developers
+1.Link to ebook here: https://leanpub.com/msdr
 ## [Text Mining with R: A Tidy Approach by Julia Silge & David Robinson](https://www.tidytextmining.com/)       
 *Added Mon Sep 14th, 2020*     
 **What is this?**      
-This book serves as an introduction of text mining using the tidytext package and other tidy tools in R. The functions provided by the tidytext package are relatively simple; what is important are the possible applications. Thus, this book provides compelling examples of real text mining problems.
+Excerpt from ebook: This book serves as an introduction of text mining using the tidytext package and other tidy tools in R. The functions provided by the tidytext package are relatively simple; what is important are the possible applications. Thus, this book provides compelling examples of real text mining problems.
 
 1. Link to ebook site here: https://www.tidytextmining.com/
 1. Link to repo here: https://github.com/dgrtwo/tidy-text-mining
