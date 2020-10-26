@@ -4,7 +4,7 @@ A curated list of awesome R packages and tools. Inspired by awesome-machine-lear
 1. Link to repo here: https://github.com/qinwf/awesome-R
 
 
-## [Big Book of R by Oscar Baruffa](https://www.bigbookofr.com/index.html)
+## [Big Book of R by Oscar Baruffa](https://www.bigbookofr.com/index.html) 💯 💯 
 *Added Sun Oct 25th, 2020*
 **What is this?**
 Oscar Baruffa has been collecting these for about 2 years now, totaling about 100 books, and thought to share it with you :).
