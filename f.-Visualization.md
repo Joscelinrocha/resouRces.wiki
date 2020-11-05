@@ -98,6 +98,14 @@ Excerpt from tutorial: The tutorial is designed for R users from a variety of fi
 1. Link to tutorial video here: https://youtu.be/1Hp8MO82t4g
 1. Link to github repo here:  https://github.com/statnmap/user2020_rspatial_tutorial
 
+## [Drawing Anything with ggplot by Thomas Lin Pedersen](https://github.com/thomasp85/ggplot2_workshop)
+Added Thursday Nov 5, 2020
+**What is this?**
+Excerpt from repo: This repository collects material for a ~4 hour workshop first taught at celebRation2020 in Copenhagen.
+1. Link to repo here: https://github.com/thomasp85/ggplot2_workshop
+1. Link to youtube video Part1: https://www.youtube.com/watch?v=h29g21z0a68
+1. Link to youtube video Part2: https://www.youtube.com/watch?v=0m4yywqNPVY
+
 ## [Geocomputation with R by Robin Lovelace, Jakub Nowosad, Jannes Muenchow](https://geocompr.robinlovelace.net/)
 **What is this?**
 Excerpt from ebook: This book is about using the power of computers to do things with geographic data. It teaches a range of spatial skills, including: reading, writing and manipulating geographic data; making static and interactive maps; applying geocomputation to solve real-world problems; and modeling geographic phenomena.     
