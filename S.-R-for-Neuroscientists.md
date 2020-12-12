@@ -1,1 +1,0 @@
-##(Package)[https://cran.r-project.org/web/packages/fmri/fmri.pdf]
