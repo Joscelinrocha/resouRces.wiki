@@ -23,3 +23,31 @@ using R package parallel
 1. **fmri.metaPar()**: Linear Mixed-effects Meta-Analysis model for fMRI data
 1. **fmri.pvalue()**: P-values
 1. **plot.fmripvalue()**: Visualize fMRI p-value maps
+
+## [NIRStat: Novel Statistical Methods for Studying Near-Infrared Spectroscopy (NIRS) Time Series Data](https://cran.r-project.org/web/packages/NIRStat/index.html)
+**What is this?**
+Description from site: Provides transfusion-related differential tests on Near-infrared spectroscopy (NIRS) time series with detection limit, which contains two testing statistics: Mean Area Under the Curve (MAUC) and slope statistic. This package applied a penalized spline method within imputation setting. Testing is conducted by a nested permutation approach within imputation. Refer to Guo et al (2018) <doi:10.1177/0962280218786302> for further details.
+
+1. Link to package here: https://cran.r-project.org/web/packages/NIRStat/index.html
+1. Reference Manual: https://cran.r-project.org/web/packages/NIRStat/NIRStat.pdf
+      
+Cool functions from package:     
+
+1. **MAUCtest**: MAUC statistics based Analysis for NIRS time series. Estimate the Mean Area Under the Curve (MAUC) statistics and conduct a nonparametric test on the MAUC difference before transfuion and after trasfusion. If detection limit occurs at 15.
+1. **plotNIRS**: This function visualizes the NIRS time series data and estimates the underlying smoothed trend of
+the NRIS based on a nonparametric regression approach.
+1. **Slopetest**: Estimate the slope statistics and conduct a nonparametric based test on the slope difference before
+transfuion and after trasfusion. If detection limit occurs at 15
+
+## [erzk/fnirsr: Package for analysing funtional near-infrared spectroscopy (fNIRS) data](https://rdrr.io/github/erzk/fnirsr/#vignettes)
+**What is this?**
+Description from site: Load, slice, filter, plot, and transform fNIRS data. The majority of functions were developed to work with Hitachi ETG-4000 data.
+
+Link to repo here: https://github.com/erzk/fnirsr
+     
+Cool functions from package:         
+
+1. **load_ETG4000_data()**: Loading the signal from csv files
+1. **plot_ETG4000()**: Plotting function with "facets" as default. 
+1. **remove_channels_ETG4000()**: If a channel (or several channels) is corrupt and cannot be cleaned then the simplest way to obtain clean grand average is to remove the noisy channel.
+1. **detrend_ETG4000_data()**: fNIRS signal is likely to show a linear trend which can be removed. Grand Average in the plot above is showing a linear downward trend. The linear trend can be removed from all channels (recommended) or from a single channel.
