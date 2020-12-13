@@ -1,5 +1,6 @@
 # fNIRS & NIRS
 ## [erzk/fnirsr: Package for analysing funtional near-infrared spectroscopy (fNIRS) data](https://rdrr.io/github/erzk/fnirsr/#vignettes)
+*Added Sunday Dec 13th, 2020*      
 **What is this?**
 Description from site: Load, slice, filter, plot, and transform fNIRS data. The majority of functions were developed to work with Hitachi ETG-4000 data.
 
@@ -14,6 +15,7 @@ Cool functions from package:
 
 ## [fmri Package](https://cran.r-project.org/web/packages/fmri/fmri.pdf)
 **What is this?**
+*Added Sunday Dec 13th, 2020*      
 Description from site: Contains R-functions to perform an fMRI analysis as described in           
 Polzehl and Tabelow (2019) <DOI:10.1007/978-3-030-29184-6>,      
 Tabelow et al. (2006) <DOI:10.1016/j.neuroimage.2006.06.029>,     
@@ -39,6 +41,7 @@ using R package parallel
 1. **plot.fmripvalue()**: Visualize fMRI p-value maps
 
 ## [NIRStat: Novel Statistical Methods for Studying Near-Infrared Spectroscopy (NIRS) Time Series Data](https://cran.r-project.org/web/packages/NIRStat/index.html)
+*Added Sunday Dec 13th, 2020*      
 **What is this?**
 Description from site: Provides transfusion-related differential tests on Near-infrared spectroscopy (NIRS) time series with detection limit, which contains two testing statistics: Mean Area Under the Curve (MAUC) and slope statistic. This package applied a penalized spline method within imputation setting. Testing is conducted by a nested permutation approach within imputation. Refer to Guo et al (2018) <doi:10.1177/0962280218786302> for further details.
 
@@ -56,6 +59,7 @@ the NRIS based on a nonparametric regression approach.
 # fMRi, MRI, & qMRI
 
 ## [freesurferformats: R Package For Reading and Writing Neuroimaging File Formats](https://github.com/dfsp-spirit/freesurferformats)
+*Added Sunday Dec 13th, 2020*      
 **What is this?**
 Description from site: The 'freesurferformats' package is an R library for reading and writing neuroimaging file formats. The focus is on structural MRI file formats from the FreeSurfer brain imaging software suite, but a range of other file formats are supported as well. The package can be used to read 3D and 4D volume files (brain models, segemntations, voxel-wise results), 2D surface-based morphometry data (e.g., cortical thickness maps), brain surface meshes, atlas-based parcellations and labels, surface patches, and spatial transformation matrices in various file formats. The vast majority of formats can also be written. The related 'fsbrain' package can be used to visualize neuroimaging data directly in R.
 
@@ -65,6 +69,7 @@ Description from site: The 'freesurferformats' package is an R library for readi
 
 
 ## [Methods for Quantitative Magnetic Resonance Imaging ('qMRI')](https://cloud.r-project.org/web/packages/qMRI/index.html)
+*Added Sunday Dec 13th, 2020*      
 **What is this?**
 Description from site: Implementation of methods for estimation of quantitative maps from Multi-Parameter Mapping (MPM) acquisitions (Weiskopf et al. (2013) ) including adaptive smoothing methods in the framework of the ESTATICS model (Estimating the apparent transverse relaxation time (R2*) from images with different contrasts, Weiskopf et al. (2014) ). The smoothing method is described in Mohammadi et al. (2017). . Usage of the package is also described in Polzehl and Tabelow (2019), Magnetic Resonance Brain Imaging, Chapter 6, Springer, Use R! Series.
 1. Link to package: https://cloud.r-project.org/web/packages/qMRI/index.html
@@ -72,6 +77,7 @@ Description from site: Implementation of methods for estimation of quantitative 
 
 
 ## [Visualization of MRI data in R](https://www.alexejgossmann.com/MRI_viz/)
+*Added Sunday Dec 13th, 2020*      
 **What is this?**
 Description from site: In this blog post I present some functions which I was able to find for MRI visualization in R, and which I found to be very useful. All functions presented below presuppose an image in the NIfTI data format as input, and are very user-friendly.
          
@@ -80,6 +86,7 @@ Uses the ***oro.nifti*** package
 1. Same blog difference place: https://www.r-bloggers.com/2017/01/visualization-of-mri-data-in-r/
 
 ## [fsbrain: an R package for the visualization of structural neuroimaging data](https://www.biorxiv.org/content/10.1101/2020.09.18.302935v1.full.pdf)
+*Added Sunday Dec 13th, 2020*      
 **What is this?**
 Description from site: We introduce fsbrain, an R package for the visualization of neuroimaging data. The package can be used to visualize vertex-wise and region-wise morphometry data, parcellations, labels and
 statistical results on brain surfaces in three dimensions (3D). Voxel data can be displayed in lightbox
@@ -92,11 +99,13 @@ which can be displayed interactively, saved as bitmap images, or integrated into
 # EEG
 
 ## [Package EEGSpectralAnalysis details](https://neuroconductor.org/help/EEGSpectralAnalysis/)
+*Added Sunday Dec 13th, 2020*      
 **What is this?**
 Description from site: Compute and plot various spectral EEG analyses.
 1. Link to documentation here: https://neuroconductor.org/help/EEGSpectralAnalysis/
 
 ## [Package eegUtils](https://neuroconductor.org/help/eegUtils/)
+*Added Sunday Dec 13th, 2020*      
 **What is this?**
 Description from site: A collection of functions for EEG processing. Includes import functions for Biosemi (BDF) and Neuroscan (CNT), topographical plotting, referencing, and epoching. eegUtils is a package for the processing, manipulation, and plotting of EEG data. It includes functions for importing data from a variety of file formats (including Biosemi, Brain Vision Analyzer, and EEGLAB), many of the typical steps in pre-preprocessing (filtering, referencing, artefact rejection), more advanced processing techniques (time-frequency analysis, ICA), and many types of plot that are common in the field (ERP plots, time-frequency plots, topographical scalp maps). Although it uses custom object classes, it is designed such that these are always translatable to standard R data.frames, and thus can be used with any of the myriad packages and methods that support standard R formats.
 
@@ -107,6 +116,7 @@ Description from site: A collection of functions for EEG processing. Includes im
 # All Neuro
 
 ## [ggsegExtra](https://github.com/LCBC-UiO/ggsegExtra)
+*Added Sunday Dec 13th, 2020*      
 **What is this?**
 Description from site: This package mainly contains a plotting function ggseg and data.frames of different brain atlases for plotting. Plotting results of analyses on regions or networks often involves swapping between statistical tools, like R, and software for brain imaging to correctly visualize analysis results.
 
@@ -117,6 +127,7 @@ This package aims to make it possible to plot results directly through R.
 1. Link to repo here: https://github.com/LCBC-UiO/ggsegExtra 
 
 ## [Neuroconductor](https://neuroconductor.org/)
+*Added Sunday Dec 13th, 2020*      
 **What is this?**
 Description from site: Neuroconductor is an open-source platform for rapid testing and dissemination of reproducible computational imaging software. The goals of the project are to:
 
@@ -130,6 +141,7 @@ Based on the programming language R, Neuroconductor started with 51 inter-operab
 1. Link to site here: https://neuroconductor.org/
 
 ## [Neuroimaging Analysis within R](https://johnmuschelli.com/imaging_in_r/)
+*Added Sunday Dec 13th, 2020*      
 **What is this?**
 Series of slides with code for course on Neuroimaging Analysis:
 All the PDF slides are located in a zip file here.
