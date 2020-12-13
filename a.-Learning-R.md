@@ -85,6 +85,14 @@ Excerpt from site here: This vignette introduces the data.table syntax, its gene
 1. Link to site here: https://cran.r-project.org/web/packages/data.table/vignettes/datatable-intro.html
 1. Link to reference semantics here: https://cran.r-project.org/web/packages/data.table/vignettes/datatable-reference-semantics.html
 
+## [Intro to R for Biologists](https://hbctraining.github.io/Intro-to-R/lessons/07_ggplot2.html) 🌱 
+**What is this?**
+Excerpt from site here: This repository has teaching materials for a hands-on Introduction to R workshop. The workshop will introduce participants to the basics of R and RStudio. RStudio is a tool that provides a user-friendly environment for working with R.
+
+These materials are intended to provide both basic R programming knowledge and its application for increasing efficiency for data analysis.
+1. Link to site here: https://hbctraining.github.io/Intro-to-R/lessons/07_ggplot2.html
+1. Link to repo here: https://github.com/hbctraining/Intro-to-R
+
 ## [Just Enough R](https://benwhalley.github.io/just-enough-r/) 🌱
 **What is this?**
 Excerpt from e-book here: R makes it easy to work with and learn from data.
@@ -116,11 +124,18 @@ This lesson is written as an introduction to R, but its real purpose is to intro
 
 1. Course here: https://swcarpentry.github.io/r-novice-inflammation/
 
+
 ## [R best practices by Krista DeStasio](https://kdestasio.github.io/post/r_best_practices/)
 **What is this?**
 Excerpt from site:
 This post provides a discussion of best practices1 for developing code-based projects and for writing R code in a research setting with an eye toward proactively avoiding common pitfalls.
 1. Post here: https://kdestasio.github.io/post/r_best_practices/
+
+## [R Bootcamp by Ted Laderas & Jessica Minnier](https://r-bootcamp.netlify.app/) 🌱
+**What is this?**
+Excerpt from the course: The R-Bootcamp is a gentle and gradual introduction to manipulating and visualizing data in R using the `tidyverse` suite of packages. It is meant for incoming OHSU Bioinformatics and Computational Biomedicine Majors but is appropriate for any beginners wanting to learn elementary data manipulation in R.
+1. Link to course: https://r-bootcamp.netlify.app/
+
 
 ## [R for Psychological Science by Danielle Navarro ](https://psyr.djnavarro.net/)
 **What is this?**
@@ -149,15 +164,11 @@ Excerpt from site: This repository contains editable class materials built by Ga
 Excerpt from site: Wonderful materials to learn and teach R!!
 Link to site here: https://drive.google.com/drive/folders/0BzCQiZLG7vQmVm9ISndsRzllbTA
 
-## [R Bootcamp by Ted Laderas & Jessica Minnier](https://r-bootcamp.netlify.app/) 🌱
-**What is this?**
-Excerpt from the course: The R-Bootcamp is a gentle and gradual introduction to manipulating and visualizing data in R using the `tidyverse` suite of packages. It is meant for incoming OHSU Bioinformatics and Computational Biomedicine Majors but is appropriate for any beginners wanting to learn elementary data manipulation in R.
-1. Link to course: https://r-bootcamp.netlify.app/
 
-## [SICSS Boot camp](https://compsocialscience.github.io/summer-institute/boot_camp)
+## [R Tutorial by Kelly Black](https://www.cyclismo.org/tutorial/R/index.html)🌱
 **What is this?**
-Excerpt from site: SICSS Boot camp is an online training program designed to provide you with beginner-level skills in coding so that you can follow the more advanced curriculum we teach at the partner locations of the Summer Institutes in Computational Social Science. The videos and materials linked below are designed for complete beginners and are best viewed as a sequence since each video builds upon content introduced in previous tutorials.
-1. Link to Boot camp here: https://compsocialscience.github.io/summer-institute/boot_camp
+Excerpt from site: These materials are designed to offer an introduction to the use of R. It is not exhaustive, but is designed to just provide the basics. It has been developed for students who are new to R but have had some basic experience working with computers.
+1. Link to Tutorial here: https://www.cyclismo.org/tutorial/R/index.html
 
 ## [Swirl](https://swirlstats.com/)
 **What is this?**
