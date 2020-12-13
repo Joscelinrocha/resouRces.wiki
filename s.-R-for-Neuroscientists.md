@@ -148,10 +148,23 @@ Description from site: A collection of functions for EEG processing. Includes im
 
 # All Neuro
 
+## [neuropointillist](http://ibic.github.io/neuropointillist/)
+*Added Sunday Dec 13th, 2020*      
+**What is this?**
+Description from site: Flexible modeling of neuroimaging data in R, point by point
+
+1. Link to site: http://ibic.github.io/neuropointillist/
+1. Content:
+- [Simple fMRI example](http://ibic.github.io/neuropointillist/fmri.example.html)
+- [Advanced fMRI example](http://ibic.github.io/neuropointillist/fingerfootlips.example.html)
+- [Permutation testing fMRI example](http://ibic.github.io/neuropointillist/fingerfootlips_permute.html)
+- [Flournoy example (longitudinal)](http://ibic.github.io/neuropointillist/flournoy.example.html)
+- [Correcting for multiple comparisons](http://ibic.github.io/neuropointillist/clustercorrection.html)
+
 ## [Plotting brain atlases in ggplot](https://lcbc-uio.github.io/ggseg/articles/ggseg.html)
 *Added Sunday Dec 13th, 2020*      
 **What is this?**
-Description from site:Plotting regions from different brain atlases ggplot2 is a handy way of displaying results or grouping of aparc data.
+Description from site: Plotting regions from different brain atlases ggplot2 is a handy way of displaying results or grouping of aparc data.
 
 The function ggseg(), is based in the ggplot2 format, it is recommended to get familiarized with plotting data with ggplot2.
 
