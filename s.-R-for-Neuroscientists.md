@@ -68,16 +68,39 @@ Description from site: In this blog post I present some functions which I was ab
          
 Uses the ***oro.nifti*** package
 1. Link to blog here: https://www.alexejgossmann.com/MRI_viz/
+1. Same blog difference place: https://www.r-bloggers.com/2017/01/visualization-of-mri-data-in-r/
+
 
 # EEG
 
+## [Package EEGSpectralAnalysis details](https://neuroconductor.org/help/EEGSpectralAnalysis/)
+**What is this?**
+Description from site: Compute and plot various spectral EEG analyses.
+1. Link to documentation here: https://neuroconductor.org/help/EEGSpectralAnalysis/
+
+## [Package eegUtils](https://neuroconductor.org/help/eegUtils/)
+**What is this?**
+Description from site: A collection of functions for EEG processing. Includes import functions for Biosemi (BDF) and Neuroscan (CNT), topographical plotting, referencing, and epoching. eegUtils is a package for the processing, manipulation, and plotting of EEG data. It includes functions for importing data from a variety of file formats (including Biosemi, Brain Vision Analyzer, and EEGLAB), many of the typical steps in pre-preprocessing (filtering, referencing, artefact rejection), more advanced processing techniques (time-frequency analysis, ICA), and many types of plot that are common in the field (ERP plots, time-frequency plots, topographical scalp maps). Although it uses custom object classes, it is designed such that these are always translatable to standard R data.frames, and thus can be used with any of the myriad packages and methods that support standard R formats.
+
+1. Link to documentation here: https://neuroconductor.org/help/eegUtils/
+1. Link to repo here: https://github.com/craddm/eegUtils/
 
 
 # All Neuro
 
+## [ggsegExtra](https://github.com/LCBC-UiO/ggsegExtra)
+**What is this?**
+Description from site: This package mainly contains a plotting function ggseg and data.frames of different brain atlases for plotting. Plotting results of analyses on regions or networks often involves swapping between statistical tools, like R, and software for brain imaging to correctly visualize analysis results.
+
+This package aims to make it possible to plot results directly through R.
+
+1. Link to documentation here: https://neuroconductor.org/help/ggseg/
+1. Link to wiki here: https://github.com/LCBC-UiO/ggsegExtra/wiki/Contributing%3A-polygon-atlases-new
+1. Link to repo here: https://github.com/LCBC-UiO/ggsegExtra 
+
 ## [Neuroconductor](https://neuroconductor.org/)
 **What is this?**
-Description for site: Neuroconductor is an open-source platform for rapid testing and dissemination of reproducible computational imaging software. The goals of the project are to:
+Description from site: Neuroconductor is an open-source platform for rapid testing and dissemination of reproducible computational imaging software. The goals of the project are to:
 
 provide a centralized repository of R software dedicated to image analysis;
 disseminate quickly software updates;
@@ -87,3 +110,23 @@ promote reproducibility of image data analysis.
 Based on the programming language R, Neuroconductor started with 51 inter-operable packages that cover multiple areas of imaging including visualization, data processing and storage, and statistical inference. Neuroconductor accepts new R package submissions, which are subject to a formal review and continuous automated testing.
 
 1. Link to site here: https://neuroconductor.org/
+
+## [Neuroimaging Analysis within R](https://johnmuschelli.com/imaging_in_r/)
+**What is this?**
+Series of slides with code for course on Neuroimaging Analysis:
+All the PDF slides are located in a zip file here.
+
+- Introduction and R	[Slides](https://johnmuschelli.com/imaging_in_r/intro/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/intro/index.pdf)	[R Code](https://johnmuschelli.com/imaging_in_r/intro/index.R)	[Source](https://johnmuschelli.com/imaging_in_r/intro/index.Rmd)
+- General R (not covered at ENAR)	[Slides](https://johnmuschelli.com/imaging_in_r/general_r/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/general_r/index.pdf)	R Code	Source
+- Imaging Packages in R	[Slides](https://johnmuschelli.com/imaging_in_r/imaging_r_packages/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/imaging_r_packages/index.pdf)	R Code	Source
+- Visualization of Images	[Slides](https://johnmuschelli.com/imaging_in_r/visualization/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/visualization/index.pdf)	R Code	Source
+- Inhomogeneity Correction	[Slides](https://johnmuschelli.com/imaging_in_r/inhomogeneity_correction_ms/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/inhomogeneity_correction_ms/index.pdf)	R Code	Source
+- Brain Extraction/Segmentation	[Slides](https://johnmuschelli.com/imaging_in_r/brain_extraction_malf/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/brain_extraction_malf/index.pdf)	R Code	Source
+- Image Registration	[Slides](https://johnmuschelli.com/imaging_in_r/coregistration/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/coregistration/index.pdf)	R Code	Source
+- Tissue-Class Segmentation	[Slides](https://johnmuschelli.com/imaging_in_r/segmentation/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/segmentation/index.pdf)	R Code	Source
+- Intensity Normalization	[Slides](https://johnmuschelli.com/imaging_in_r/intensity_normalization/index.pdf)(https://johnmuschelli.com/imaging_in_r/intensity_normalization/index.html)	[PDF Slides](	R Code	Source
+- Segmentation of MS Lesions	[Slides](https://johnmuschelli.com/imaging_in_r/ms_lesion_segmentation/index.pdf)(https://johnmuschelli.com/imaging_in_r/ms_lesion_segmentation/index.html)	[PDF Slides](	R Code	Source
+- Image Harmonization	[Slides](https://johnmuschelli.com/imaging_in_r/image_harmonization/index.html)	[PDF [Slides](https://johnmuschelli.com/imaging_in_r/ms_lesion_segmentation/index.pdf)	R Code	Source
+- Starting with Raw (DICOM) Data (not covered)	[Slides](https://johnmuschelli.com/imaging_in_r/starting_with_raw_data/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/starting_with_raw_data/index.pdf)	R Code	Source
+1. Link to site here: https://johnmuschelli.com/imaging_in_r/
+
