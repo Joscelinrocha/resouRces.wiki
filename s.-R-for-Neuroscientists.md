@@ -126,7 +126,7 @@ All the PDF slides are located in a zip file here.
 - Tissue-Class Segmentation	[Slides](https://johnmuschelli.com/imaging_in_r/segmentation/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/segmentation/index.pdf)	R Code	Source
 - Intensity Normalization	[Slides](https://johnmuschelli.com/imaging_in_r/intensity_normalization/index.pdf)(https://johnmuschelli.com/imaging_in_r/intensity_normalization/index.html)	[PDF Slides](	R Code	Source
 - Segmentation of MS Lesions	[Slides](https://johnmuschelli.com/imaging_in_r/ms_lesion_segmentation/index.pdf)(https://johnmuschelli.com/imaging_in_r/ms_lesion_segmentation/index.html)	[PDF Slides](	R Code	Source
-- Image Harmonization	[Slides](https://johnmuschelli.com/imaging_in_r/image_harmonization/index.html)	[PDF [Slides](https://johnmuschelli.com/imaging_in_r/ms_lesion_segmentation/index.pdf)	R Code	Source
+- Image Harmonization	[Slides](https://johnmuschelli.com/imaging_in_r/image_harmonization/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/ms_lesion_segmentation/index.pdf)	R Code	Source
 - Starting with Raw (DICOM) Data (not covered)	[Slides](https://johnmuschelli.com/imaging_in_r/starting_with_raw_data/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/starting_with_raw_data/index.pdf)	R Code	Source
 1. Link to site here: https://johnmuschelli.com/imaging_in_r/
 
