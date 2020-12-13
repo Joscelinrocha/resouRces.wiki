@@ -1,3 +1,4 @@
+# fNIRS & NIRS
 ## [erzk/fnirsr: Package for analysing funtional near-infrared spectroscopy (fNIRS) data](https://rdrr.io/github/erzk/fnirsr/#vignettes)
 **What is this?**
 Description from site: Load, slice, filter, plot, and transform fNIRS data. The majority of functions were developed to work with Hitachi ETG-4000 data.
@@ -51,9 +52,38 @@ Cool functions from package:
 the NRIS based on a nonparametric regression approach.
 1. **Slopetest**: Estimate the slope statistics and conduct a nonparametric based test on the slope difference before transfuion and after trasfusion. If detection limit occurs at 15
 
+
+# fMRi, MRI, & qMRI
+
+## [Methods for Quantitative Magnetic Resonance Imaging ('qMRI')](https://cloud.r-project.org/web/packages/qMRI/index.html)
+**What is this?**
+Description from site: Implementation of methods for estimation of quantitative maps from Multi-Parameter Mapping (MPM) acquisitions (Weiskopf et al. (2013) ) including adaptive smoothing methods in the framework of the ESTATICS model (Estimating the apparent transverse relaxation time (R2*) from images with different contrasts, Weiskopf et al. (2014) ). The smoothing method is described in Mohammadi et al. (2017). . Usage of the package is also described in Polzehl and Tabelow (2019), Magnetic Resonance Brain Imaging, Chapter 6, Springer, Use R! Series.
+1. Link to package: https://cloud.r-project.org/web/packages/qMRI/index.html
+1. Link to manual: https://cloud.r-project.org/web/packages/qMRI/qMRI.pdf
+
+
 ## [Visualization of MRI data in R](https://www.alexejgossmann.com/MRI_viz/)
 **What is this?**
 Description from site: In this blog post I present some functions which I was able to find for MRI visualization in R, and which I found to be very useful. All functions presented below presuppose an image in the NIfTI data format as input, and are very user-friendly.
          
 Uses the ***oro.nifti*** package
 1. Link to blog here: https://www.alexejgossmann.com/MRI_viz/
+
+# EEG
+
+
+
+# All Neuro
+
+## [Neuroconductor](https://neuroconductor.org/)
+**What is this?**
+Description for site: Neuroconductor is an open-source platform for rapid testing and dissemination of reproducible computational imaging software. The goals of the project are to:
+
+provide a centralized repository of R software dedicated to image analysis;
+disseminate quickly software updates;
+educate a large, diverse community of scientists using detailed tutorials and short courses;
+ensure quality via automatic and manual quality controls; and
+promote reproducibility of image data analysis.
+Based on the programming language R, Neuroconductor started with 51 inter-operable packages that cover multiple areas of imaging including visualization, data processing and storage, and statistical inference. Neuroconductor accepts new R package submissions, which are subject to a formal review and continuous automated testing.
+
+1. Link to site here: https://neuroconductor.org/
