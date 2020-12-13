@@ -55,6 +55,15 @@ the NRIS based on a nonparametric regression approach.
 
 # fMRi, MRI, & qMRI
 
+## [freesurferformats: R Package For Reading and Writing Neuroimaging File Formats](https://github.com/dfsp-spirit/freesurferformats)
+**What is this?**
+Description from site: The 'freesurferformats' package is an R library for reading and writing neuroimaging file formats. The focus is on structural MRI file formats from the FreeSurfer brain imaging software suite, but a range of other file formats are supported as well. The package can be used to read 3D and 4D volume files (brain models, segemntations, voxel-wise results), 2D surface-based morphometry data (e.g., cortical thickness maps), brain surface meshes, atlas-based parcellations and labels, surface patches, and spatial transformation matrices in various file formats. The vast majority of formats can also be written. The related 'fsbrain' package can be used to visualize neuroimaging data directly in R.
+
+1. Link to package summary: https://www.nitrc.org/projects/fsformats/
+1. Link to repo: https://github.com/dfsp-spirit/freesurferformats
+
+
+
 ## [Methods for Quantitative Magnetic Resonance Imaging ('qMRI')](https://cloud.r-project.org/web/packages/qMRI/index.html)
 **What is this?**
 Description from site: Implementation of methods for estimation of quantitative maps from Multi-Parameter Mapping (MPM) acquisitions (Weiskopf et al. (2013) ) including adaptive smoothing methods in the framework of the ESTATICS model (Estimating the apparent transverse relaxation time (R2*) from images with different contrasts, Weiskopf et al. (2014) ). The smoothing method is described in Mohammadi et al. (2017). . Usage of the package is also described in Polzehl and Tabelow (2019), Magnetic Resonance Brain Imaging, Chapter 6, Springer, Use R! Series.
@@ -70,6 +79,15 @@ Uses the ***oro.nifti*** package
 1. Link to blog here: https://www.alexejgossmann.com/MRI_viz/
 1. Same blog difference place: https://www.r-bloggers.com/2017/01/visualization-of-mri-data-in-r/
 
+## [fsbrain: an R package for the visualization of structural neuroimaging data](https://www.biorxiv.org/content/10.1101/2020.09.18.302935v1.full.pdf)
+**What is this?**
+Description from site: We introduce fsbrain, an R package for the visualization of neuroimaging data. The package can be used to visualize vertex-wise and region-wise morphometry data, parcellations, labels and
+statistical results on brain surfaces in three dimensions (3D). Voxel data can be displayed in lightbox
+mode. The fsbrain package offers various customization options and produces publication quality plots
+which can be displayed interactively, saved as bitmap images, or integrated into R notebooks.
+
+1. Link to preprint: https://www.biorxiv.org/content/10.1101/2020.09.18.302935v1.full.pdf
+1. Link to repo: https://github.com/dfsp-spirit/fsbrain
 
 # EEG
 
