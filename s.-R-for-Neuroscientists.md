@@ -116,17 +116,18 @@ Based on the programming language R, Neuroconductor started with 51 inter-operab
 Series of slides with code for course on Neuroimaging Analysis:
 All the PDF slides are located in a zip file here.
 
-- Introduction and R	[Slides](https://johnmuschelli.com/imaging_in_r/intro/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/intro/index.pdf)	[R Code](https://johnmuschelli.com/imaging_in_r/intro/index.R)	[Source](https://johnmuschelli.com/imaging_in_r/intro/index.Rmd)
-- General R (not covered at ENAR)	[Slides](https://johnmuschelli.com/imaging_in_r/general_r/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/general_r/index.pdf)	R Code	Source
-- Imaging Packages in R	[Slides](https://johnmuschelli.com/imaging_in_r/imaging_r_packages/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/imaging_r_packages/index.pdf)	R Code	Source
-- Visualization of Images	[Slides](https://johnmuschelli.com/imaging_in_r/visualization/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/visualization/index.pdf)	R Code	Source
-- Inhomogeneity Correction	[Slides](https://johnmuschelli.com/imaging_in_r/inhomogeneity_correction_ms/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/inhomogeneity_correction_ms/index.pdf)	R Code	Source
-- Brain Extraction/Segmentation	[Slides](https://johnmuschelli.com/imaging_in_r/brain_extraction_malf/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/brain_extraction_malf/index.pdf)	R Code	Source
-- Image Registration	[Slides](https://johnmuschelli.com/imaging_in_r/coregistration/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/coregistration/index.pdf)	R Code	Source
-- Tissue-Class Segmentation	[Slides](https://johnmuschelli.com/imaging_in_r/segmentation/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/segmentation/index.pdf)	R Code	Source
-- Intensity Normalization	[Slides](https://johnmuschelli.com/imaging_in_r/intensity_normalization/index.pdf)(https://johnmuschelli.com/imaging_in_r/intensity_normalization/index.html)	[PDF Slides](	R Code	Source
-- Segmentation of MS Lesions	[Slides](https://johnmuschelli.com/imaging_in_r/ms_lesion_segmentation/index.pdf)(https://johnmuschelli.com/imaging_in_r/ms_lesion_segmentation/index.html)	[PDF Slides](	R Code	Source
-- Image Harmonization	[Slides](https://johnmuschelli.com/imaging_in_r/image_harmonization/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/ms_lesion_segmentation/index.pdf)	R Code	Source
-- Starting with Raw (DICOM) Data (not covered)	[Slides](https://johnmuschelli.com/imaging_in_r/starting_with_raw_data/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/starting_with_raw_data/index.pdf)	R Code	Source
+- Introduction and R	[Slides](https://johnmuschelli.com/imaging_in_r/intro/index.html),	[PDF Slides](https://johnmuschelli.com/imaging_in_r/intro/index.pdf),	[R Code](https://johnmuschelli.com/imaging_in_r/intro/index.R),	[Source](https://johnmuschelli.com/imaging_in_r/intro/index.Rmd)
+- General R (not covered at ENAR)	[Slides](https://johnmuschelli.com/imaging_in_r/general_r/index.html),	[PDF Slides](https://johnmuschelli.com/imaging_in_r/general_r/index.pdf),	[R Code](https://johnmuschelli.com/imaging_in_r/general_r/index.R),	[Source](https://johnmuschelli.com/imaging_in_r/general_r/index.Rmd)
+- Imaging Packages in R	[Slides](https://johnmuschelli.com/imaging_in_r/imaging_r_packages/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/imaging_r_packages/index.pdf),	[R Code](https://johnmuschelli.com/imaging_in_r/imaging_r_packages/index.R),	[Source](https://johnmuschelli.com/imaging_in_r/imaging_r_packages/index.Rmd)
+- Visualization of Images	[Slides](https://johnmuschelli.com/imaging_in_r/visualization/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/visualization/index.pdf),	[R Code](https://johnmuschelli.com/imaging_in_r/visualization/index.R),	[Source](https://johnmuschelli.com/imaging_in_r/visualization/index.Rmd)
+- Inhomogeneity Correction	[Slides](https://johnmuschelli.com/imaging_in_r/inhomogeneity_correction_ms/index.html),	[PDF Slides](https://johnmuschelli.com/imaging_in_r/inhomogeneity_correction_ms/index.pdf),	[R Code](https://johnmuschelli.com/imaging_in_r/inhomogeneity_correction_ms/index.R)	[Source](https://johnmuschelli.com/imaging_in_r/inhomogeneity_correction_ms/index.Rmd)
+- Brain Extraction/Segmentation	[Slides](https://johnmuschelli.com/imaging_in_r/brain_extraction_malf/index.html),	[PDF Slides](https://johnmuschelli.com/imaging_in_r/brain_extraction_malf/index.pdf),	R Code	Source
+- Image Registration	[Slides](https://johnmuschelli.com/imaging_in_r/coregistration/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/coregistration/index.pdf),	R Code	Source
+- Tissue-Class Segmentation	[Slides](https://johnmuschelli.com/imaging_in_r/segmentation/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/segmentation/index.pdf),	R Code	Source
+- Intensity Normalization	[Slides](https://johnmuschelli.com/imaging_in_r/intensity_normalization/index.html),	[PDF Slides](https://johnmuschelli.com/imaging_in_r/intensity_normalization/index.pdf),	R Code	Source
+- Segmentation of MS Lesions	[Slides](https://johnmuschelli.com/imaging_in_r/ms_lesion_segmentation/index.html),	[PDF Slides](https://johnmuschelli.com/imaging_in_r/ms_lesion_segmentation/index.pdf),	R Code	Source
+- Image Harmonization	[Slides](https://johnmuschelli.com/imaging_in_r/image_harmonization/index.html)	[PDF Slides](https://johnmuschelli.com/imaging_in_r/ms_lesion_segmentation/index.pdf),	R Code	Source
+- Starting with Raw (DICOM) Data (not covered)	[Slides](https://johnmuschelli.com/imaging_in_r/starting_with_raw_data/index.html),	[PDF Slides](https://johnmuschelli.com/imaging_in_r/starting_with_raw_data/index.pdf),	R Code	Source
+
 1. Link to site here: https://johnmuschelli.com/imaging_in_r/
 
