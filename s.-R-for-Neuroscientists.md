@@ -70,6 +70,7 @@ data exploration, along with several functions for generating useful
 figures.
 1. Link to documentation: https://cran.r-project.org/web/packages/brainGraph/brainGraph.pdf
 1. Link to repo: https://github.com/cwatson/brainGraph
+1. Link to User Guide: https://cwatson.github.io/files/brainGraph_UserGuide.pdf
 
 ## [freesurferformats: R Package For Reading and Writing Neuroimaging File Formats](https://github.com/dfsp-spirit/freesurferformats)
 *Added Sunday Dec 13th, 2020*      
@@ -139,6 +140,7 @@ Out-of-the-box, ggseg() works without supplying any extra information. It will c
 
 1. Link to site: https://lcbc-uio.github.io/ggseg/articles/ggseg.html
 1. Link to ggseg vignette: https://github.com/LCBC-UiO/ggseg/blob/master/vignettes/ggseg.Rmd
+1. Link to ggseg repo: https://github.com/LCBC-UiO/ggseg
 
 ## [ggsegExtra](https://github.com/LCBC-UiO/ggsegExtra)
 *Added Sunday Dec 13th, 2020*      
