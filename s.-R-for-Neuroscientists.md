@@ -13,32 +13,6 @@ Cool functions from package:
 1. **remove_channels_ETG4000()**: If a channel (or several channels) is corrupt and cannot be cleaned then the simplest way to obtain clean grand average is to remove the noisy channel.
 1. **detrend_ETG4000_data()**: fNIRS signal is likely to show a linear trend which can be removed. Grand Average in the plot above is showing a linear downward trend. The linear trend can be removed from all channels (recommended) or from a single channel.
 
-## [fmri Package](https://cran.r-project.org/web/packages/fmri/fmri.pdf)
-**What is this?**
-*Added Sunday Dec 13th, 2020*      
-Description from site: Contains R-functions to perform an fMRI analysis as described in           
-Polzehl and Tabelow (2019) <DOI:10.1007/978-3-030-29184-6>,      
-Tabelow et al. (2006) <DOI:10.1016/j.neuroimage.2006.06.029>,     
-Polzehl et al. (2010) <DOI:10.1016/j.neuroimage.2010.04.241>,     
-Tabelow and Polzehl (2011) <DOI:10.18637/jss.v044.i11>.     
-           
-Cool functions from package:
-
-1. **read.NIFTI()**: Read fMRI data from NIFTI file(s)
-1. **setmask()**: Add or replace mask in an fmridata object
-1. **oro2fmri()**/**fmri2oro()**: Convert Between fmridata and oro.nifti
-1. **cutroi()**: This functions cuts a region-of-interest (ROI) from input data
-1. **fmri.cluster()**: Cluster thresholding
-1. **fmri.design ()**: Return a design matrix for a linear model with given stimuli and possible polynomial drift terms
-1. **fmri.designG()**: This function returns a design matrix for multi-subject fMRI data to fit a Linear Mixed-effects
-Model (one-stage procedure) with given stimuli, polynomial drift terms and a set of known population parameters
-1. **fmri.lmePar()**: Group maps are directly estimated from the BOLD time series data of all subjects using lme from
-R package nlme to fit a Linear Mixed-effects Model with temporally correlated and heteroscedastic
-within-subject errors. Voxel-wise regression analysis is accelerated by optional parallel processing
-using R package parallel
-1. **fmri.metaPar()**: Linear Mixed-effects Meta-Analysis model for fMRI data
-1. **fmri.pvalue()**: P-values
-1. **plot.fmripvalue()**: Visualize fMRI p-value maps
 
 ## [NIRStat: Novel Statistical Methods for Studying Near-Infrared Spectroscopy (NIRS) Time Series Data](https://cran.r-project.org/web/packages/NIRStat/index.html)
 *Added Sunday Dec 13th, 2020*      
@@ -109,6 +83,42 @@ which can be displayed interactively, saved as bitmap images, or integrated into
 
 1. Link to preprint: https://www.biorxiv.org/content/10.1101/2020.09.18.302935v1.full.pdf
 1. Link to repo: https://github.com/dfsp-spirit/fsbrain
+
+## [fmri Package](https://cran.r-project.org/web/packages/fmri/fmri.pdf)
+**What is this?**
+*Added Sunday Dec 13th, 2020*      
+Description from site: Contains R-functions to perform an fMRI analysis as described in           
+Polzehl and Tabelow (2019) <DOI:10.1007/978-3-030-29184-6>,      
+Tabelow et al. (2006) <DOI:10.1016/j.neuroimage.2006.06.029>,     
+Polzehl et al. (2010) <DOI:10.1016/j.neuroimage.2010.04.241>,     
+Tabelow and Polzehl (2011) <DOI:10.18637/jss.v044.i11>.     
+           
+Cool functions from package:
+
+1. **read.NIFTI()**: Read fMRI data from NIFTI file(s)
+1. **setmask()**: Add or replace mask in an fmridata object
+1. **oro2fmri()**/**fmri2oro()**: Convert Between fmridata and oro.nifti
+1. **cutroi()**: This functions cuts a region-of-interest (ROI) from input data
+1. **fmri.cluster()**: Cluster thresholding
+1. **fmri.design ()**: Return a design matrix for a linear model with given stimuli and possible polynomial drift terms
+1. **fmri.designG()**: This function returns a design matrix for multi-subject fMRI data to fit a Linear Mixed-effects
+Model (one-stage procedure) with given stimuli, polynomial drift terms and a set of known population parameters
+1. **fmri.lmePar()**: Group maps are directly estimated from the BOLD time series data of all subjects using lme from
+R package nlme to fit a Linear Mixed-effects Model with temporally correlated and heteroscedastic
+within-subject errors. Voxel-wise regression analysis is accelerated by optional parallel processing
+using R package parallel
+1. **fmri.metaPar()**: Linear Mixed-effects Meta-Analysis model for fMRI data
+1. **fmri.pvalue()**: P-values
+1. **plot.fmripvalue()**: Visualize fMRI p-value maps
+
+## [Processing fMRI Data in R by John Muschelli](https://johnmuschelli.com/Neuroimaging_in_R/fmri_proc.html#1)
+*Added Sunday Dec 13th, 2020*      
+**What is this?**
+Slides created by John Muschelli for processing fMRI Data in R.
+
+1. Link to slides here: https://johnmuschelli.com/Neuroimaging_in_R/fmri_proc.html#1
+1. Link to repo here: https://github.com/muschellij2/Neuroimaging_in_R
+
 
 # EEG
 
