@@ -11,7 +11,7 @@ Cool functions from package:
 1. **remove_channels_ETG4000()**: If a channel (or several channels) is corrupt and cannot be cleaned then the simplest way to obtain clean grand average is to remove the noisy channel.
 1. **detrend_ETG4000_data()**: fNIRS signal is likely to show a linear trend which can be removed. Grand Average in the plot above is showing a linear downward trend. The linear trend can be removed from all channels (recommended) or from a single channel.
 
-## [Package ‘fmri’](https://cran.r-project.org/web/packages/fmri/fmri.pdf)
+## [fmri Package](https://cran.r-project.org/web/packages/fmri/fmri.pdf)
 **What is this?**
 Description from site: Contains R-functions to perform an fMRI analysis as described in           
 Polzehl and Tabelow (2019) <DOI:10.1007/978-3-030-29184-6>,      
@@ -46,9 +46,14 @@ Description from site: Provides transfusion-related differential tests on Near-i
       
 Cool functions from package:     
 
-1. **MAUCtest**: MAUC statistics based Analysis for NIRS time series. Estimate the Mean Area Under the Curve (MAUC) statistics and conduct a nonparametric test on the MAUC difference before transfuion and after trasfusion. If detection limit occurs at 15.
+1. **MAUCtest**: MAUC statistics based Analysis for NIRS time series. Estimate the Mean Area Under the Curve (MAUC) statistics and conduct a nonparametric test on the MAUC difference before transfusion and after transfusion. If detection limit occurs at 15.
 1. **plotNIRS**: This function visualizes the NIRS time series data and estimates the underlying smoothed trend of
 the NRIS based on a nonparametric regression approach.
-1. **Slopetest**: Estimate the slope statistics and conduct a nonparametric based test on the slope difference before
-transfuion and after trasfusion. If detection limit occurs at 15
+1. **Slopetest**: Estimate the slope statistics and conduct a nonparametric based test on the slope difference before transfuion and after trasfusion. If detection limit occurs at 15
 
+## [Visualization of MRI data in R](https://www.alexejgossmann.com/MRI_viz/)
+**What is this?**
+Description from site: In this blog post I present some functions which I was able to find for MRI visualization in R, and which I found to be very useful. All functions presented below presuppose an image in the NIfTI data format as input, and are very user-friendly.
+         
+Uses the ***oro.nifti*** package
+1. Link to blog here: https://www.alexejgossmann.com/MRI_viz/
