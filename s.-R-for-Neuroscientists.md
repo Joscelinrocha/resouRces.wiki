@@ -58,6 +58,19 @@ the NRIS based on a nonparametric regression approach.
 
 # fMRi, MRI, & qMRI
 
+## [Package ‘brainGraph’](https://cran.r-project.org/web/packages/brainGraph/brainGraph.pdf)
+*Added Sunday Dec 13th, 2020*      
+**What is this?**
+Description from site: A set of tools for performing graph theory analysis of brain MRI
+data. It works with data from a Freesurfer analysis (cortical thickness,
+volumes, local gyrification index, surface area), diffusion tensor
+tractography data (e.g., from FSL) and resting-state fMRI data (e.g., from
+DPABI). It contains a graphical user interface for graph visualization and
+data exploration, along with several functions for generating useful
+figures.
+1. Link to documentation: https://cran.r-project.org/web/packages/brainGraph/brainGraph.pdf
+1. Link to repo: https://github.com/cwatson/brainGraph
+
 ## [freesurferformats: R Package For Reading and Writing Neuroimaging File Formats](https://github.com/dfsp-spirit/freesurferformats)
 *Added Sunday Dec 13th, 2020*      
 **What is this?**
@@ -114,6 +127,18 @@ Description from site: A collection of functions for EEG processing. Includes im
 
 
 # All Neuro
+
+## [Plotting brain atlases in ggplot](https://lcbc-uio.github.io/ggseg/articles/ggseg.html)
+*Added Sunday Dec 13th, 2020*      
+**What is this?**
+Description from site:Plotting regions from different brain atlases ggplot2 is a handy way of displaying results or grouping of aparc data.
+
+The function ggseg(), is based in the ggplot2 format, it is recommended to get familiarized with plotting data with ggplot2.
+
+Out-of-the-box, ggseg() works without supplying any extra information. It will create a base plot of the aparc brain segmentations.
+
+1. Link to site: https://lcbc-uio.github.io/ggseg/articles/ggseg.html
+1. Link to ggseg vignette: https://github.com/LCBC-UiO/ggseg/blob/master/vignettes/ggseg.Rmd
 
 ## [ggsegExtra](https://github.com/LCBC-UiO/ggsegExtra)
 *Added Sunday Dec 13th, 2020*      
