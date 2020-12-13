@@ -120,6 +120,15 @@ using R package parallel
 1. **fmri.pvalue()**: P-values
 1. **plot.fmripvalue()**: Visualize fMRI p-value maps
 
+## [R for statistical analysis of fMRI data by Tara Madhyastha](https://neurohackademy.org/course/r-for-statistical-analysis-of-fmri-data/)
+*Added Sunday Dec 13th, 2020*      
+**What is this?**
+Tutorial give at Neurohackademy 2018 by Tara Madhyastha
+
+1. Link to site in NeuroHackademy: https://neurohackademy.org/course/r-for-statistical-analysis-of-fmri-data/
+1. Link to youtube video: https://youtu.be/sdbkWvFhTZ0
+
+
 ## [Processing fMRI Data in R by John Muschelli](https://johnmuschelli.com/Neuroimaging_in_R/fmri_proc.html#1)
 *Added Sunday Dec 13th, 2020*      
 **What is this?**
