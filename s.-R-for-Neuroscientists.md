@@ -84,6 +84,15 @@ which can be displayed interactively, saved as bitmap images, or integrated into
 1. Link to preprint: https://www.biorxiv.org/content/10.1101/2020.09.18.302935v1.full.pdf
 1. Link to repo: https://github.com/dfsp-spirit/fsbrain
 
+## [Working with fMRI data using R](https://jokedurnez.github.io/validating-fmri/01-introduction/index.html)
+**What is this?**
+*Added Sunday Dec 13th, 2020*      
+Description from site: Reading and visualising fMRI data with R/neuroconductor.
+
+1. Link to site: https://jokedurnez.github.io/validating-fmri/01-introduction/index.html
+
+ 
+
 ## [fmri Package](https://cran.r-project.org/web/packages/fmri/fmri.pdf)
 **What is this?**
 *Added Sunday Dec 13th, 2020*      
