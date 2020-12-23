@@ -37,5 +37,9 @@ xaringanExtra::use)_xaringan_extra(c("title_view")
 - [fable](https://github.com/tidyverts/fable): Fable provides a collection of time series forecasting models. According to the fables READ.me on Github, these models work within the fable framework, which provides the tools to evaluate, visualize, and combine models in a workflow consistent with the tidyverse.
 1. Link to repo: https://github.com/tidyverts/fable
 
+- [parameters](https://easystats.github.io/parameters/index.html)💯: parameters’ primary goal is to provide utilities for processing the parameters of various statistical models (see here for a list of supported models). Beyond computing p-values, CIs, Bayesian indices and other measures for a wide variety of models, this package implements features like bootstrapping of parameters and models, feature reduction (feature extraction and variable selection), or tools for data reduction like functions to perform cluster, factor or principal component analysis.
 
+Another important goal of the parameters package is to facilitate and streamline the process of reporting results of statistical models, which includes the easy and intuitive calculation of standardized estimates or robust standard errors and p-values. parameters therefor offers a simple and unified syntax to process a large variety of (model) objects from many different packages.
+
+1. Link to repo: https://easystats.github.io/parameters/reference/index.html#section-factors-and-principal-components
 
