@@ -257,6 +257,12 @@ Added Sun Sep 13th, 2020.
 Excerpt from book: This book is written for students at the undergraduate level with no prior knowledge of the analysis of experiments, and with no prior knowledge of computer programming.  This being said, students with no background in these areas will need to apply care and dedication in order to understand the material and the computer code used in examples.  These students may also need to explore the optional readings to obtain a better foundation in statistical thinking and theory.
 1. Link to book here: https://rcompanion.org/handbook/index.html
 
+## [Summary of Mixed Models as HTML Table](https://cran.r-project.org/web/packages/sjPlot/vignettes/tab_mixed.html)
+Added Sun Dec 31st, 2020.        
+**What is this?**     
+Excerpt from site: This vignette shows examples for using tab_model() to create HTML tables for mixed models. Basically, tab_model() behaves in a very similar way for mixed models as for other, simple regression models, as shown in this vignette.
+1. Link to vignette here: https://cran.r-project.org/web/packages/sjPlot/vignettes/tab_mixed.html
+
 ## [Teaching Methods with R](https://ajwills72.github.io/rminr/)
 **What is this?**
 Excerpt from site: Research Methods in R is a set of guides on how to use R as your central research methods tool. The target audience is psychology undergraduate students. Research Methods in R is Creative Commons, so you are free to reuse these materials and adapt them as you wish, as long as you attribute them to their authors, and as long as your modifications have a Creative Commons licence. They come with absolutely no warranty of any kind.
