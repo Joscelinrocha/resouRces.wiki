@@ -87,6 +87,13 @@ In this class, you’ll learn how to use industry-standard graphic and data desi
 By the end of this course, you will become (1) literate in data and graphic design principles, and (2) an ethical data communicator, by producing beautiful, powerful, and clear visualizations of your own data.
 1. E-course here:  https://datavizm20.classes.andrewheiss.com/syllabus/
 
+## [Data Visualization for Educational Data Science ](https://dataviz-2021.netlify.app/)💯        
+*Added Thu Dec 31st, 2020*.     
+**What is this?**       
+Welcome to the second course in the Educational Data Science Specialization taught at the University of Oregon through the College of Education. This course will be taught through R, a free and open-source statistical computing environment, and will provide students with the foundational principles and practice of data visualization, particularly as applied to scientific and technical data. We will have weekly lectures, covering a wide variety of topics including human perception, color theory, and principles of visual design. We will also cover mediums for communication across diverse audiences with an emphasis on different web applications. Weekly hands-on laboratory sessions provide students the opportunity to put the lecture material into practice.
+1. Link to site here: https://dataviz-2021.netlify.app/
+1. Link to repo here: https://github.com/uo-datasci-specialization/c2-dataviz-2021
+
 ## [Designing ggplots making clear figures that communicate by Malcolm Barrett](https://designing-ggplots.netlify.app/#1)
 **What is this?**
 Wonderful slides to make your figures and visualization much clear and communicative. I visit it quite often.
