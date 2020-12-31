@@ -98,6 +98,11 @@ This book is about the fundamentals of R programming. You will get started with 
 
 1. Web-book here: https://bookdown.org/rdpeng/rprogdatascience/
 
+## [Social Data Science with R by Daniel Anderson, Brendan Cullen, & Ouafaa Hmaddi](https://www.sds.pub/index.html)
+Added Thu Dec 31st, 2020
+**What is this**
+Excerpt from e-book: Here’s an intro about why R is great and the cool things you can do with it and new problems you can address.
+1. Link to e-book here: https://www.sds.pub/index.html
 
 ## [Text Mining with R A Tidy Approach by Julia Silge and David Robinson](https://www.tidytextmining.com/)
 **What is this?**
