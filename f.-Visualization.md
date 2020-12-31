@@ -146,6 +146,17 @@ This is not the right article for you if you’re trying to find good gradients 
 
 1. Link to blog here: https://blog.datawrapper.de/beautifulcolors/
 
+## [ow to visualize models Part 1 | multiple linear models, all assumptions & post-hocs by Yury Zablotski](https://www.youtube.com/watch?v=BNTn_f43U04&feature=youtu.be)💯        
+*Added Thu Dec 31st, 2020*.     
+**What is this?**       
+Excerpt from video description: In this video, we'll visualize in RStudio the results and coefficients of: 
+
+- simple linear models with categorical predictor 
+- simple linear models with numeric predictor
+- multiple linear models with numeric and categorical predictors &
+- multiple linear models with interactions
+1. Link to video demo here: https://www.youtube.com/watch?v=BNTn_f43U04&feature=youtu.be
+
 ## [Interactive web-based data visualization with R, plotly, and shiny by Carson Sievert](https://plotly-r.com/)       
 *Added Mon Sep 14th, 2020*      
 **What is this?**     
