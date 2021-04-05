@@ -221,6 +221,11 @@ This is built by keeping in mind, statisticians who are new to R programming lan
 1. Link to website here: https://r-statistics.co/
 
 
+## [Reproducible Statistics for Psychologists with R-Lab Tutorials by Mattew J. C. Crump 2020](https://crumplab.github.io/rstatsforpsych/index.html)
+**What is this?**
+Excerpt from site: This is a series of labs/tutorials currently under development (2020-2021) for a two-semester graduate-level statistics sequence in Psychology @ Brooklyn College of CUNY. The goal of these tutorials is to 1) develop a deeper conceptual understanding of the principles of statistical analysis and inference; and 2) develop practical skills for data-analysis, such as using the increasingly popular statistical software environment R to code reproducible analyses.
+1. Link to website here: https://crumplab.github.io/rstatsforpsych/index.html
+
 ## [Research Methods in Practice 1 by Ben Whalley, Ellie Lloyd, Maggie Brennan, and Andy Wills.](https://benwhalley.github.io/rmip/)
 **What is this?**
 Excerpt from ebook: We cover qualitative approaches, where you search for common themes within spoken or written material, and quantitative approaches where you use one or more measures to predict an outcome. Each week you will work in groups to solve problems and work towards a practical presentation of your work at the end of the semester (worth 20% of the mark), with two pieces of written coursework during the module (80% of the mark).
