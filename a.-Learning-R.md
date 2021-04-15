@@ -30,6 +30,14 @@ Excerpt from site:
 Coding togetheR is a series of collaborative workshops to teach foundational R coding and data science skills at the University of Southampton in 2019. This book contains the materials covered over eight, two-hour sessions.
 1. Link to web-book here: https://ab604.github.io/docs/coding-together-2019/
 
+## [COMP/STAT 112 Macalester College by Lisa Lendway](https://ds112-lendway.netlify.app/) 🌱.     
+Date added: Thu April 15th, 2021        
+Excerpt from the site: This website serves the students who take COMP/STAT 112 at Macalester College taught by Lisa Lendway. Other people interested in learning Data Science skills using R may also be interested in this material!
+**What is this?**
+This website serves the students who take COMP/STAT 112 at Macalester College taught by Lisa Lendway. Other people interested in learning Data Science skills using R may also be interested in this material!
+
+1. Link to OSF files here: https://ds112-lendway.netlify.app/
+
 ## [Efficient R programming by Colin Gillespie Robin Lovelace](https://bookdown.org/csgillespie/efficientR/) 🌱 & 🌳 
 **What is this?**
 Excerpt from ebook: This book is for anyone who wants to make their R code faster to type, faster to run and more scalable. These considerations generally come after learning the very basics of R for data analysis: we assume you are either accustomed to R or proficient at programming in other languages, although this book could still be of use to beginners
