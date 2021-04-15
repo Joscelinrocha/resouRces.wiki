@@ -124,6 +124,13 @@ This is a basic overview of using R for data analysis, and of linear statistical
 1. Link to pdf for intro: https://www.danielnettle.org.uk/wp-content/uploads/2019/07/funwithR3.0.pdf
 1. Data files used for this intro: https://www.dropbox.com/sh/7s14m6ceph3laja/AAAIGT7jBZ3n6aIBR8-IT8R4a?dl=0
 
+## [Online R courses by Harvard University -Mainly free ones](https://online-learning.harvard.edu/subject/r)
+*Date added:* April 15th, 2021.        
+**What is this?**
+Excerpt from site:
+Mainly free courses by HArvard university to learn R
+1. Link to site: https: https://online-learning.harvard.edu/subject/r
+
 
 ## [Programming with R by The Carpentries](https://swcarpentry.github.io/r-novice-inflammation/)
 **What is this?**
@@ -131,7 +138,6 @@ Excerpt from site:
 This lesson is written as an introduction to R, but its real purpose is to introduce the single most important idea in programming: how to solve problems by building functions, each of which can fit in a programmer’s working memory. In order to teach that, we must teach people a little about the mechanics of manipulating data with lists and file I/O so that their functions can do things they actually care about. Our teaching order tries to show practical uses of every idea as soon as it is introduced; instructors should resist the temptation to explain the “other 90%” of the language as well.
 
 1. Course here: https://swcarpentry.github.io/r-novice-inflammation/
-
 
 ## [R best practices by Krista DeStasio](https://kdestasio.github.io/post/r_best_practices/)
 **What is this?**
@@ -143,7 +149,6 @@ This post provides a discussion of best practices1 for developing code-based pro
 **What is this?**
 Excerpt from the course: The R-Bootcamp is a gentle and gradual introduction to manipulating and visualizing data in R using the `tidyverse` suite of packages. It is meant for incoming OHSU Bioinformatics and Computational Biomedicine Majors but is appropriate for any beginners wanting to learn elementary data manipulation in R.
 1. Link to course: https://r-bootcamp.netlify.app/
-
 
 ## [R for Psychological Science by Danielle Navarro ](https://psyr.djnavarro.net/)
 **What is this?**
@@ -171,7 +176,6 @@ Excerpt from site: This repository contains editable class materials built by Ga
 **What is this?**
 Excerpt from site: Wonderful materials to learn and teach R!!
 Link to site here: https://drive.google.com/drive/folders/0BzCQiZLG7vQmVm9ISndsRzllbTA
-
 
 ## [R Tutorial by Kelly Black](https://www.cyclismo.org/tutorial/R/index.html)🌱
 **What is this?**
