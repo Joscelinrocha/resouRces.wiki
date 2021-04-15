@@ -1,3 +1,11 @@
+## [How to perform a Bayesian meta-analysis by Dan Quintana(https://www.dsquintana.blog/how-to-perform-a-bayesian-meta-analysis-in-r/)
+*Added Thu April 1th, 2021*.      
+**What is this?**      
+Excerpt from site: Bayesian meta-analysis is uncommon, probably due to a historical lack of accessible software options for performing these tests. So in this post I'm going to outline the benefits of Bayesian meta-analysis and a step-by-step guide (with code) on to perform one using the relatively new "RoBMA" R package.
+
+1. Link to post: https://www.dsquintana.blog/how-to-perform-a-bayesian-meta-analysis-in-r/
+
+
 ## [Systematic Literature Review with quantitative analysis of scientific production: Scientometrics using R Randy Quindai](http://rstudio-pubs-static.s3.amazonaws.com/410444_09a66192d93a467cb8e67c427b8b5277.html)
 **What is this?**      
 Excerpt from ebook:
