@@ -231,6 +231,14 @@ Excerpt from site: This is a series of labs/tutorials currently under developmen
 Excerpt from ebook: We cover qualitative approaches, where you search for common themes within spoken or written material, and quantitative approaches where you use one or more measures to predict an outcome. Each week you will work in groups to solve problems and work towards a practical presentation of your work at the end of the semester (worth 20% of the mark), with two pieces of written coursework during the module (80% of the mark).
 1. Link to ebook here: https://benwhalley.github.io/rmip/
 
+## [Statistical Analysis and Visualizations Using R by Okan Bulut](https://okanbulut.github.io/rbook/)
+*Added Thu April 15th, 2021*.      
+**What is this?**
+Excerpt from site: This full-day course is intended to provide participants with a hands-on training in exploring, visualizing, and analyzing data using the R programming language.1 To control R, participants will use RStudio, which is a free, user-friendly program with a console, syntax-highlighting editor that supports direct code execution, and a variety of robust tools for plotting.
+
+1. Link to course here: https://okanbulut.github.io/rbook/
+
+
 ## [Statistical Modeling and Computation for Educational Scientists by Andrew Zieffler](https://zief0002.github.io/modeling/)
 **What is this?**
 Excerpt from book: The content in this “book”, as the title suggests, is related to statistical modeling and computation. More specifically, the content focuses on using the General Linear Model (GLM) to provide statistical evidence that can help answer substantive questions in the educational and social sciences. It is a book intended for applied practitioners in the educational or social sciences. The statistical content is hopefully presented in a manner that these domian scientists will find useful, including practical suggestions for analysis and the presentation of results intended to help researchers clearly communicate the results of a data analysis.
