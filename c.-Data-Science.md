@@ -40,6 +40,15 @@ Excerpt from site: The core content of the course focuses on data acquisition an
 1. Link to site: https://datasciencebox.org/
 1. Link to repo: https://github.com/rstudio-education/datascience-box
 
+## [Data Science in Education using R by Ryan A. Estrellado, Emily A. Bovee, Jesse Mostipak, Joshua M. Rosenberg, and Isabella C. Velásquez](https://datascienceineducation.com/)
+*Added on Apr 15th, 2021*.    
+**What is it?**
+Excerpt from site: We wrote this book assuming you’re at the start of your journey learning R and using data science in your education job. The book takes you from installing R to practicing more advanced data science skills like text analysis.
+
+If you’ve never written a line of R code, we welcome you to the community! We wrote this book for you. Consider reading the book cover to cover and doing all the analysis walkthroughs. Remember that you’ll get more from a few minutes of practice every day than you will from long hours of practice every once in awhile. Typing code every day, even if it doesn’t always run, is a daily practice that invites learning and “a-ha” moments. 
+
+1. Link to e-book: https://datascienceineducation.com/
+
 ## [Data Science with R by Danielle Navarro](http://robust-tools.djnavarro.net/)
 **What is this?**
 Data Science course by the wonderful Danielle Navarro. 
