@@ -16,6 +16,12 @@ Most of these are free, some are paid (most are very affordable).
 Cool list of free ebooks to learn R.
 1. Link to list here: https://github.com/ashten28/r_books
 
+## [Data Helpers: A list collected by Angela Bassa of data people on Twitter willing to help](https://www.datahelpers.org/)       
+*Added Apr 15th, 2021*.        
+**What is this?**
+Excerpt from site: Recently, I asked data people on Twitter who are able to answer questions and mentor newcomers to raise their hands. And Wow, did Twitter deliver!
+1. Link to list here: https://www.datahelpers.org/
+
 ## [Gilad Feldman Research WIKI: How to guides](http://wiki.mgto.org/doku.php/how_to_guides)
 **What is this?**
 Wonderful site with way more resources to learn R and do research :) Definitely recommend checking it out!
