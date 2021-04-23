@@ -146,7 +146,7 @@ This is not the right article for you if you’re trying to find good gradients 
 
 1. Link to blog here: https://blog.datawrapper.de/beautifulcolors/
 
-## [ow to visualize models Part 1 | multiple linear models, all assumptions & post-hocs by Yury Zablotski](https://www.youtube.com/watch?v=BNTn_f43U04&feature=youtu.be)💯        
+## [How to visualize models Part 1 | multiple linear models, all assumptions & post-hocs by Yury Zablotski](https://www.youtube.com/watch?v=BNTn_f43U04&feature=youtu.be)💯        
 *Added Thu Dec 31st, 2020*.     
 **What is this?**       
 Excerpt from video description: In this video, we'll visualize in RStudio the results and coefficients of: 
@@ -156,6 +156,19 @@ Excerpt from video description: In this video, we'll visualize in RStudio the re
 - multiple linear models with numeric and categorical predictors &
 - multiple linear models with interactions
 1. Link to video demo here: https://www.youtube.com/watch?v=BNTn_f43U04&feature=youtu.be
+
+## [Image sizes in an R markdown document](https://www.jumpingrivers.com/blog/knitr-rmarkdown-image-size/)      
+*Added Fri Apr 23rd, 2021*.     
+**What is this?**       
+Excerpt from site: This is part four of our four-part series
+
+Part 1: Specifying the correct figure dimension in {knitr} (this post).
+Part 2: What image format should you use for graphics.
+Part 3: Including external graphics in your document.
+Part 4: Setting default {knitr} options.
+
+1. Link to site here: https://www.jumpingrivers.com/blog/knitr-rmarkdown-image-size/.be
+
 
 ## [Interactive web-based data visualization with R, plotly, and shiny by Carson Sievert](https://plotly-r.com/)       
 *Added Mon Sep 14th, 2020*      
