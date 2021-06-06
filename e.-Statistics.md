@@ -231,6 +231,12 @@ Excerpt from site: This is a series of labs/tutorials currently under developmen
 Excerpt from ebook: We cover qualitative approaches, where you search for common themes within spoken or written material, and quantitative approaches where you use one or more measures to predict an outcome. Each week you will work in groups to solve problems and work towards a practical presentation of your work at the end of the semester (worth 20% of the mark), with two pieces of written coursework during the module (80% of the mark).
 1. Link to ebook here: https://benwhalley.github.io/rmip/
 
+## [Running Multiple Linear Regression Models in for-Loop by Joachim Schork](https://statisticsglobe.com/r-multiple-regressions-in-for-loop)
+*Added Sun June 6th, 2021*.      
+**What is this?**
+Excerpt from site: In this article, I’ll show how to estimate multiple regression models in a for-loop in the R programming language.
+1. Link to article here: https://statisticsglobe.com/r-multiple-regressions-in-for-loop
+
 ## [Statistical Analysis and Visualizations Using R by Okan Bulut](https://okanbulut.github.io/rbook/)
 *Added Thu April 15th, 2021*.      
 **What is this?**
