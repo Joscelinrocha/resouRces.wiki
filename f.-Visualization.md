@@ -169,6 +169,13 @@ Part 4: Setting default {knitr} options.
 
 1. Link to site here: https://www.jumpingrivers.com/blog/knitr-rmarkdown-image-size/.be
 
+## [Improving ggplots with Text Color by Eric Ekholm](https://www.ericekholm.com/posts/2021-03-24-improving-ggplots-with-text-color/)      
+*Added Sun Jun 6th, 2021*.     
+**What is this?**       
+Excerpt from site: instead of having a legend off to the right or the bottom or wherever it is you typically place your legends, I’ve changed the font color of the words “Pass” and “Fail” in the title to contain this same information. We can do this using Claus Wilke’s invaluable {ggtext} package, which provides improved rendering for ggplot2.
+
+1. Link to article here: https://www.ericekholm.com/posts/2021-03-24-improving-ggplots-with-text-color/
+
 
 ## [Interactive web-based data visualization with R, plotly, and shiny by Carson Sievert](https://plotly-r.com/)       
 *Added Mon Sep 14th, 2020*      
