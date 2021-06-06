@@ -55,13 +55,20 @@ Simulate colorblindness in production-ready R figures. 💯
 Deciding if a color palette is a colorblind-friendly is a hard task. This cannot be done in an entirely automatic fashion, as the decision needs to be confirmed by visual judgments. The goal of colorblindcheck is to provide tools to decide if the selected color palette is colorblind-friendly.
 1. Link to repo: https://github.com/Nowosad/colorblindcheck
 
+## [corrmorant: Flexible Correlation Matrices Based on ggplot2](https://github.com/r-link/corrmorant)
+Added Jun 6th, 2021
+**What is this?**     
+Excerpt from side: corrmorant extends ggplot2 by an automated framework for plots of correlation matrices that can be easily modified via regular ggplot2 syntax. In addition, it provides a large set of visualization tools for exploratory data analysis based on correlation matrices.
+1. Link to package here: https://github.com/r-link/corrmorant
+
 ## [Crazy graphs](https://paulvanderlaken.com/2018/08/27/xenographics-unusual-charts-and-maps/)
-**What is this?**
+**What is this?**.     
 Awesome crazy graph!!
 1. Link to site here: https://paulvanderlaken.com/2018/08/27/xenographics-unusual-charts-and-maps/ 
 
 ## [Create stylish tables in R using formattable by Laura Ellis](https://www.littlemissdata.com/blog/prettytables)
-**What is this?** Blog that uses _formattable_ to crate pretty tables.
+**What is this?**        
+Blog that uses _formattable_ to crate pretty tables.
 1. Link to blog here: ttps://www.littlemissdata.com/blog/prettytables
 1. Link to repo here: https://github.com/lgellis/MiscTutorial/tree/master/Austin
 
