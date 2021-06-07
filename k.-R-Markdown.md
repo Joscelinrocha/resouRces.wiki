@@ -42,3 +42,16 @@ Table generator to add to R-Markdown
 Excerpt from site: This is a book on rmarkdown, aimed for scientists. It was initially developed as a 3 hour workshop, but is now developed into a resource that will grow and change over time as a living book.
 1. Link to web-book here: https://rmd4sci.njtierney.com/
 
+## [Writing Reproducible Research Papers with R Markdown by Resul Umit](https://resulumit.com/teaching/rmd_workshop#1)
+*Added Sun June 6th, 2021*       
+**What is this?**       
+Excerpt from site: Workshop about Writing Reproducible Research Papers with R Markdown. Two days, on how to write reproducible research papers with R Markdown on November 2020. 
+
+200+ slides, 40+ exercises, and time for converting a real project
+1. Link to slides: https://resulumit.com/teaching/rmd_workshop#1
+1. Link to other workshops:
+    1. [Version Control and Collaboration with Git and GitHub by Resul Umit on March 2021](https://resulumit.com/teaching/git_workshop.html#1)
+    1. [Automated Web Scraping with R by Resul Umit on May 2021](https://resulumit.com/teaching/scrp_workshop.html#1)
+    1. [Creating Academic Websites with R by Resul Umit on April 2021](https://resulumit.com/teaching/rbd_workshop.html#1)
+    1. [Working with Twitter Data in R by Resul Umit on February 2021](https://resulumit.com/teaching/twtr_workshop.html#1)
+
