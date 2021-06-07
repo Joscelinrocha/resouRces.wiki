@@ -143,6 +143,13 @@ This is the online version of work-in-progress 3rd edition of “ggplot2: elegan
 Excerpt from site: This webpage provides you with a step by step guide on how to make them. Each plot is explained in detail and allows you to create the data visualizations that you would like to design.
 1. Link to site here: https://ggplot2tutor.com
 
+## [ggupset](https://github.com/const-ae/ggupset)        
+*Added Sun June 6th, 2021*       
+**What is this?**
+Excerpt from site: Plot a combination matrix instead of the standard x-axis and create UpSet plots with ggplot2.
+
+1. Link to site here: https://github.com/const-ae/ggupset
+
 ## [How to pick more beautiful colors for your data visualizations by Lisa Charlotte Rost](https://blog.datawrapper.de/beautifulcolors/) 💯 💯 
 **What is this?**
 Excerpt from blog: Choosing good colors for your charts is hard. This article tries to make it easier.
