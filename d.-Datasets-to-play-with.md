@@ -1,5 +1,17 @@
 After I learned to do some fun things in R, I noticed that I needed datasets to practice my new skills. I know there are some already built in R (added a nice list here) but I also wanted to "choose" something that aligns more with what I do or may enjoy learning about, so here are other ones I found too.
 
+## [Child and Familia Data Archive (Beta)](https://www.childandfamilydataarchive.org/cfda/pages/cfda/index.html;jsessionid=5F851109CAC306B544741D5B55CC276F)
+**What is this?**
+Excerpt from site: The Child and Family Data Archive (C&F Data Archive) is the place to discover, access, and analyze data on young children, their families and communities, and the programs that serve them. 
+1. link to website: https://www.childandfamilydataarchive.org/cfda/pages/cfda/index.html
+
+## [Datasets: Machine learning datasets](https://paperswithcode.com/datasets)
+*Added Sun June 6th, 2021*     
+**What is this?**      
+Excerpt from site: The mission of Papers with Code is to create a free and open resource with Machine Learning papers, code, and evaluation tables. We believe this is best done together with the community, supported by NLP and ML. All content on this website is openly licenced under CC-BY-SA (same as Wikipedia) and everyone can contribute - look for the "Edit" buttons! We also operate specialized portals for papers with code in astronomy, physics, computer sciences, mathematics and statistics.
+
+1. Link to site: https://paperswithcode.com/datasets
+
 ## [Datasets found in R](https://vincentarelbundock.github.io/Rdatasets/datasets.html)
 **What is this?**
 This is an archive of datasets distributed within R. I love this list because it is alphabetized and I can also get the CSVs from it.
@@ -14,22 +26,23 @@ Here you can find the datasets used for the training course: Modelling and visua
 1. Pdf for course here: https://www.danielnettle.org.uk/wp-content/uploads/2019/07/funwithR3.0.pdf
 1. Link to course here: https://www.danielnettle.org.uk/r-modelling/
 
-## [Open Data from city of New York](https://opendata.cityofnewyork.us/data/)
-**What is this?**
-Excerpt from site: Open Data is an opportunity to engage New Yorkers in the information that is produced and used by City government. We believe that every New Yorker can benefit from Open Data, and Open Data can benefit from every New Yorker.
-1. website here: https://opendata.cityofnewyork.us/data/
-
-## [Child and Familia Data Archive (Beta)](https://www.childandfamilydataarchive.org/cfda/pages/cfda/index.html;jsessionid=5F851109CAC306B544741D5B55CC276F)
-**What is this?**
-Excerpt from site: The Child and Family Data Archive (C&F Data Archive) is the place to discover, access, and analyze data on young children, their families and communities, and the programs that serve them. 
-1. link to website: https://www.childandfamilydataarchive.org/cfda/pages/cfda/index.html
-
 ## [Data files for “Putting R to Work” by Andy Wills](https://ajwills72.github.io/rminr/rtoworkdata.html)
 **What is this?**
 Excerpt from site: These files are in alphabetical order, by filename.
 1. Link to list of datasets here: https://ajwills72.github.io/rminr/rtoworkdata.html
 
-## Package "pain21"](https://neuroconductor.org/help/pain21/index.html)
+## [Machine learning datasets](https://www.datasetlist.com/)
+*Added Sun June 6th, 2021*      
+**What is this?**
+Excerpt from site: A list of the biggest machine learning datasets from across the web
+1. Link to list of datasets here: https://www.datasetlist.com/
+
+## [Open Data from city of New York](https://opendata.cityofnewyork.us/data/)
+**What is this?**
+Excerpt from site: Open Data is an opportunity to engage New Yorkers in the information that is produced and used by City government. We believe that every New Yorker can benefit from Open Data, and Open Data can benefit from every New Yorker.
+1. website here: https://opendata.cityofnewyork.us/data/
+
+## [Package "pain21"](https://neuroconductor.org/help/pain21/index.html)
 **What is this?**
 Excerpt from site: Cleaned data from 21 pain studies used by Maumet et al. (2016) and downloaded from Neurovault.org at http://neurovault.org/collections/1425/.
 
