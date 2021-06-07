@@ -36,6 +36,14 @@ This course teaches how to use the shinydashboard R package. To get the most out
 Excerpt from site: R uses factors to handle categorical variables, variables that have a fixed and known set of possible values. Factors are also helpful for reordering character vectors to improve display. The goal of the forcats package is to provide a suite of tools that solve common problems with factors, including changing the order of levels or the values.
 1. Link to the site: https://forcats.tidyverse.org/
 
+## [gm: Creating music easily](https://www.r-bloggers.com/2021/04/handling-missing-values-in-r/)
+*Added Sun June 6th, 2021*
+**What is this?**
+Excerpt from site: Create music easily, and show musical scores and audio files in R Markdown documents, R Jupyter Notebooks and RStudio.
+
+1. Link to site: https://www.r-bloggers.com/2021/04/handling-missing-values-in-r/
+
+
 ## [Happy Git and GitHub for the useR by Jenny Bryan, the STAT 545 TAs, & Jim Hester](https://happygitwithr.com/)
 **What is this?**
 Excerpt from site: 
