@@ -96,6 +96,13 @@ Excerpt from site: The following provides a brief introduction to generalized ad
 
 1. Link to ebook: https://m-clark.github.io/generalized-additive-models/
 
+## [Handling missing values in R](https://www.r-bloggers.com/2021/04/handling-missing-values-in-r/)
+*Added Sun June 6th, 2021*      
+**What is this?**     
+Excerpt from blog: Handling missing values in R, one of the common tasks in data analysis is handling missing values. In R, missing values are often represented by the symbol NA (not available) or some other value that represents missing values (i.e. 99).
+Impossible values (e.g., dividing by zero) are represented by the symbol NaN (not a number)
+1. Link to blog here: https://www.r-bloggers.com/2021/04/handling-missing-values-in-r/
+
 ## [Introduction to Empirical Bayes: Examples from Baseball Statistics by David Robinson](https://gumroad.com/l/empirical-bayes)
 **What is this?**
 Excerpt from ebook: This book is adapted from a series of ten posts on my blog, starting with Understanding the beta distribution and ending recently with Simulation of empirical Bayesian methods. In these posts I’ve introduced the empirical Bayesian approach to estimation, credible intervals, A/B testing, mixture models, and other methods, all through the example of baseball batting averages.
