@@ -12,12 +12,13 @@ Excerpt from workshop: By the end of this workshop, you should be able to:
 Excerpt from ebook: We introduce an R package, blogdown, in this short book, to teach you how to create websites using R Markdown and Hugo. If you have experience with creating websites, you may naturally ask what the benefits of using R Markdown are, and how blogdown is different from existing popular website platforms, such as WordPress.
 1. Link to ebook here: https://bookdown.org/yihui/blogdown/
 
-## [How to make your own website for free in an under an hour by Quintana ](https://www.dsquintana.blog/free-website-in-r-easy/) 💯 
+## [How to make your own website for free in under an hour by Quintana ](https://www.dsquintana.blog/create-an-academic-website-free-easy-2020/) 💯 
 **What is this?**
 Excerpt from blog: This tutorial will walk you through how to make your own website for free using the blogdown package in RStudio.       
 -Very easy to follow! Just made my own using this! [www.joscelinrocha.com](www.joscelinrocha.com)
 
-1. Link to blog here: https://www.dsquintana.blog/free-website-in-r-easy/
+1. Link to blog here(2019): https://www.dsquintana.blog/free-website-in-r-easy/
+1. Updated blog here (2020): https://www.dsquintana.blog/create-an-academic-website-free-easy-2020/
 1. Link to video here: https://www.youtube.com/watch?v=ox_Ue9yzf-0
 
 ## [How to build your personal academic website using opensource software by Lena V. Kremin](https://osf.io/jdv4n/) 💯 
