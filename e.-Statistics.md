@@ -290,6 +290,11 @@ Excerpt from e-book: Vincent is trying to replicate (nearly) all the models in R
 Excerpt from site: This site is about everything that comes up during data analysis except for statistical modelling and inference. This might strike you as strange, given R’s statistical roots. First, let me assure you we believe that modelling and inference are important. But the world already offers a lot of great resources for doing statistics with R.
 1. Link to the site: https://stat545.com/
 
+## [Statistics of DOOM Youtube Channel](https://www.youtube.com/c/StatisticsofDOOM/videos)
+**What is this?**
+Excerpt from site:Support Statistics of DOOM! This page and the YouTube channel to help people learn statistics by including step-by-step instructions for SPSS, R, Excel, and other programs. Demonstrations are provided including power, data screening, analysis, write up tips, effect sizes, and graphs. Help guides and course materials are also provided!
+1. Link to Youtube Channel here: https://www.youtube.com/c/StatisticsofDOOM/videos
+
 ## [Summary and Analysis of Extension Program Evaluation in R by Salvatore S. Mangiafico](https://rcompanion.org/handbook/index.html)
 Added Sun Sep 13th, 2020.        
 **What is this?**     
