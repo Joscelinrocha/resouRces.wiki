@@ -3,12 +3,17 @@ After I learned to do some fun things in R, I noticed that I needed datasets to 
 ## [Child and Familia Data Archive (Beta)](https://www.childandfamilydataarchive.org/cfda/pages/cfda/index.html;jsessionid=5F851109CAC306B544741D5B55CC276F)
 **What is this?**
 Excerpt from site: The Child and Family Data Archive (C&F Data Archive) is the place to discover, access, and analyze data on young children, their families and communities, and the programs that serve them. 
-1. link to website: https://www.childandfamilydataarchive.org/cfda/pages/cfda/index.html
+1. Link to website here: https://www.childandfamilydataarchive.org/cfda/pages/cfda/index.html
+
+## [Data is Plural archive](https://dataset-finder.netlify.app/)     
+**What is this?**
+Excerpt from site here: Data Is Plural is a weekly newsletter of useful/curious datasets, published by Jeremy Singer-Vine. There have been 256 editions, dating from October 21, 2015 to October 6, 2021.
+1. Link to website here: https://dataset-finder.netlify.app/
 
 ## [Datasets: Machine learning datasets](https://paperswithcode.com/datasets)
 *Added Sun June 6th, 2021*     
 **What is this?**      
-Excerpt from site: The mission of Papers with Code is to create a free and open resource with Machine Learning papers, code, and evaluation tables. We believe this is best done together with the community, supported by NLP and ML. All content on this website is openly licenced under CC-BY-SA (same as Wikipedia) and everyone can contribute - look for the "Edit" buttons! We also operate specialized portals for papers with code in astronomy, physics, computer sciences, mathematics and statistics.
+Excerpt from site here: The mission of Papers with Code is to create a free and open resource with Machine Learning papers, code, and evaluation tables. We believe this is best done together with the community, supported by NLP and ML. All content on this website is openly licenced under CC-BY-SA (same as Wikipedia) and everyone can contribute - look for the "Edit" buttons! We also operate specialized portals for papers with code in astronomy, physics, computer sciences, mathematics and statistics.
 
 1. Link to site: https://paperswithcode.com/datasets
 
