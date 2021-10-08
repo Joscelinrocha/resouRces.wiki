@@ -72,12 +72,17 @@ Visualizing data using functions from the ggplot2 package.
 1. Link to ebook here: https://zief0002.github.io/toolkit/statistical-computation.html#statistical-computation
 
 ## [Crump Lab Statistics for Undergrads in Psychology Textbook](https://github.com/CrumpLab/statistics)
-### What is this?
+**What is this?**
 This is a FREE Statistics for Undergrads in Psychology Textbook, on a creative commons license. Source code for everything available in the respective repos.
 
 1. Web-book is here: https://crumplab.github.io/statistics/
 1. Lab manual is here: https://crumplab.github.io/statisticsLab/
 1. Course website is here: https://crumplab.github.io/psyc3400/
+
+## [DHARMa - Residual Diagnostics for HierARchical Models](https://github.com/florianhartig/DHARMa)
+**What is this?**
+Excerpt from repo: The 'DHARMa' package uses a simulation-based approach to create readily interpretable scaled (quantile) residuals for fitted (generalized) linear mixed models. Currently supported are linear and generalized linear (mixed) models from 'lme4' (classes 'lmerMod', 'glmerMod'), 'glmmTMB' 'GLMMadaptive' and 'spaMM', generalized additive models ('gam' from 'mgcv'), 'glm' (including 'negbin' from 'MASS', but excluding quasi-distributions) and 'lm' model classes. Moreover, externally created simulations, e.g. posterior predictive simulations from Bayesian software such as 'JAGS', 'STAN', or 'BUGS' can be processed as well. 
+1. Link to repo here: https://github.com/florianhartig/DHARMa 
 
 ## [Five different “Cohen’s d” statistics for within-subject designs by Cookie Scientist](http://jakewestfall.org/blog/index.php/2016/03/25/five-different-cohens-d-statistics-for-within-subject-designs/)
 **What is this?**
