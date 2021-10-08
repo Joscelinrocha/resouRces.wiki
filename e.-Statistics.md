@@ -232,6 +232,10 @@ Excerpt from site: An educational resource for those seeking knowledge related t
 This is built by keeping in mind, statisticians who are new to R programming language, R programmers without a stats background, analysts who work in SAS or python, college grads and developers who are relatively new to both R and stats/ML.
 1. Link to website here: https://r-statistics.co/
 
+## ["report" Package](https://easystats.github.io/report/index.html)
+**What is this?**
+Excerpt from site: report’s primary goal is to bridge the gap between R’s output and the formatted results contained in your manuscript. It automatically produces reports of models and dataframes according to best practices guidelines (e.g., APA’s style), ensuring standardization and quality in results reporting.
+1. Link to repo here: https://easystats.github.io/report/index.html
 
 ## [Reproducible Statistics for Psychologists with R-Lab Tutorials by Mattew J. C. Crump 2020](https://crumplab.github.io/rstatsforpsych/index.html)
 **What is this?**
