@@ -107,6 +107,13 @@ This book is about the fundamentals of R programming. You will get started with 
 
 1. Web-book here: https://bookdown.org/rdpeng/rprogdatascience/
 
+## [Reproducible science workshop: A one-day workshop with R and RStudio by Olivier Gimenez](https://oliviergimenez.github.io/reproducible-science-workshop/)
+Added Fri Oct 8th, 2021      
+**What is this**     
+One day Workshop that includes the following topics: Motivations, Manipulating data in the tidyverse, Visualising data in the tidyverse, Writing dynamic and reproducible documents with R Markdown, Versioning with Git and GitHub in RStudio, and Take-home messages.
+
+1. Link to materials and videos here: https://oliviergimenez.github.io/reproducible-science-workshop/
+
 ## [Social Data Science with R by Daniel Anderson, Brendan Cullen, & Ouafaa Hmaddi](https://www.sds.pub/index.html)
 Added Thu Dec 31st, 2020
 **What is this**
