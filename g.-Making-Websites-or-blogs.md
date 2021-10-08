@@ -35,6 +35,12 @@ This book complements Shiny’s online documentation and is intended to help app
 
 1. Link to web-book here: https://mastering-shiny.org/
 
+## [PrettyDoc Package](https://prettydoc.statr.me/)
+*Added Fri Oct 8th 2021*
+**What is this?**
+Excerpt from site: The prettydoc package provides an alternative engine, html_pretty, to knit your R Markdown document into pretty HTML pages. Its usage is extremely easy: simply replace the rmarkdown::html_document or rmarkdown::html_vignette output engine by prettydoc::html_pretty in your R Markdown header, and use one of the built-in themes and syntax highlighters.
+1. Link to site here: https://prettydoc.statr.me/
+
 ## [Using GitHub Actions to Build your Hugo Website](https://drmowinckels.io/blog/2021-03-23-using-github-actions-to-build-your-hugo-website/)
 *Added Sun June 6th 2021*
 **What is this?**
