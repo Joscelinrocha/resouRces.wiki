@@ -65,7 +65,7 @@ In this course, you’ll learn what you need to get up and running with R, inclu
 
 1. Free course here: https://rfortherestofus.com/courses/getting-started/
 
-## [Getting Started in R -- Tinyverse Edition by Saghir Bashir and Dirk Eddelbuettel](https://github.com/eddelbuettel/gsir-te)
+## [Getting Started in R -- Tinyverse Edition by Saghir Bashir and Dirk Eddelbuettel](https://github.com/eddelbuettel/gsir-te) 🌱 
 *Added Tue Oct 12, 2021*       
 Excerpt from repo: An eight-page pdf guide for "Getting Started in R". Objective: To create a short guide that gives a quick overview and introduction to R.
 
