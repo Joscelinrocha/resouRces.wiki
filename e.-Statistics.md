@@ -148,6 +148,12 @@ Technically not R but a wonderful resources anyways. If you would like to learn 
 
 1. The book is here: https://drive.google.com/file/d/1aNNhC9rMUISCdcWCsNW9rf70Yv1scv6N/view
 
+## [Linear Mixed Effects Models - R by Gamlen-Greene](https://github.com/RoseannaGG/LinearMixedEffectsModels/blob/main/Linear%20Mixed%20Effects%20Models%20-%20R%20Gamlen-Greene.pdf)
+*Added by Tue Oct 12, 2021*
+**What is this**        
+Excerpt from twitter post: an accessible guide to Linear Mixed Effects Models in R using the lmer package (with background stats intro & coding examples).
+
+1. Link to repo here: https://github.com/RoseannaGG/LinearMixedEffectsModels/blob/main/Linear%20Mixed%20Effects%20Models%20-%20R%20Gamlen-Greene.pdf
 
 ## [Methods and Algorithms for Correlation Analysis in R by Dominique Makowski, Mattan S. Ben-Shachar, Indrajeet Patil, & Daniel Lüdecke](https://www.researchgate.net/publication/342978399_Methods_and_Algorithms_for_Correlation_Analysis_in_R)
 **What is this?**
