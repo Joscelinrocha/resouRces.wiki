@@ -24,3 +24,11 @@ This is a nice example of a Voronoi tesselation.
 
 ## [Script to make ascii art from images in ggplot by Georgios Karamanis](https://github.com/gkaramanis/aRt/tree/master/ascii-art)
 1. Link to repo here: https://github.com/gkaramanis/aRt/tree/master/ascii-art
+
+
+## [xstitch: A package for creating cross-stitch charts](https://github.com/ysoh286/xstitch/)
+*Added Tue Oct 12, 2021*     
+**What is this?**    
+Excerpt from repo: A package that creates a cross-stitch chart for you. All you have to do is supply an image! Partly inspired by privefl's pixelart shiny app.
+
+1. Link to repo here: https://github.com/ysoh286/xstitch/
