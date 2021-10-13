@@ -34,6 +34,15 @@ Excerpt from course site: This is the web page for the Bayesian Data Analysis co
 Awesome books for stats!! Fav book
 1. https://bookdown.org/roback/bookdown-bysh/
 
+## [Bayesian statistics with R by Olivier Gimenez](https://oliviergimenez.github.io/bayesian-stats-with-R/)
+Added Tuesday Oct 12th, 2021.          
+**What is this?**     
+Learning objectives from site: Try and demystify Bayesian statistics, and MCMC methods; Make the difference between Bayesian and Frequentist analyses; Understand the Methods section of a paper that does Bayesian stuff; Run Bayesian analyses with R (in Jags)
+1. Link to site: https://oliviergimenez.github.io/bayesian-stats-with-R/
+1. Link to repo: https://github.com/oliviergimenez/bayesian-stats-with-R
+1. Link to recording: https://www.youtube.com/watch?v=uvU-TmEt8_M
+
+
 ## [Check how good your model is using "Performance"package]()
 Added Thursday Dec 31st, 2020.          
 **What is this?**     
