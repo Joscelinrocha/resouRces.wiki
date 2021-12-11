@@ -24,6 +24,14 @@ A beginner's guide to R from Basic R, the world of Tidiverse, to even plotting.
 
 1. Link to OSF files here: https://osf.io/2bfjy/
 
+## [Changing Global Options with Code](https://www.danieldsjoberg.com/rstudio.prefs/index.html) ⭐ 
+*Added Sat Dec 11, 2021*  
+**What is this?**     
+Excerpt from site:    
+The {rstudio.prefs} package provides an interface for working with these RStudio JSON preference files to easily make modifications without using the point-and-click option menus. This is particularly helpful when working on teams to ensure a unified experience across machines and utilizing settings for best practices.
+
+1. Link to site here: https://www.danieldsjoberg.com/rstudio.prefs/index.html
+
 ## [Coding togetheR by Alistair Bailey](https://ab604.github.io/docs/coding-together-2019/)
 **Whatis this?**
 Excerpt from site: 
