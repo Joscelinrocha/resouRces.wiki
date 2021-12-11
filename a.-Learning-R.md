@@ -16,6 +16,13 @@ This is the website for 2nd edition of “Advanced R”, a book in Chapman & Hal
 1. Free web-book here: https://adv-r.hadley.nz/ or http://adv-r.had.co.nz/Introduction.html
 1. Buy book here: [Link to Amazon](https://www.amazon.com/dp/0815384572/ref=cm_sw_su_dp?tag=devtools-20)
 
+## [An Introduction to R With Hockey Data by Meghan Hall](https://meghan.rbind.io/blog/r-tutorial/) 🌱 
+Added Sat Dec, 2021.     
+**What is this?**      
+Excerpt from site: "We’ll go through the steps of downloading and setting up R and then, with the use of a sample hockey data set, learn the very basics of R for exploring and visualizing data".
+1. Link to post here: hhttps://meghan.rbind.io/blog/r-tutorial/
+1. Link to code and repo here: https://github.com/hockey-graphs/HG_intro_tutorial/blob/master/HG_tutorial_code.R
+
 
 ## [Beginner's Guide to R by Esther Schott](https://osf.io/2bfjy/) 🌱
 
@@ -50,6 +57,13 @@ This website serves the students who take COMP/STAT 112 at Macalester College ta
 **What is this?**
 Excerpt from ebook: This book is for anyone who wants to make their R code faster to type, faster to run and more scalable. These considerations generally come after learning the very basics of R for data analysis: we assume you are either accustomed to R or proficient at programming in other languages, although this book could still be of use to beginners
 1. https://bookdown.org/csgillespie/efficientR/
+
+## [Exploring tidymodels With Hockey Data by Meghan Hall](https://meghan.rbind.io/blog/tidymodels-intro/) 🌱 
+Added Sat Dec, 2021.     
+**What is this?**      
+Excerpt from site: "This is a gentle introduction to the tidymodels package (which, like the tidyverse, is actually a collection of packages), and in order to examine various functions and capabilities of those packages, we'll build two very simple models, using easily available NHL data, and go over a few ways to evaluate them".
+1. Link to post here: https://meghan.rbind.io/blog/tidymodels-intro/
+
 
 ## [Fundamentals of R Workshop Materials_Contributors: Elizabeth Page-Gould & Alexander Danvers](https://osf.io/a2x7j/) 🌱 
 **What is this?**
@@ -124,6 +138,13 @@ It also happens to be a programmming language, but if you’re reading this, tha
 This book uses R like any other statistics software: To work-with and visualise data, run statistical analyses, and share our results with others. To do that you don’t need more than the absolute basics of the R language itself.
 1. Link to ebook here: https://benwhalley.github.io/just-enough-r/
 
+## [Learning R with Hockey Data and learnr by Meghan Hall](https://meghan.rbind.io/blog/learnr/) 🌱 
+Added Sat Dec, 2021.     
+**What is this?**      
+Excerpt from site: "I've created two tutorials in learnr, one that is a true introduction for beginners (focused on the tidyverse) and one that goes a little bit deeper into data manipuation with pivoting and joining data. These tutorials (screenshot below) live in a package I created called betweenthepipes".
+1. Link to post here: https://meghan.rbind.io/blog/learnr/
+1. Link to Github repo here: https://github.com/meghall06/betweenthepipes/blob/master/README.md
+
 ## [List of classes for learning R by Justin Post](https://www4.stat.ncsu.edu/~post/DataScienceR/)
 **What is this?**
 Excerpt from site here: Here is a list of classes by Justin Post in the Department of Statistics at North Carolina State University.
@@ -137,6 +158,15 @@ Excerpt from site:
 This is a basic overview of using R for data analysis, and of linear statistical modelling. It would be suitable for anyone who has had some stats training but not used R; or has used R a little but not become confident; or has neither had stats training nor used R but is not happy with a reasonably steep learning curve. The emphasis is on rapidly getting to be able to use R for most of the common practical purposes, and knowing that you can take it further should you need to. It is designed for you to be able to work through on your own.
 1. Link to pdf for intro: https://www.danielnettle.org.uk/wp-content/uploads/2019/07/funwithR3.0.pdf
 1. Data files used for this intro: https://www.dropbox.com/sh/7s14m6ceph3laja/AAAIGT7jBZ3n6aIBR8-IT8R4a?dl=0
+
+## [Moving Beyond Excel for Your Hockey Analysis by Meghan Hall](https://meghan.rbind.io/talk/hanic/)
+Added Sat Dec, 2021.     
+**What is this?**      
+Excerpt from site: "Why and how to get started with coding! This presentation was part of Meghan Chayka and Alison Lukan’s HANIC (Hockey Analytics Night in Canada) and focused on how to move on from Excel in order to make your analysis more reproducible, efficient, and shareable".
+1. Link to post here: https://meghan.rbind.io/talk/hanic/
+1. Link to slides here: https://meghan.rbind.io/slides/hall_hanic_2020.html#1
+1. Link to video here: https://www.youtube.com/watch?v=-Zl_b5Emvb0&feature=youtu.be
+
 
 ## [Online R courses by Harvard University -Mainly free ones](https://online-learning.harvard.edu/subject/r)
 *Date added:* April 15th, 2021.        
