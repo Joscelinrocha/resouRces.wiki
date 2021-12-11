@@ -140,9 +140,16 @@ I added this one here because it is a nice resource to make map but it teaches w
 1. Link to free ebook: https://geocompr.robinlovelace.net/
 1. You can buy the book from [CRC Press](https://www.routledge.com/Geocomputation-with-R/Lovelace-Nowosad-Muenchow/p/book/9781138304512?utm_source=crcpress.com&utm_medium=referral),[Wordery](https://wordery.com/geocomputation-with-r-robin-lovelace-9781138304512), or [Amazon](https://www.amazon.com/Geocomputation-Chapman-Hall-Robin-Lovelace/dp/1138304514/#ace-2093936695).
 
-## [ggeasy](https://github.com/jonocarroll/ggeasy) 💯 
+## [ggeasy](https://github.com/jonocarroll/ggeasy) 💯
+**What is this?**
 This package makes using ggplot2 way much easier. Check it out.
 1. Link to package's site here: https://jonocarroll.github.io/ggeasy/
+
+## [geomtextpath by Allan Cameron](https://github.com/AllanCameron/geomtextpath)  
+Added Sat Dec 11th, 2021     
+**What is this?**      
+Excerpt from site: "The existing text-based geom layers in ggplot2 (geom_text and geom_label) are ideal for the majority of plots, since typically textual annotations are short, straight and in line with the axes of the plot. However, there are some occasions when it is useful to have text follow a curved path. This may be to create or recreate a specific visual effect, or it may be to label a circular / polar plot in a more “natural” way."
+1. Link to package's site here: https://github.com/AllanCameron/geomtextpath
 
 ## [ggplot Wizardry: My Favorite Tricks and Secrets for Beautiful Plots in R](https://github.com/Z3tt/OutlierConf2021/)
 **What is this?**
@@ -166,6 +173,13 @@ This is the online version of work-in-progress 3rd edition of “ggplot2: elegan
 **What is this?**
 Excerpt from site: This webpage provides you with a step by step guide on how to make them. Each plot is explained in detail and allows you to create the data visualizations that you would like to design.
 1. Link to site here: https://ggplot2tutor.com
+
+## [ggsignif: Significance Brackets for ‘ggplot2’ by Ahlmann-Eltze C. & Patil I.](https://github.com/const-ae/ggsignif)        
+*Added Sat Dec 12th, 2021*           
+**What is this?**
+Excerpt from site: "This package provides an easy way to indicate if two groups are significantly different. Commonly this is shown by a bar on top connecting the groups of interest which itself is annotated with the level of significance (NS, *, **, ***). The package provides a single layer (geom_signif) that takes the groups for comparison and the test (t.test, wilcox etc.) and adds the annotation to the plot".
+
+1. Link to package and Github repo here: https://github.com/const-ae/ggsignif
 
 ## [ggupset](https://github.com/const-ae/ggupset)        
 *Added Sun June 6th, 2021*       
