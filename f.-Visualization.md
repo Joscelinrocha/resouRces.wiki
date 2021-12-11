@@ -21,15 +21,28 @@ Wonderful introductory tutorial to ggplot2 and the wonderful things you could do
 Technically not a visualization resource but once you use it on your script, it is so pleasant to look at (at least for me).
 1. Link to animations here: https://github.com/seasmith/AlignAssign
 
+## [Alternatives to Simple Color Legends in ggplot2 by Meghan Hall](https://meghan.rbind.io/blog/color-legend/)
+Added Sat Dec 12th, 2021
+**What is this?**     
+Excerpt from post: Legends, or the way aesthetic values are mapped to data, are an essential part of plots, and this post introduces a few different options for labeling colors effectively.
+
+1. Link to post here: https://meghan.rbind.io/blog/color-legend/
+
 ## [An Introduction to Hierarchical Modeling](http://mfviz.com/hierarchical-models/)
 **What is this?**
 This project was built by Michael Freeman, a faculty member at the University of Washington Information School.
 1. All code for this project is on GitHub here: https://github.com/mkfreeman/hierarchical-models/
 
-## [Advanced data visualization with R and ggplot2 a practical by Yan Holtz ](https://www.yan-holtz.com/PDF/Ggplot2_advancedTP_correction.html)
+## [Advanced data visualization with R and ggplot2 a practical by Yan Holtz](https://www.yan-holtz.com/PDF/Ggplot2_advancedTP_correction.html)
 **What is this?**
 Excerpt from site: It allows to go further with ggplot2: annotation, theme customization, color palette, output formats, scales, and more.
 1. Post here: https://www.yan-holtz.com/PDF/Ggplot2_advancedTP_correction.html
+
+## [An introduction to cowplot by Meghan Hall](https://meghan.rbind.io/blog/cowplot/)
+Added Sat Dec 11, 2021.      
+**What is this?**
+Excerpt from site: "This week's #TidyTuesday data set is all about lemurs (with data from the Duke Lemur Center), so I figured I would stick with the animal theme and discuss a few functions from Claus Wilke's cowplot package, which is my personal favorite package for arranging plots made in R".
+1. Post and course here: hhttps://meghan.rbind.io/blog/cowplot/
 
 
 ## [Basic usage of tidycensus--a vignette](https://walker-data.com/tidycensus/articles/basic-usage.html)
@@ -215,10 +228,18 @@ During the UKCLC 2020 Dr. Lauren Ackerman gave a preconference workshop on data 
 1. Link to rmd material: https://verbingnouns.github.io/notebooks/UKCLC2020.nb.html#1_Welcome_to_Dataviz
 
 ## [Introduction to rbokeh--a vignette](https://hafen.github.io/rbokeh/articles/rbokeh.html)
-**What is this?**
+**What is this?**      
 Excerpt from vignette: Bokeh is a visualization library that provides a flexible and powerful declarative framework for creating web-based plots. Bokeh renders plots using HTML canvas and provides many mechanisms for interactivity. Bokeh has interfaces in Python, Scala, Julia, and now R.
 The Bokeh library is written and maintained by the Bokeh Core Team consisting of several members of Continuum Analytics and other members of the open source community. The rbokeh package is written and maintained by Ryan Hafen (@hafenstats) with several contributions from others. 
-1. Link to vignette here: https://hafen.github.io/rbokeh/articles/rbokeh.html
+1. Link to blog here: https://hafen.github.io/rbokeh/articles/rbokeh.html
+
+
+## [Introduction to Tableau by Meghan Hall](https://meghan.rbind.io/blog/introduction-to-tableau/)
+Added Dec 11, 2021
+**What is this?**     
+Excerpt from blog: "A bunch of people have been asking me for some kind of Tableau tutorial, so I’m experimenting with a screencast video on YouTube! The video should be embedded below and is also available here."
+1. Link to blog here: https://meghan.rbind.io/blog/introduction-to-tableau/
+1. Link to video here: https://www.youtube.com/watch?v=fN7vAfeN0_E&feature=youtu.be
 
 ## [Leaflet for R--a vignette](https://rstudio.github.io/leaflet/)
 **What is this?**
