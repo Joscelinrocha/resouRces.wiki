@@ -9,6 +9,15 @@ Excerpt from ebook: This short book introduces an R package, bookdown, to change
 1. Link to ebook here: https://bookdown.org/yihui/bookdown/
 1. Link to buy book here: [CRC Press](https://www.routledge.com/bookdown-Authoring-Books-and-Technical-Documents-with-R-Markdown/Xie/p/book/9781138700109?utm_source=crcpress.com&utm_medium=referral)
 
+## [Extending R Markdown by Meghan Hall](https://meghan.rbind.io/talk/rstudio/) 
+Added Sat Dec, 11, 2021     
+**What is it?**     
+Excerpt from site: "R Markdown is a powerful yet underutilized tool for a powerful yet underutilized component of data science—communicating your work. R Markdown works seamlessly with other analytic work in R and knowing the basics allows you to extend that knowledge into producing PDFs, slides, websites, and more". 
+1. Link to blog here: https://meghan.rbind.io/talk/rstudio/
+1. Link to slides here: https://meghan.rbind.io/slides/RStudio/Hall_RStudio_2021.html#1
+1. Link to video here: https://community.rstudio.com/t/recording-of-r-in-sports-analytics-rstudio-enterprise-community-meetup/107551
+1. Link to Github repo and code: https://github.com/meghall06/personal-website/blob/master/static/slides/RStudio/Hall_RStudio_2021.Rmd
+
 ## [How I Teach R Markdown by Alison Hill](https://alison.rbind.io/post/2020-05-28-how-i-teach-r-markdown/) 💯 
 **What is it?**     
 Excerpt from blog: So without further ado, here are some of my guiding principles when introducing R Markdown to beginners, for those who are ready to go beyond casual knitter:
