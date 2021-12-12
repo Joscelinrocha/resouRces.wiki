@@ -1,3 +1,8 @@
+## [A guide to working with country-year panel data and Bayesian multilevel models by Andrew Heiss](https://www.andrewheiss.com/blog/2021/12/01/multilevel-models-panel-data-guide/)
+*Added Sun Dec 12, 2021*     
+**What is this?**     
+Excerpt from guide: "Here’s a basic guide to dealing with country-year panel data using Bayesian multilevel modeling!"
+1. Link to guide here: https://www.andrewheiss.com/blog/2021/12/01/multilevel-models-panel-data-guide/
 
 ## [Advanced-Research-Methods-foR-Psychologists](https://github.com/mattansb/Advanced-Research-Methods-foR-Psychologists)
 **What is this?**
