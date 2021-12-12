@@ -280,6 +280,13 @@ Excerpt from site: Themes are a powerful way to customize the non-data component
 
 1. Link to site here: https://ggplot2.tidyverse.org/reference/theme.html
 
+## [My first interactive map with {leaflet} by ](https://tengkuhanis.netlify.app/post/my-first-interactive-map-with-leaflet/)
+*Added Sun Dec 12, 2021*     
+**What is this?**.      
+Excerpt from site: "In this post, I will try to create an interactive map using leaflet package in R."
+
+1. Link to site here: https://tengkuhanis.netlify.app/post/my-first-interactive-map-with-leaflet/
+
 ## [Penn MUSA Masterclass: 3D Mapping and Visualization with R by Rayshader & Tyler Morgan-Wall](https://github.com/tylermorganwall/MusaMasterclass)
 **What is this?**
 Tutorial to create 3d maps using R.
