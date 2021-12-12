@@ -36,6 +36,12 @@ Here you can find the datasets used for the training course: Modelling and visua
 Excerpt from site: These files are in alphabetical order, by filename.
 1. Link to list of datasets here: https://ajwills72.github.io/rminr/rtoworkdata.html
 
+## [Dataset from "R, Python and Stata code for Data Analysis for Business, Economics, and Policy" book by Gábor Békés and Gábor Kézdi](https://gabors-data-analysis.com/datasets/)
+*Added Sun Dec 12, 2021*     
+**What is this?**    
+List of dataset used for the cases studies and exercises in the "R, Python and Stata code for Data Analysis for Business, Economics, and Policy" book
+1. Link to list of datasets here: https://gabors-data-analysis.com/datasets/
+
 ## [Machine learning datasets](https://www.datasetlist.com/)
 *Added Sun June 6th, 2021*      
 **What is this?**
