@@ -239,7 +239,15 @@ This is the website for “Interactive web-based data visualization with R, plot
 **What is this**
 During the UKCLC 2020 Dr. Lauren Ackerman gave a preconference workshop on data visualization using R.
 
-1. Link to rmd material: https://verbingnouns.github.io/notebooks/UKCLC2020.nb.html#1_Welcome_to_Dataviz
+1. Link to rmd material here: https://verbingnouns.github.io/notebooks/UKCLC2020.nb.html#1_Welcome_to_Dataviz
+
+## [Introduction to Geospatial Visualization with R-R-Ladies Abuja + Abuja R Users-- by Rami Krispin](https://github.com/RamiKrispin/gis-dataviz-workshop)
+*Added Sun Dec 12, 2021* 
+**What is this**
+Excerpt from site: Introduction to spatial data - Working with sf objects - Plot sf objects with mapview, tmap, and ggplot2 - Create choropleth maps
+
+1. Link to github repo. andcode here: https://github.com/RamiKrispin/gis-dataviz-workshop
+1. Link to slides here: https://ramikrispin.github.io/gis-dataviz-workshop/#1
 
 ## [Introduction to rbokeh--a vignette](https://hafen.github.io/rbokeh/articles/rbokeh.html)
 **What is this?**      
