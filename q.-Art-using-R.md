@@ -1,3 +1,6 @@
+<link href="https://fonts.googleapis.com/css?family=Cookie" rel="stylesheet"><a class="bmc-button" target="_blank" href="https://www.buymeacoffee.com/JoscelinRocha"><img src="https://cdn.buymeacoffee.com/buttons/bmc-new-btn-logo.svg" alt="Buy me a coffee"><span style="margin-left:5px;font-size:28px !important;">Buy me a coffee</span></a> or Venmo me (@JoscelinRocha)   ​
+
+***
 ## [12 Months of aRt by Will Chase](https://github.com/will-r-chase/aRt)
 **What is this?**
 Excerpt from READme: This is the repository for my 12 Months of aRt project. Each month of 2019 I tackle a new generative/data art project. All of this work is done with R. Read more about it in my project intro blog post. There is a folder for each month that contains all of the code and art along with a readme to explain how to use the scripts. Each month also has an accompanying blog post which you can find below that explains the process and shows off many of the art pieces.
