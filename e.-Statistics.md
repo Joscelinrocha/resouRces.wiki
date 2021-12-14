@@ -1,3 +1,7 @@
+<link href="https://fonts.googleapis.com/css?family=Cookie" rel="stylesheet"><a class="bmc-button" target="_blank" href="https://www.buymeacoffee.com/JoscelinRocha"><img src="https://cdn.buymeacoffee.com/buttons/bmc-new-btn-logo.svg" alt="Buy me a coffee"><span style="margin-left:5px;font-size:28px !important;">Buy me a coffee</span></a> or Venmo me (@JoscelinRocha)   ​
+
+***
+
 ## [A guide to working with country-year panel data and Bayesian multilevel models by Andrew Heiss](https://www.andrewheiss.com/blog/2021/12/01/multilevel-models-panel-data-guide/)
 *Added Sun Dec 12, 2021*     
 **What is this?**     
