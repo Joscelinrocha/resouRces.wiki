@@ -1,3 +1,6 @@
+<link href="https://fonts.googleapis.com/css?family=Cookie" rel="stylesheet"><a class="bmc-button" target="_blank" href="https://www.buymeacoffee.com/JoscelinRocha"><img src="https://cdn.buymeacoffee.com/buttons/bmc-new-btn-logo.svg" alt="Buy me a coffee"><span style="margin-left:5px;font-size:28px !important;">Buy me a coffee</span></a> or Venmo me (@JoscelinRocha)   ​
+
+***
 ## [A Gentle Guide to the Grammar of Graphics with ggplot2 by Garrick Aden-Buie](https://www.garrickadenbuie.com/talk/gentle-ggplot2-usf-asu/) 💯 
 **What is this?**
 Slides and code from workshop by Garrick. This presentation was part of a 5 day  Workshop on data analysis using R by the American Statistical Association, University of South Florida Chapter (for this workshop links visit the [learning R page](https://github.com/Joscelinrocha/Learning-R-Resources/wiki/a.-Learning-R).
