@@ -1,3 +1,7 @@
+<link href="https://fonts.googleapis.com/css?family=Cookie" rel="stylesheet"><a class="bmc-button" target="_blank" href="https://www.buymeacoffee.com/JoscelinRocha"><img src="https://cdn.buymeacoffee.com/buttons/bmc-new-btn-logo.svg" alt="Buy me a coffee"><span style="margin-left:5px;font-size:28px !important;">Buy me a coffee</span></a> or Venmo me (@JoscelinRocha)   ​
+
+***
+
 After I learned to do some fun things in R, I noticed that I needed datasets to practice my new skills. I know there are some already built in R (added a nice list here) but I also wanted to "choose" something that aligns more with what I do or may enjoy learning about, so here are other ones I found too.
 
 ## [Child and Familia Data Archive (Beta)](https://www.childandfamilydataarchive.org/cfda/pages/cfda/index.html;jsessionid=5F851109CAC306B544741D5B55CC276F)
@@ -44,17 +48,17 @@ List of dataset used for the cases studies and exercises in the "R, Python and S
 
 ## [Machine learning datasets](https://www.datasetlist.com/)
 *Added Sun June 6th, 2021*      
-**What is this?**
+**What is this?**     
 Excerpt from site: A list of the biggest machine learning datasets from across the web
 1. Link to list of datasets here: https://www.datasetlist.com/
 
 ## [Open Data from city of New York](https://opendata.cityofnewyork.us/data/)
-**What is this?**
+**What is this?**    
 Excerpt from site: Open Data is an opportunity to engage New Yorkers in the information that is produced and used by City government. We believe that every New Yorker can benefit from Open Data, and Open Data can benefit from every New Yorker.
 1. website here: https://opendata.cityofnewyork.us/data/
 
 ## [Package "pain21"](https://neuroconductor.org/help/pain21/index.html)
-**What is this?**
+**What is this?**     
 Excerpt from site: Cleaned data from 21 pain studies used by Maumet et al. (2016) and downloaded from Neurovault.org at http://neurovault.org/collections/1425/.
 
 Gorgolewski KJ, Varoquaux G, Rivera G, Schwartz Y, Ghosh SS, Maumet C, Sochat VV, Nichols TE, Poldrack RA, Poline J-B, Yarkoni T and Margulies DS (2015) NeuroVault.org: a web-based repository for collecting and sharing unthresholded statistical maps of the brain. Front. Neuroinform. 9:8. doi: 10.3389/fninf.2015.00008
