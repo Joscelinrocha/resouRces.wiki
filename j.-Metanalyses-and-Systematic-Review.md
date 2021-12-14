@@ -1,3 +1,6 @@
+<link href="https://fonts.googleapis.com/css?family=Cookie" rel="stylesheet"><a class="bmc-button" target="_blank" href="https://www.buymeacoffee.com/JoscelinRocha"><img src="https://cdn.buymeacoffee.com/buttons/bmc-new-btn-logo.svg" alt="Buy me a coffee"><span style="margin-left:5px;font-size:28px !important;">Buy me a coffee</span></a> or Venmo me (@JoscelinRocha)   ​
+
+***
 ## [How to perform a Bayesian meta-analysis by Dan Quintana](https://www.dsquintana.blog/how-to-perform-a-bayesian-meta-analysis-in-r/)
 *Added Thu April 1th, 2021*.      
 **What is this?**      
