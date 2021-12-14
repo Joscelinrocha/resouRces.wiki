@@ -1,3 +1,6 @@
+<link href="https://fonts.googleapis.com/css?family=Cookie" rel="stylesheet"><a class="bmc-button" target="_blank" href="https://www.buymeacoffee.com/JoscelinRocha"><img src="https://cdn.buymeacoffee.com/buttons/bmc-new-btn-logo.svg" alt="Buy me a coffee"><span style="margin-left:5px;font-size:28px !important;">Buy me a coffee</span></a> or Venmo me (@JoscelinRocha)   ​
+
+***
 Here I will be adding resources that have Machine learning as their main topic. All levels will be added here. I will try to add the beginner ones towards the top. 
 
 ## [Introduction to Machine Learning with the Tidyverse by Alison Hill & Garrett Grolemund](https://conf20-intro-ml.netlify.app/) 💯 
