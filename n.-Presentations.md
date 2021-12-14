@@ -1,4 +1,6 @@
+<link href="https://fonts.googleapis.com/css?family=Cookie" rel="stylesheet"><a class="bmc-button" target="_blank" href="https://www.buymeacoffee.com/JoscelinRocha"><img src="https://cdn.buymeacoffee.com/buttons/bmc-new-btn-logo.svg" alt="Buy me a coffee"><span style="margin-left:5px;font-size:28px !important;">Buy me a coffee</span></a> or Venmo me (@JoscelinRocha)   ​
 
+***
 ## [Make your slides extra special by Garrick Aden‑Buie](https://slides.garrickadenbuie.com/extra-special-xaringan/#1) 💯 
 **What is this?**
 Fun slides walking you through how to can make your slides made through xaringan a little more fun!
