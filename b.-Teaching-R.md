@@ -1,3 +1,7 @@
+<link href="https://fonts.googleapis.com/css?family=Cookie" rel="stylesheet"><a class="bmc-button" target="_blank" href="https://www.buymeacoffee.com/JoscelinRocha"><img src="https://cdn.buymeacoffee.com/buttons/bmc-new-btn-logo.svg" alt="Buy me a coffee"><span style="margin-left:5px;font-size:28px !important;">Buy me a coffee</span></a> or Venmo me (@JoscelinRocha)       
+
+***
+
 Here I added resources aimed exclusively for other people who are teaching R.
 
 ## [Data Science in a Box by Mine Çetinkaya-Rundel](https://datasciencebox.org/)
