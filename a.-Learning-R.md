@@ -1,6 +1,8 @@
-Beginners 🌱       
-Intermediate 🌳          
-Advanced 🌳🌳 
+<link href="https://fonts.googleapis.com/css?family=Cookie" rel="stylesheet"><a class="bmc-button" target="_blank" href="https://www.buymeacoffee.com/JoscelinRocha"><img src="https://cdn.buymeacoffee.com/buttons/bmc-new-btn-logo.svg" alt="Buy me a coffee"><span style="margin-left:5px;font-size:28px !important;">Buy me a coffee</span></a> or Venmo me (@JoscelinRocha)   
+                       
+* Beginners 🌱       
+* Intermediate 🌳          
+* Advanced 🌳🌳 
 
 ## [A gentle crash course in R using tidyverse _Contributors: Nicholas M. Michalak &  Loek Brinkman](https://osf.io/69gub/) 🌱 
 **What is this?**
