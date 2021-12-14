@@ -1,4 +1,5 @@
-<link href="https://fonts.googleapis.com/css?family=Cookie" rel="stylesheet"><a class="bmc-button" target="_blank" href="https://www.buymeacoffee.com/JoscelinRocha"><img src="https://cdn.buymeacoffee.com/buttons/bmc-new-btn-logo.svg" alt="Buy me a coffee"><span style="margin-left:5px;font-size:28px !important;">Buy me a coffee</span></a> or Venmo me (@JoscelinRocha)   ​
+<link href="https://fonts.googleapis.com/css?family=Cookie" rel="stylesheet"><a class="bmc-button" target="_blank" href="https://www.buymeacoffee.com/JoscelinRocha"><img src="https://cdn.buymeacoffee.com/buttons/bmc-new-btn-logo.svg" alt="Buy me a coffee"><span style="margin-left:5px;font-size:28px !important;">Buy me a coffee</span></a> or Venmo me ([@JoscelinRocha](www.venmo.com/u/JoscelinRocha
+))   ​
 
 ***
 ## [Accessing open book data with openlibraryR by Kaylin Pavlik](https://www.kaylinpavlik.com/openlibraryr/)
