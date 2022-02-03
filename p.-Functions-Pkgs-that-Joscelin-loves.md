@@ -51,3 +51,10 @@ Another important goal of the parameters package is to facilitate and streamline
 
 1. Link to repo: https://easystats.github.io/parameters/reference/index.html#section-factors-and-principal-components
 
+- [esquisse add-in](https://github.com/dreamRs/esquisse)
+*Added Feb 2nd, 2022*       
+Excerpt from site: This addin allows you to interactively explore your data by visualizing it with the ggplot2 package. It allows you to draw bar plots, curves, scatter plots, histograms, boxplot and sf objects, then export the graph or retrieve the code to reproduce the graph.
+
+See online documentation : https://dreamrs.github.io/esquisse/index.html
+
+1. Link to package here: https://github.com/dreamRs/esquisse
