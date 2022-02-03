@@ -136,6 +136,15 @@ Excerpt from repo: This repository collects material for a ~4 hour workshop firs
 1. Link to youtube video Part1: https://www.youtube.com/watch?v=h29g21z0a68
 1. Link to youtube video Part2: https://www.youtube.com/watch?v=0m4yywqNPVY
 
+## [esquisse add-in](https://github.com/dreamRs/esquisse)
+*Added Feb 2nd, 2022*     
+**What is this?**     
+Excerpt from site: This addin allows you to interactively explore your data by visualizing it with the ggplot2 package. It allows you to draw bar plots, curves, scatter plots, histograms, boxplot and sf objects, then export the graph or retrieve the code to reproduce the graph.
+
+See online documentation : https://dreamrs.github.io/esquisse/index.html
+
+1. Link to package here: https://github.com/dreamRs/esquisse
+
 ## [Geocomputation with R by Robin Lovelace, Jakub Nowosad, Jannes Muenchow](https://geocompr.robinlovelace.net/)
 **What is this?**
 Excerpt from ebook: This book is about using the power of computers to do things with geographic data. It teaches a range of spatial skills, including: reading, writing and manipulating geographic data; making static and interactive maps; applying geocomputation to solve real-world problems; and modeling geographic phenomena.     
