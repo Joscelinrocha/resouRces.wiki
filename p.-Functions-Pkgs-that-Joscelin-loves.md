@@ -58,3 +58,9 @@ Excerpt from site: This addin allows you to interactively explore your data by v
 See online documentation : https://dreamrs.github.io/esquisse/index.html
 
 1. Link to package here: https://github.com/dreamRs/esquisse
+
+-  ❇️ [correlation](https://easystats.github.io/correlation/reference/correlation.html)
+*Added Feb 2nd, 2022*       
+Excerpt from site: Performs a correlation analysis.
+
+1. Link to package here: https://easystats.github.io/correlation/reference/correlation.html
