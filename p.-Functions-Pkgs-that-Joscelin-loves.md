@@ -64,3 +64,22 @@ See online documentation : https://dreamrs.github.io/esquisse/index.html
 Excerpt from site: Performs a correlation analysis.
 
 1. Link to package here: https://easystats.github.io/correlation/reference/correlation.html
+
+-  ❇️ [session_info: Print session information](https://rdrr.io/cran/sessioninfo/man/session_info.html)
+*Added Feb 2nd, 2022*       
+Excerpt from site: Performs a correlation analysis.
+
+1. Link to function here: https://rdrr.io/cran/sessioninfo/man/session_info.html
+
+
+
+*** *What I like to use if I want a list of all packages with asterisk if I have them in this script:*
+library(sessioninfo)
+
+session_info(pkgs="!loaded", to_file = TRUE)
+
+**  *What I like to use for reports and sharing scipts:*
+
+library(sessioninfo)
+
+session_info(pkgs="!attached", to_file = TRUE)
