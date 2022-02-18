@@ -110,7 +110,15 @@ In this class, you’ll learn how to use industry-standard graphic and data desi
 By the end of this course, you will become (1) literate in data and graphic design principles, and (2) an ethical data communicator, by producing beautiful, powerful, and clear visualizations of your own data.
 1. E-course here:  https://datavizm20.classes.andrewheiss.com/syllabus/
 
-## [Data Visualization for Educational Data Science ](https://dataviz-2021.netlify.app/)💯        
+## [Data Visualization for Educational Data Science](https://psyteachr.github.io/introdataviz/)💯        
+*Added Fri Feb 18th, 2022*      
+**What is this?**       
+Excerpt from site: In this tutorial, we provide a practical introduction to data visualisation using R, specifically aimed at researchers who have little to no prior experience of using R. First we detail the rationale for using R for data visualisation and introduce the "grammar of graphics" that underlies data visualisation using the ggplot2 package. The tutorial then walks the reader through how to replicate plots that are commonly available in point-and-click software such as histograms and boxplots, as well as showing how the code for these "basic" plots can be easily extended to less commonly available options such as violin-boxplots.
+1. Link to site here: https://psyteachr.github.io/introdataviz/
+1. Link to dataset here: https://osf.io/bj83f/
+
+
+## [Data visualisation using R, for researchers who don’t use R](https://dataviz-2021.netlify.app/)💯        
 *Added Thu Dec 31st, 2020*.     
 **What is this?**       
 Welcome to the second course in the Educational Data Science Specialization taught at the University of Oregon through the College of Education. This course will be taught through R, a free and open-source statistical computing environment, and will provide students with the foundational principles and practice of data visualization, particularly as applied to scientific and technical data. We will have weekly lectures, covering a wide variety of topics including human perception, color theory, and principles of visual design. We will also cover mediums for communication across diverse audiences with an emphasis on different web applications. Weekly hands-on laboratory sessions provide students the opportunity to put the lecture material into practice.
