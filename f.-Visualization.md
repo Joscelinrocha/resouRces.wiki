@@ -287,6 +287,15 @@ This R package makes it easy to integrate and control Leaflet maps in R.
 Intro to what Flipbooks are and how to make them in R.
 1. Link to website: https://evamaerey.github.io/flipbooks/about
 
+## [MetBrewer Palettes by Blake Robert Mills](https://github.com/BlakeRMills/MetBrewer/tree/main)
+*Added Fri Feb 18, 2022*     
+**What is this?**.      
+Excerpt from site: "Palettes inspired by works at the Metropolitan Museum of Art in New York. All pieces selected come from various time periods, regions, and mediums. Let me know if you have any requests for a particular piece.
+
+Structure of the package was based on coding from the PNWColors and wesanderson packages. Inspired by the package RColorBrewer from the work of Cynthia Brewer."
+
+1. Link to repo here: https://github.com/BlakeRMills/MetBrewer/tree/main
+
 ## [Modify components of a theme](https://ggplot2.tidyverse.org/reference/theme.html)
 **What is this?**
 Excerpt from site: Themes are a powerful way to customize the non-data components of your plots: i.e. titles, labels, fonts, background, gridlines, and legends. Themes can be used to give plots a consistent customized look. Modify a single plot's theme using theme(); see theme_update() if you want modify the active theme, to affect all subsequent plots. Use the themes available in complete themes if you would like to use a complete theme such as theme_bw(), theme_minimal(), and more.
