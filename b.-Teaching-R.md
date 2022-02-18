@@ -50,3 +50,10 @@ Now that many of us have to move to online platforms, this is a wonderful resour
 Excerpt from site: This is a crowd-sourced list of uses of R to teach research methods in Psychology, and a link to Creative Commons teaching materials, where these are available. The year teaching in R was adopted at undergraduate and postgraduate level is also recorded, where known. Where there are no materials, but the organization’s name has a link, this is a link to evidence that R is used.
 1. Link to list here: https://ajwills72.github.io/rminr/rminrinpsy.html
 
+
+## [Tidy Data Tutor by Sean Kross and Philip Guo](https://tidydatatutor.com/)
+*Added Fri Feb18, 2022*      
+**What is it?**
+Tidy Data Tutor lets you write R and Tidyverse code in your browser and see how your data frame changes at each step of a data analysis pipeline. (If you use Python, check out Pandas Tutor.)
+1. Link to R tutor: https://tidydatatutor.com/
+1. Link to Python tutor: https://pandastutor.com/
